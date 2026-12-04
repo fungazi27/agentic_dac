@@ -1,0 +1,1010 @@
+{
+ "Krebs on Security": {
+  "n_entries": 10,
+  "last": "2026-12-02T15:17:48+00:00",
+  "n30": 6,
+  "n24h": 0,
+  "span_days": 49
+ },
+ "Troy Hunt": {
+  "n_entries": 15,
+  "last": "2026-11-30T04:14:45+00:00",
+  "n30": 6,
+  "n24h": 0,
+  "span_days": 84
+ },
+ "Microsoft Security": {
+  "n_entries": 10,
+  "last": "2026-12-03T17:00:00+00:00",
+  "n30": 10,
+  "n24h": 1,
+  "span_days": 16
+ },
+ "Google Safety & Security": {
+  "n_entries": 20,
+  "last": "2026-12-03T12:54:00+00:00",
+  "n30": 5,
+  "n24h": 1,
+  "span_days": 209
+ },
+ "Meta Security": {
+  "n_entries": 9,
+  "last": "2026-12-02T18:00:15+00:00",
+  "n30": 8,
+  "n24h": 0,
+  "span_days": 29
+ },
+ "Amazon Security": {
+  "n_entries": 20,
+  "last": "2026-12-03T03:45:45+00:00",
+  "n30": 20,
+  "n24h": 0,
+  "span_days": 13
+ },
+ "SentinelOne": {
+  "n_entries": 20,
+  "last": "2026-12-03T22:38:51+00:00",
+  "n30": 14,
+  "n24h": 1,
+  "span_days": 43
+ },
+ "Snyk": {
+  "n_entries": 50,
+  "last": "2026-12-02T04:00:00+00:00",
+  "n30": 7,
+  "n24h": 0,
+  "span_days": 167
+ },
+ "PortSwigger": {
+  "n_entries": 40,
+  "last": "2026-12-02T14:30:00+00:00",
+  "n30": 5,
+  "n24h": 0,
+  "span_days": 883
+ },
+ "Cloudflare": {
+  "n_entries": 20,
+  "last": "2026-12-03T12:13:29+00:00",
+  "n30": 20,
+  "n24h": 1,
+  "span_days": 28
+ },
+ "Fastly": {
+  "n_entries": 25,
+  "last": "2026-12-03T00:00:00+00:00",
+  "n30": 11,
+  "n24h": 0,
+  "span_days": 65
+ },
+ "Schneier on Security": {
+  "n_entries": 10,
+  "last": "2026-12-03T12:25:37+00:00",
+  "n30": 10,
+  "n24h": 2,
+  "span_days": 9
+ },
+ "Dark Reading": {
+  "n_entries": 50,
+  "last": "2026-12-03T22:51:31+00:00",
+  "n30": 50,
+  "n24h": 5,
+  "span_days": 15
+ },
+ "Ars Technica Security": {
+  "n_entries": 20,
+  "last": "2026-12-03T22:46:16+00:00",
+  "n30": 20,
+  "n24h": 2,
+  "span_days": 29
+ },
+ "Malwarebytes": {
+  "n_entries": 20,
+  "last": "2026-12-03T17:51:48+00:00",
+  "n30": 20,
+  "n24h": 3,
+  "span_days": 9
+ },
+ "Google Security Blog": {
+  "n_entries": 25,
+  "last": "2026-04-23T21:38:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 314
+ },
+ "Trail of Bits": {
+  "n_entries": 20,
+  "last": "2026-12-01T18:30:00+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 146
+ },
+ "Bad Privacy": {
+  "n_entries": 10,
+  "last": "2026-09-16T14:13:04+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 357
+ },
+ "Bad Security": {
+  "n_entries": 15,
+  "last": "2026-12-01T22:26:25+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 711
+ },
+ "Auth0": {
+  "n_entries": 10,
+  "last": "2026-12-02T03:57:00+00:00",
+  "n30": 7,
+  "n24h": 0,
+  "span_days": 29
+ },
+ "Okta Security": {
+  "n_entries": 96,
+  "last": "2026-12-03T00:00:00+00:00",
+  "n30": 7,
+  "n24h": 0,
+  "span_days": 1770
+ },
+ "Palo Alto Networks": {
+  "n_entries": 10,
+  "last": "2026-12-01T18:25:51+00:00",
+  "n30": 8,
+  "n24h": 0,
+  "span_days": 29
+ },
+ "Mozilla Security": {
+  "n_entries": 10,
+  "last": "2026-11-10T18:36:02+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 949
+ },
+ "Rapid7": {
+  "n_entries": 20,
+  "last": "2026-12-03T15:23:40+00:00",
+  "n30": 20,
+  "n24h": 1,
+  "span_days": 22
+ },
+ "Mend": {
+  "n_entries": 10,
+  "last": "2026-12-03T14:00:00+00:00",
+  "n30": 8,
+  "n24h": 1,
+  "span_days": 34
+ },
+ "Lutra Security": {
+  "n_entries": 21,
+  "last": "2026-01-07T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1315
+ },
+ "CrankySec": {
+  "n_entries": 69,
+  "last": "2026-11-17T00:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 1022
+ },
+ "The Citizen Lab": {
+  "n_entries": 10,
+  "last": "2026-12-02T20:55:32+00:00",
+  "n30": 8,
+  "n24h": 0,
+  "span_days": 35
+ },
+ "Leviathan Security": {
+  "n_entries": 20,
+  "last": "2026-10-13T20:23:58+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 901
+ },
+ "Security Cafe": {
+  "n_entries": 10,
+  "last": "2026-04-21T10:11:58+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 630
+ },
+ "RAM - Security Insights": {
+  "n_entries": 20,
+  "last": "2025-05-14T07:13:13+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 370
+ },
+ "Sicuranext Blog": {
+  "n_entries": 15,
+  "last": "2026-11-04T08:47:21+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 322
+ },
+ "Bishop Fox Security": {
+  "n_entries": 50,
+  "last": "2026-12-02T14:00:00+00:00",
+  "n30": 7,
+  "n24h": 0,
+  "span_days": 202
+ },
+ "Hunt and Hackett": {
+  "n_entries": 10,
+  "last": "2026-12-03T08:40:04+00:00",
+  "n30": 3,
+  "n24h": 1,
+  "span_days": 147
+ },
+ "Sam Curry": {
+  "n_entries": 26,
+  "last": "2026-11-07T00:00:00+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 3469
+ },
+ "Semantically Secure": {
+  "n_entries": 10,
+  "last": "2024-10-24T14:45:52+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 433
+ },
+ "Sansec Threat Research": {
+  "n_entries": 115,
+  "last": "2026-11-17T00:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 4018
+ },
+ "Kevin Patel Blog": {
+  "n_entries": 3,
+  "last": "2026-05-15T23:37:53+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 732
+ },
+ "Conduition": {
+  "n_entries": 29,
+  "last": "2026-08-01T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1136
+ },
+ "Redteam-Pentesting.de": {
+  "n_entries": 16,
+  "last": "2025-06-11T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1682
+ },
+ "Wietze Beukema": {
+  "n_entries": 8,
+  "last": "2026-02-12T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2593
+ },
+ "itm4n's Blog": {
+  "n_entries": 5,
+  "last": "2026-04-01T22:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 295
+ },
+ "White Knight Labs": {
+  "n_entries": 10,
+  "last": "2026-11-23T15:06:18+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 328
+ },
+ "Zavier's Blog": {
+  "n_entries": 7,
+  "last": "2025-03-21T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 408
+ },
+ "Matteo Malvica's Blog": {
+  "n_entries": 20,
+  "last": "2024-06-05T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1876
+ },
+ "Retooling_": {
+  "n_entries": 2,
+  "last": "2025-06-28T16:30:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 365
+ },
+ "Embee Research": {
+  "n_entries": 15,
+  "last": "2026-11-15T16:13:24+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 1076
+ },
+ "Keowu Blog's": {
+  "n_entries": 23,
+  "last": "2026-07-19T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1306
+ },
+ "Synacktiv": {
+  "n_entries": 30,
+  "last": null,
+  "n30": 0,
+  "n24h": 0,
+  "span_days": null
+ },
+ "Android Offensive Security Blog": {
+  "n_entries": 4,
+  "last": "2026-03-28T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 663
+ },
+ "Meta Red Team": {
+  "n_entries": 9,
+  "last": "2026-11-09T06:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 1510
+ },
+ "Courk's Blog": {
+  "n_entries": 8,
+  "last": "2025-08-15T14:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2896
+ },
+ "MalwareTech": {
+  "n_entries": 10,
+  "last": "2026-09-03T22:40:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1079
+ },
+ "watchTowr Labs": {
+  "n_entries": 15,
+  "last": "2026-11-05T21:19:58+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 217
+ },
+ "Nettitude Labs": {
+  "n_entries": 10,
+  "last": "2024-09-18T13:29:21+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 188
+ },
+ "NVISO Labs": {
+  "n_entries": 10,
+  "last": "2026-11-23T15:43:13+00:00",
+  "n30": 6,
+  "n24h": 0,
+  "span_days": 37
+ },
+ "Talos Intelligence": {
+  "n_entries": 15,
+  "last": "2026-12-03T19:00:00+00:00",
+  "n30": 14,
+  "n24h": 2,
+  "span_days": 33
+ },
+ "MaskRay's Blog": {
+  "n_entries": 20,
+  "last": "2026-11-26T00:00:00+00:00",
+  "n30": 3,
+  "n24h": 0,
+  "span_days": 308
+ },
+ "Eclypsium": {
+  "n_entries": 12,
+  "last": "2026-11-20T18:36:42+00:00",
+  "n30": 11,
+  "n24h": 0,
+  "span_days": 21
+ },
+ "Pwning Tech": {
+  "n_entries": 10,
+  "last": "2024-03-26T11:45:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 491
+ },
+ "Github Security Blog": {
+  "n_entries": 10,
+  "last": "2026-12-02T18:30:34+00:00",
+  "n30": 10,
+  "n24h": 0,
+  "span_days": 19
+ },
+ "Exodus Blog": {
+  "n_entries": 10,
+  "last": "2026-07-27T15:02:32+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 601
+ },
+ "Satoshi's Blog": {
+  "n_entries": 10,
+  "last": "2025-04-02T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 745
+ },
+ "Shielder Blog": {
+  "n_entries": 33,
+  "last": "2026-11-10T14:30:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 3485
+ },
+ "Voidstar Security Research Blog": {
+  "n_entries": 24,
+  "last": "2026-09-29T06:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2598
+ },
+ "Daniel Plohmann's Blog": {
+  "n_entries": 10,
+  "last": "2024-03-08T10:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2488
+ },
+ "Compass Security Blog": {
+  "n_entries": 10,
+  "last": "2026-11-25T08:04:51+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 169
+ },
+ "clearbluejar's Blog": {
+  "n_entries": 5,
+  "last": "2026-09-01T06:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 377
+ },
+ "Arch Cloud Labs": {
+  "n_entries": 73,
+  "last": "2026-09-23T04:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2557
+ },
+ "0ffset's Blog": {
+  "n_entries": 4,
+  "last": "2024-04-30T05:37:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 512
+ },
+ "Sami Alaoui's Blog": {
+  "n_entries": 5,
+  "last": "2024-03-13T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1751
+ },
+ "Arkadiy Tetelman's Blog": {
+  "n_entries": 10,
+  "last": "2026-05-13T07:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 3028
+ },
+ "Star Labs": {
+  "n_entries": 85,
+  "last": "2026-11-06T00:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 2408
+ },
+ "Bored Pentester": {
+  "n_entries": 10,
+  "last": "2025-10-21T21:53:32+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2556
+ },
+ "Dark Navy": {
+  "n_entries": 16,
+  "last": "2026-08-05T06:57:28+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1006
+ },
+ "Grsecurity Blog": {
+  "n_entries": 33,
+  "last": "2024-10-18T04:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 5039
+ },
+ "Boschko Security Blog": {
+  "n_entries": 15,
+  "last": "2026-08-27T16:13:22+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1757
+ },
+ "Adepts of 0xCC": {
+  "n_entries": 10,
+  "last": "2026-09-28T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1372
+ },
+ "Timddg's Blog": {
+  "n_entries": 20,
+  "last": "2026-12-03T16:30:00+00:00",
+  "n30": 2,
+  "n24h": 1,
+  "span_days": 1564
+ },
+ "Cyber Geeks": {
+  "n_entries": 10,
+  "last": "2025-02-27T12:01:47+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 850
+ },
+ "Zero Day Initiative": {
+  "n_entries": 20,
+  "last": "2026-11-18T17:23:52+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 187
+ },
+ "Claroty": {
+  "n_entries": 30,
+  "last": "2026-03-12T13:38:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 14
+ },
+ "Reversing Engineering for the Soul": {
+  "n_entries": 5,
+  "last": "2024-03-26T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2063
+ },
+ "EvilSocket": {
+  "n_entries": 20,
+  "last": "2026-04-01T22:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 3141
+ },
+ "Embrace The Red": {
+  "n_entries": 233,
+  "last": "2026-10-13T22:00:40+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 739901
+ },
+ "Apple Security Research": {
+  "n_entries": 14,
+  "last": "2026-11-12T00:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 1477
+ },
+ "Moblig": {
+  "n_entries": 2,
+  "last": "2025-03-09T20:28:41+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 136
+ },
+ "TrustedSec": {
+  "n_entries": 10,
+  "last": "2026-12-03T14:00:00+00:00",
+  "n30": 6,
+  "n24h": 1,
+  "span_days": 44
+ },
+ "Kevin Beaumont": {
+  "n_entries": 10,
+  "last": "2026-10-30T10:08:04+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 343
+ },
+ "Infernux Blog": {
+  "n_entries": 99,
+  "last": "2026-11-24T00:00:00+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 3127
+ },
+ "Sabotage Sec Blog": {
+  "n_entries": 10,
+  "last": "2025-07-08T00:38:04+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 845
+ },
+ "Elastic Security Labs": {
+  "n_entries": 322,
+  "last": "2026-12-03T10:17:36+00:00",
+  "n30": 13,
+  "n24h": 1,
+  "span_days": 1658
+ },
+ "Katie Knowles": {
+  "n_entries": 5,
+  "last": "2026-02-23T11:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 493
+ },
+ "Moonlock": {
+  "n_entries": 9,
+  "last": "2026-12-01T18:32:49+00:00",
+  "n30": 9,
+  "n24h": 0,
+  "span_days": 14
+ },
+ "Binary Security": {
+  "n_entries": 10,
+  "last": "2026-10-02T07:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 696
+ },
+ "Pwner Blog": {
+  "n_entries": 10,
+  "last": "2026-04-03T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 558
+ },
+ "Hay Mizrachi": {
+  "n_entries": 7,
+  "last": "2025-05-23T12:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 459
+ },
+ "Maxwell Dulin": {
+  "n_entries": 5,
+  "last": "2026-03-02T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 446
+ },
+ "DarkRelay": {
+  "n_entries": 20,
+  "last": "2026-11-16T10:49:10+00:00",
+  "n30": 3,
+  "n24h": 0,
+  "span_days": 253
+ },
+ "env.fail": {
+  "n_entries": 2,
+  "last": "2024-04-03T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 16
+ },
+ "Stigward's Blog": {
+  "n_entries": 8,
+  "last": "2025-07-24T06:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1322
+ },
+ "Secret.Club": {
+  "n_entries": 10,
+  "last": "2026-05-21T11:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1471
+ },
+ "s3cur3th1ssh1t's Blog": {
+  "n_entries": 10,
+  "last": "2026-08-02T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1087
+ },
+ "XPN's Blog": {
+  "n_entries": 107,
+  "last": "2026-09-23T20:47:16+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 739881
+ },
+ "Milton Valencia": {
+  "n_entries": 26,
+  "last": "2026-01-13T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 416
+ },
+ "Evan Connelly": {
+  "n_entries": 6,
+  "last": "2025-05-25T20:05:04+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 782
+ },
+ "Project Black": {
+  "n_entries": 15,
+  "last": "2026-09-24T02:34:40+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 140
+ },
+ "Praetorian": {
+  "n_entries": 10,
+  "last": "2026-11-24T21:16:56+00:00",
+  "n30": 3,
+  "n24h": 0,
+  "span_days": 145
+ },
+ "Black Lantern Security": {
+  "n_entries": 20,
+  "last": "2026-11-12T18:34:21+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 608
+ },
+ "Tim Blazytko": {
+  "n_entries": 9,
+  "last": "2026-03-18T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1841
+ },
+ "Binarly": {
+  "n_entries": 87,
+  "last": "2026-11-03T05:22:44+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1939
+ },
+ "Almond Offensive Security Blog": {
+  "n_entries": 30,
+  "last": "2025-06-25T11:37:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2839
+ },
+ "Teleport Blog": {
+  "n_entries": 464,
+  "last": "2026-12-03T00:00:00+00:00",
+  "n30": 7,
+  "n24h": 0,
+  "span_days": 4050
+ },
+ "Black Hills Info Sec": {
+  "n_entries": 10,
+  "last": "2026-11-18T21:57:58+00:00",
+  "n30": 3,
+  "n24h": 0,
+  "span_days": 70
+ },
+ "Greynoise": {
+  "n_entries": 100,
+  "last": "2026-11-23T00:00:00+00:00",
+  "n30": 6,
+  "n24h": 0,
+  "span_days": 664
+ },
+ "RME-DisCo Research Group": {
+  "n_entries": 10,
+  "last": "2026-11-14T09:52:38+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 495
+ },
+ "Onyphe": {
+  "n_entries": 10,
+  "last": "2026-11-25T14:38:44+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 579
+ },
+ "H\u00e9ber J\u00falio": {
+  "n_entries": 10,
+  "last": "2026-07-21T17:15:41+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1914
+ },
+ "Eye Security Research": {
+  "n_entries": 10,
+  "last": "2026-11-24T09:30:04+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 127
+ },
+ "Mateusz Lewczak Blog": {
+  "n_entries": 5,
+  "last": "2025-08-06T08:09:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 127
+ },
+ "Hybrid Analysis Blog": {
+  "n_entries": 25,
+  "last": "2026-10-28T14:26:39+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 3653
+ },
+ "ISC SANS": {
+  "n_entries": 10,
+  "last": "2026-12-04T02:30:12+00:00",
+  "n30": 10,
+  "n24h": 2,
+  "span_days": 3
+ },
+ "Malwr Analysis": {
+  "n_entries": 10,
+  "last": "2026-08-08T17:41:53+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 191
+ },
+ "Varonis": {
+  "n_entries": 100,
+  "last": "2026-12-02T00:00:00+00:00",
+  "n30": 16,
+  "n24h": 0,
+  "span_days": 301
+ },
+ "Caesar Creek Software": {
+  "n_entries": 10,
+  "last": "2025-11-18T14:23:34+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 46
+ },
+ "dgl": {
+  "n_entries": 11,
+  "last": "2026-06-18T03:23:02+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 986
+ },
+ "Doyensec": {
+  "n_entries": 110,
+  "last": "2026-11-29T23:00:00+00:00",
+  "n30": 2,
+  "n24h": 0,
+  "span_days": 3560
+ },
+ "Himanshu Anand": {
+  "n_entries": 31,
+  "last": "2026-09-21T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 739879
+ },
+ "HardenedVault": {
+  "n_entries": 38,
+  "last": "2026-03-17T11:37:21+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1755
+ },
+ "Joe Dillon": {
+  "n_entries": 10,
+  "last": "2025-12-02T05:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 1378
+ },
+ "RCE Security": {
+  "n_entries": 169,
+  "last": "2026-10-20T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 5438
+ },
+ "Joshua Rogers": {
+  "n_entries": 10,
+  "last": "2026-12-02T13:00:00+00:00",
+  "n30": 10,
+  "n24h": 0,
+  "span_days": 20
+ },
+ "Escape DAST": {
+  "n_entries": 15,
+  "last": "2026-12-01T09:00:00+00:00",
+  "n30": 10,
+  "n24h": 0,
+  "span_days": 39
+ },
+ "Alex Schapiro": {
+  "n_entries": 5,
+  "last": "2026-11-19T05:00:00+00:00",
+  "n30": 1,
+  "n24h": 0,
+  "span_days": 576
+ },
+ "Francesco Pompo": {
+  "n_entries": 6,
+  "last": "2026-04-29T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 739734
+ },
+ "Rosecurify": {
+  "n_entries": 10,
+  "last": "2026-11-30T00:00:00+00:00",
+  "n30": 4,
+  "n24h": 0,
+  "span_days": 62
+ },
+ "Zero Salarium": {
+  "n_entries": 25,
+  "last": "2026-10-18T02:20:28+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 664
+ },
+ "Sean Heelan": {
+  "n_entries": 10,
+  "last": "2026-01-18T20:51:55+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 2537
+ },
+ "Artem Golubin": {
+  "n_entries": 10,
+  "last": "2026-10-16T18:29:08+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 152
+ },
+ "Aikido": {
+  "n_entries": 100,
+  "last": "2026-12-03T09:54:00+00:00",
+  "n30": 28,
+  "n24h": 2,
+  "span_days": 98
+ },
+ "Buchodi": {
+  "n_entries": 11,
+  "last": "2026-09-20T15:17:49+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 214
+ },
+ "Paultendo": {
+  "n_entries": 25,
+  "last": "2026-10-18T00:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 240
+ },
+ "kqx": {
+  "n_entries": 7,
+  "last": "2026-06-03T12:00:00+00:00",
+  "n30": 0,
+  "n24h": 0,
+  "span_days": 307
+ },
+ "Step Security": {
+  "n_entries": 100,
+  "last": "2026-12-03T14:43:05+00:00",
+  "n30": 30,
+  "n24h": 1,
+  "span_days": 212
+ }
+}

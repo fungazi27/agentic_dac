@@ -1,0 +1,2366 @@
+[
+ {
+  "feed": "Dark Reading",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+  "title": "What We Missed: 1Password Breached Via GitHub Account",
+  "published": "2026-12-03T15:50:06-05:00"
+ },
+ {
+  "feed": "Malwarebytes",
+  "link": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
+  "title": "Android 17 update fixes flaws that require no user interaction",
+  "published": "2026-12-03T12:51:48-05:00"
+ },
+ {
+  "feed": "Microsoft Security",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+  "title": "What\u2019s new in Microsoft Security: December 2026",
+  "published": "2026-12-03T12:00:00-05:00"
+ },
+ {
+  "feed": "Rapid7",
+  "link": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
+  "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+  "published": "2026-12-03T10:23:40-05:00"
+ },
+ {
+  "feed": "Step Security",
+  "link": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+  "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+  "published": "2026-12-03T09:43:05-05:00"
+ },
+ {
+  "feed": "Cloudflare",
+  "link": "https://blog.cloudflare.com/project-quantum-leap/",
+  "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+  "published": "2026-12-03T07:13:29-05:00"
+ },
+ {
+  "feed": "Talos Intelligence",
+  "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+  "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain",
+  "published": "2026-12-03T06:00:00-05:00"
+ },
+ {
+  "feed": "Aikido",
+  "link": "https://www.aikido.dev/blog/nsa-post-quantum-cryptography-advisory",
+  "title": "NSA and Cloudflare's CEO urge post-quantum migration, and what we know",
+  "published": "2026-12-03T04:50:00-05:00"
+ },
+ {
+  "feed": "Hunt and Hackett",
+  "link": "https://www.huntandhackett.com/blog/to-edr-or-not-to-edr",
+  "title": "To EDR or not to EDR - Quis custodiet ipsos custodes?",
+  "published": "2026-12-03T03:40:04-05:00"
+ },
+ {
+  "feed": "Amazon Security",
+  "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+  "title": "Accelerating the adoption of post-quantum cryptography",
+  "published": "2026-12-02T22:45:45-05:00"
+ },
+ {
+  "feed": "Microsoft Security",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+  "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+  "published": "2026-12-02T21:34:26-05:00"
+ },
+ {
+  "feed": "Dark Reading",
+  "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+  "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+  "published": "2026-12-02T16:57:23-05:00"
+ },
+ {
+  "feed": "Dark Reading",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+  "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+  "published": "2026-12-02T15:53:15-05:00"
+ },
+ {
+  "feed": "ISC SANS",
+  "link": "https://isc.sans.edu/diary/rss/33570",
+  "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+  "published": "2026-12-02T15:15:39-05:00"
+ },
+ {
+  "feed": "ISC SANS",
+  "link": "https://isc.sans.edu/diary/rss/33562",
+  "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+  "published": "2026-12-02T14:03:55-05:00"
+ },
+ {
+  "feed": "Step Security",
+  "link": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+  "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+  "published": "2026-12-02T13:57:39-05:00"
+ },
+ {
+  "feed": "Step Security",
+  "link": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
+  "title": "Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and Run Code",
+  "published": "2026-12-02T13:57:39-05:00"
+ },
+ {
+  "feed": "Google Safety & Security",
+  "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+  "title": "6 tips to stay safe online and spot modern advertising scams",
+  "published": "2026-12-02T11:00:00-05:00"
+ },
+ {
+  "feed": "Krebs on Security",
+  "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "title": "Lawmakers Probe Data Security at ID Verification Firms",
+  "published": "2026-12-02T10:17:48-05:00"
+ },
+ {
+  "feed": "Rapid7",
+  "link": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
+  "title": "Rapid7 Named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+  "published": "2026-12-02T09:31:13-05:00"
+ },
+ {
+  "feed": "Cloudflare",
+  "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+  "title": "Varlock is joining Cloudflare",
+  "published": "2026-12-02T09:00:00-05:00"
+ },
+ {
+  "feed": "Bishop Fox Security",
+  "link": "https://bishopfox.com/blog/making-ics-findings-useful-to-defenders",
+  "title": "After the Scan: Making ICS Findings Useful to Defenders",
+  "published": "2026-12-02T09:00:00-05:00"
+ },
+ {
+  "feed": "Malwarebytes",
+  "link": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+  "title": "21 critical vulnerabilities in the latest Chrome update",
+  "published": "2026-12-02T08:30:46-05:00"
+ },
+ {
+  "feed": "Malwarebytes",
+  "link": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+  "title": "WhatsApp will block vulnerable iPhones unless you update iOS",
+  "published": "2026-12-02T08:06:44-05:00"
+ },
+ {
+  "feed": "Joshua Rogers",
+  "link": "https://joshua.hu/typosquatted-domains-catching-security-report-emails",
+  "title": "Someone is typosquatting GnuTLS\u2019 domain (and others)",
+  "published": "2026-12-02T08:00:00-05:00"
+ },
+ {
+  "feed": "Schneier on Security",
+  "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+  "title": "Location Detection Using Quantum Mechanics",
+  "published": "2026-12-02T07:04:37-05:00"
+ },
+ {
+  "feed": "Rapid7",
+  "link": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+  "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+  "published": "2026-12-02T05:18:44-05:00"
+ },
+ {
+  "feed": "Snyk",
+  "link": "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
+  "title": "Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update",
+  "published": "2026-12-01T23:00:00-05:00"
+ },
+ {
+  "feed": "Microsoft Security",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "title": "Threat actors use AI-assisted framework to target Linux systems",
+  "published": "2026-12-01T17:34:57-05:00"
+ },
+ {
+  "feed": "Amazon Security",
+  "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+  "title": "Announcing the general availability of AWS Assurance",
+  "published": "2026-12-01T13:33:39-05:00"
+ },
+ {
+  "feed": "Offensive Security",
+  "link": "https://www.offsec.com/blog/build-a-repeatable-cybersecurity-onboarding-program/",
+  "title": "How to Build a Repeatable Cybersecurity Onboarding Program",
+  "published": "2026-12-01T08:18:15-05:00"
+ },
+ {
+  "feed": "Talos Intelligence",
+  "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+  "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+  "published": "2026-12-01T06:00:00-05:00"
+ },
+ {
+  "feed": "CrowdStrike",
+  "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+  "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+  "published": "2026-12-01T01:00:00-05:00"
+ },
+ {
+  "feed": "Github Security Blog",
+  "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "published": "2026-11-30T11:00:00-05:00"
+ },
+ {
+  "feed": "Offensive Security",
+  "link": "https://www.offsec.com/blog/node2shell-the-brotli-decoder-flaw-cve2026111497/",
+  "title": "Node2Shell: The Brotli Decoder Flaw Behind CVE-2026-111497",
+  "published": "2026-11-30T10:42:25-05:00"
+ },
+ {
+  "feed": "CrowdStrike",
+  "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+  "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+  "published": "2026-11-30T03:00:00-05:00"
+ },
+ {
+  "feed": "Troy Hunt",
+  "link": "https://www.troyhunt.com/weekly-update-532/",
+  "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+  "published": "2026-11-29T23:14:45-05:00"
+ },
+ {
+  "feed": "Rosecurify",
+  "link": "https://rosecurify.com/seclog-206/",
+  "title": "Seclog - #206",
+  "published": "2026-11-29T19:00:00-05:00"
+ },
+ {
+  "feed": "Doyensec",
+  "link": "https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html",
+  "title": "Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability",
+  "published": "2026-11-29T18:00:00-05:00"
+ },
+ {
+  "feed": "Joshua Rogers",
+  "link": "https://joshua.hu/firefox-macos-microphone-flickering-prefer-voice-stream-with-processing",
+  "title": "Firefox\u2019s microphone flickering on and off on macOS",
+  "published": "2026-11-29T08:00:00-05:00"
+ },
+ {
+  "feed": "SentinelOne",
+  "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8/",
+  "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",
+  "published": "2026-11-27T09:00:00-05:00"
+ },
+ {
+  "feed": "Schneier on Security",
+  "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+  "title": "Recent Outages Have Economic Causes",
+  "published": "2026-11-27T07:02:23-05:00"
+ },
+ {
+  "feed": "Moonlock",
+  "link": "https://moonlock.com/malicious-ads-claude-codex-homebrew",
+  "title": "Malicious ads for Claude, Homebrew, and Codex are spreading a Mac stealer",
+  "published": "2026-11-26T22:00:00-05:00"
+ },
+ {
+  "feed": "Amazon Security",
+  "link": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
+  "title": "Make post-quantum cryptography updates routine with AWS-LC",
+  "published": "2026-11-25T19:15:29-05:00"
+ },
+ {
+  "feed": "Aikido",
+  "link": "https://www.aikido.dev/blog/vulnerability-response-readiness",
+  "title": "Response readiness starts before the next 2shell appears",
+  "published": "2026-11-25T13:54:00-05:00"
+ },
+ {
+  "feed": "Onyphe",
+  "link": "https://blog.onyphe.io/en/artex-cyberstrikeai-pentagi-and-beyond-mapping-exposed-offensive-ai-frameworks/",
+  "title": "ARTEX, CyberStrikeAI, PentAGI and Beyond: Mapping Exposed Offensive AI Frameworks",
+  "published": "2026-11-25T09:38:44-05:00"
+ },
+ {
+  "feed": "Bishop Fox Security",
+  "link": "https://bishopfox.com/blog/icsscanner-safe-vulnerability-scanning-ics-ot",
+  "title": "icsScanner: Safe Active Vulnerability Scanning for ICS and OT Networks",
+  "published": "2026-11-25T09:00:00-05:00"
+ },
+ {
+  "feed": "Talos Intelligence",
+  "link": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
+  "title": "Securing Grandma's groceries with Pierre Cadieux",
+  "published": "2026-11-25T06:00:00-05:00"
+ },
+ {
+  "feed": "Praetorian",
+  "link": "https://www.praetorian.com/blog/cve-2026-119618-2/",
+  "title": "Understanding the Root Cause of CVE\u20112026\u2011119618",
+  "published": "2026-11-24T16:16:56-05:00"
+ },
+ {
+  "feed": "Aikido",
+  "link": "https://www.aikido.dev/blog/hugging-face-phishing-pages",
+  "title": "Attackers use Hugging Face\u2019s AI to make phishing pages",
+  "published": "2026-11-24T11:44:00-05:00"
+ },
+ {
+  "feed": "Offensive Security",
+  "link": "https://www.offsec.com/blog/divd-attack/",
+  "title": "An AI Agent Broke Into a Security Nonprofit. Here\u2019s What Kept the Damage Contained.",
+  "published": "2026-11-24T09:27:58-05:00"
+ },
+ {
+  "feed": "Ars Technica Security",
+  "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+  "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+  "published": "2026-11-24T07:30:05-05:00"
+ },
+ {
+  "feed": "Schneier on Security",
+  "link": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+  "title": "We Get the Infrastructure We Pay For",
+  "published": "2026-11-24T07:06:50-05:00"
+ },
+ {
+  "feed": "Eye Security Research",
+  "link": "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/",
+  "title": "Unauthenticated remote code execution vulnerability in GeoServer",
+  "published": "2026-11-24T04:30:04-05:00"
+ },
+ {
+  "feed": "Infernux Blog",
+  "link": "https://infernux.no/blog/claude-code-status-led/",
+  "title": "Showing AI coding session status using Sidepulse Dot on Windows",
+  "published": "2026-11-23T19:00:00-05:00"
+ },
+ {
+  "feed": "White Knight Labs",
+  "link": "https://whiteknightlabs.com/2026/11/23/amsi-memory-patching-refrain/",
+  "title": "AMSI Memory Patching Refrain",
+  "published": "2026-11-23T10:06:18-05:00"
+ },
+ {
+  "feed": "Cloudflare",
+  "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+  "title": "Probing DNS at Cloudflare",
+  "published": "2026-11-23T09:00:00-05:00"
+ },
+ {
+  "feed": "Elastic Security Labs",
+  "link": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
+  "title": "Press play on Elastic Security 9.6, banger after banger",
+  "published": "2026-11-23T07:34:52-05:00"
+ },
+ {
+  "feed": "Troy Hunt",
+  "link": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
+  "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
+  "published": "2026-11-23T02:58:47-05:00"
+ },
+ {
+  "feed": "Greynoise",
+  "link": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+  "title": "99 IPs but a C2 ain\u2019t one: An Active Intrusion Campaign Against Check Point Security Management Servers",
+  "published": "2026-11-22T19:00:00-05:00"
+ },
+ {
+  "feed": "Troy Hunt",
+  "link": "https://www.troyhunt.com/weekly-update-531/",
+  "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
+  "published": "2026-11-22T00:24:12-05:00"
+ },
+ {
+  "feed": "Rosecurify",
+  "link": "https://rosecurify.com/seclog-205/",
+  "title": "Seclog - #205",
+  "published": "2026-11-21T19:00:00-05:00"
+ },
+ {
+  "feed": "Joshua Rogers",
+  "link": "https://joshua.hu/fixing-google-feedburner-cache-problem-atom-rss",
+  "title": "Fixing Google\u2019s Feedburner problem, and caching that half works",
+  "published": "2026-11-21T08:00:00-05:00"
+ },
+ {
+  "feed": "Krebs on Security",
+  "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+  "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
+  "published": "2026-11-20T19:36:39-05:00"
+ },
+ {
+  "feed": "Onyphe",
+  "link": "https://blog.onyphe.io/en/nginx2root-mechanism-exploitation-constraints-and-exposure/",
+  "title": "NGINX2Root : Mechanism, Exploitation Constraints, and Exposure",
+  "published": "2026-11-20T06:00:00-05:00"
+ },
+ {
+  "feed": "Moonlock",
+  "link": "https://moonlock.com/hackers-trick-mac-users-installing-malware",
+  "title": "Hackers increasingly rely on ClickFix and scams to trick Mac users",
+  "published": "2026-11-19T22:00:00-05:00"
+ },
+ {
+  "feed": "Moonlock",
+  "link": "https://moonlock.com/optimizely-hack-cnn-zoom-spread-malware",
+  "title": "Optimizely hack made sites like CNN, Zoom and IKEA spread malware",
+  "published": "2026-11-19T22:00:00-05:00"
+ },
+ {
+  "feed": "Varonis",
+  "link": "https://www.varonis.com/blog/azure-token-exposure-in-windows-processes",
+  "title": "Hunting Azure Tokens in Unexpected Windows Processes",
+  "published": "2026-11-19T19:00:00-05:00"
+ },
+ {
+  "feed": "Eclypsium",
+  "link": "https://eclypsium.com/podcasts/patching-challenges-in-modern-enterprises-bts-86/",
+  "title": "Patching Challenges in Modern Enterprises - BTS #86",
+  "published": "2026-11-19T16:08:48-05:00"
+ },
+ {
+  "feed": "Palo Alto Networks",
+  "link": "https://www.paloaltonetworks.com/blog/2026/11/palo-alto-networks-firewalls-integrate-with-aws-transit-gateway-context-sharing/",
+  "title": "Real-Time Policy Enforcement: Palo Alto Networks Firewalls Integrate with AWS Transit Gateway Context Sharing",
+  "published": "2026-11-19T14:16:31-05:00"
+ },
+ {
+  "feed": "TrustedSec",
+  "link": "https://trustedsec.com/blog/accuracy-through-volume-of-fire",
+  "title": "Accuracy Through Volume of Fire",
+  "published": "2026-11-19T00:00:00-05:00"
+ },
+ {
+  "feed": "Fastly",
+  "link": "https://www.fastly.com/blog/fastlys-virtual-patch-for-java4shell-cve-2026-114938/",
+  "title": "Fastly\u2019s Virtual Patch for Java4Shell (CVE-2026-114938)",
+  "published": "2026-11-18T19:00:00-05:00"
+ },
+ {
+  "feed": "Zero Day Initiative",
+  "link": "https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes",
+  "title": "Hostile Inference: Exploiting Docker Model Runner for Container Escapes",
+  "published": "2026-11-18T12:23:52-05:00"
+ },
+ {
+  "feed": "Mend",
+  "link": "https://www.mend.io/blog/java4shell-cve-2026-114938/",
+  "title": "CVE-2026-114938 (Java4Shell): Heap overflow in OpenJDK\u2019s Base64 decoder",
+  "published": "2026-11-18T10:41:13-05:00"
+ },
+ {
+  "feed": "Google Safety & Security",
+  "link": "https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-tips/",
+  "title": "Cybersecurity tips and tools to keep you safe online",
+  "published": "2026-11-18T09:00:00-05:00"
+ },
+ {
+  "feed": "Escape DAST",
+  "link": "https://escape.tech/blog/escape-research-found-a-disk-fill-and-a-pkce-bypass-in-keycloak-theyre-now-cve-2026-110932-and-cve-2026-125652/",
+  "title": "Escape research found a disk fill and a PKCE bypass in Keycloak. They're now CVE-2026-110932 and CVE-2026-125652.",
+  "published": "2026-11-18T04:23:45-05:00"
+ },
+ {
+  "feed": "Mend",
+  "link": "https://www.mend.io/blog/microsoft-agent-framework-pypi-credential-stealer/",
+  "title": "Microsoft agent-framework on PyPI: .pth hook steals Azure and CI credentials",
+  "published": "2026-11-18T03:53:25-05:00"
+ },
+ {
+  "feed": "Krebs on Security",
+  "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+  "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+  "published": "2026-11-17T21:52:04-05:00"
+ },
+ {
+  "feed": "Auth0",
+  "link": "https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/",
+  "title": "Legacy Factors Fail in CIAM. Passkeys Are the Answer",
+  "published": "2026-11-17T19:00:00-05:00"
+ },
+ {
+  "feed": "Okta Security",
+  "link": "https://sec.okta.com/articles/2026/11/nginx2root-nginx-rce-security-updates/",
+  "title": "NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)",
+  "published": "2026-11-17T19:00:00-05:00"
+ },
+ {
+  "feed": "Elastic Security Labs",
+  "link": "https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published",
+  "title": "We caught the agent-framework PyPI compromise six minutes after it published",
+  "published": "2026-11-17T19:00:00-05:00"
+ },
+ {
+  "feed": "Greynoise",
+  "link": "https://www.greynoise.io/blog/global-event-java4shell-cve-2026-114938-live-activity-report",
+  "title": "Global Event: Java4Shell (CVE-2026-114938) Live Activity Report",
+  "published": "2026-11-17T19:00:00-05:00"
+ },
+ {
+  "feed": "Varonis",
+  "link": "https://www.varonis.com/blog/java4shell-overflow",
+  "title": "Java4Shell: Reproducing the Overflow and What It Means for Databases",
+  "published": "2026-11-17T19:00:00-05:00"
+ },
+ {
+  "feed": "Ars Technica Security",
+  "link": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
+  "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
+  "published": "2026-11-17T17:32:16-05:00"
+ },
+ {
+  "feed": "SentinelOne",
+  "link": "https://www.sentinelone.com/blog/java4shell-vulnerability-in-openjdk-enables-rce-on-avx-512-cpus/",
+  "title": "Defending Against Java4Shell: Vulnerability in OpenJDK Enables RCE on AVX-512 CPUs",
+  "published": "2026-11-17T17:19:19-05:00"
+ },
+ {
+  "feed": "Github Security Blog",
+  "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+  "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
+  "published": "2026-11-17T13:29:29-05:00"
+ },
+ {
+  "feed": "Github Security Blog",
+  "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+  "title": "Building the Agent Host Protocol for sessions that continue across devices",
+  "published": "2026-11-17T13:20:40-05:00"
+ },
+ {
+  "feed": "Eclypsium",
+  "link": "https://eclypsium.com/blog/cron-persistence-network-appliances/",
+  "title": "Cron Is A Sneaky Way Malware Persists on Your Network Appliances",
+  "published": "2026-11-17T12:15:00-05:00"
+ },
+ {
+  "feed": "Ars Technica Security",
+  "link": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
+  "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+  "published": "2026-11-17T09:00:29-05:00"
+ },
+ {
+  "feed": "Bishop Fox Security",
+  "link": "https://bishopfox.com/blog/tracing-cves-to-deployed-code",
+  "title": "Patch Me If You Can: Tracing CVEs to Deployed Code",
+  "published": "2026-11-17T09:00:00-05:00"
+ },
+ {
+  "feed": "NVISO Labs",
+  "link": "https://blog.nviso.eu/2026/11/17/reducing-microsoft-sentinel-costs-without-compromising-detection-part-3-the-dns-quest/",
+  "title": "Reducing Microsoft Sentinel Costs Without Compromising Detection \u2013 Part 3: The DNS Quest",
+  "published": "2026-11-17T08:25:03-05:00"
+ },
+ {
+  "feed": "Okta Security",
+  "link": "https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/",
+  "title": "Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)",
+  "published": "2026-11-16T19:00:00-05:00"
+ },
+ {
+  "feed": "Sansec Threat Research",
+  "link": "https://sansec.io/research/rootways-authorize-net-apple-pay-ssrf",
+  "title": "Rootways Authorize.net CIM: Apple Pay SSRF exploited on Magento stores",
+  "published": "2026-11-16T19:00:00-05:00"
+ },
+ {
+  "feed": "Varonis",
+  "link": "https://www.varonis.com/blog/themailer-ai-phishing-kit",
+  "title": "Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models",
+  "published": "2026-11-16T19:00:00-05:00"
+ },
+ {
+  "feed": "DarkRelay",
+  "link": "https://www.darkrelay.com/post/junior-pentester-learning-path",
+  "title": "Junior Pentester Learning Path: What You Cover, Learn, and Gain",
+  "published": "2026-11-16T05:49:10-05:00"
+ },
+ {
+  "feed": "Rosecurify",
+  "link": "https://rosecurify.com/seclog-204/",
+  "title": "Seclog - #204",
+  "published": "2026-11-15T19:00:00-05:00"
+ },
+ {
+  "feed": "SentinelOne",
+  "link": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/",
+  "title": "ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage",
+  "published": "2026-11-13T16:23:19-05:00"
+ },
+ {
+  "feed": "Meta Security",
+  "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
+  "title": "Cuttlefish on Mac: Running Android\u2019s Virtual Device Framework Natively on Apple Silicon",
+  "published": "2026-11-13T12:00:39-05:00"
+ },
+ {
+  "feed": "Elastic Security Labs",
+  "link": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+  "published": "2026-11-13T10:27:20-05:00"
+ },
+ {
+  "feed": "Okta Security",
+  "link": "https://sec.okta.com/articles/2026/11/linux-kernel-tcp-flaw-cve-2026-98432/",
+  "title": "Linux Kernel TCP Flaw (CVE-2026-98432)",
+  "published": "2026-11-12T19:00:00-05:00"
+ },
+ {
+  "feed": "Greynoise",
+  "link": "https://www.greynoise.io/blog/global-event-n-able-n-central-live-activity-report",
+  "title": "Global Event: N-able N-central Live Activity Report",
+  "published": "2026-11-12T19:00:00-05:00"
+ },
+ {
+  "feed": "Praetorian",
+  "link": "https://www.praetorian.com/blog/cve-2026-119618/",
+  "title": "CVE-2026-119618: What We Know About the Critical Apache mod_http2 Race Condition",
+  "published": "2026-11-12T09:16:26-05:00"
+ },
+ {
+  "feed": "Google Safety & Security",
+  "link": "https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections/",
+  "title": "Designing for privacy on intelligent eyewear",
+  "published": "2026-11-12T09:00:00-05:00"
+ },
+ {
+  "feed": "Eye Security Research",
+  "link": "https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/",
+  "title": "Machine speed: how we defended against an AI-driven attack",
+  "published": "2026-11-12T08:00:52-05:00"
+ },
+ {
+  "feed": "NVISO Labs",
+  "link": "https://blog.nviso.eu/2026/11/12/breaking-the-semantic-cache-a-litellm-case-study-cve-2026-89032/",
+  "title": "Breaking the Semantic Cache: A LiteLLM Case Study (CVE-2026-89032)",
+  "published": "2026-11-12T07:16:18-05:00"
+ },
+ {
+  "feed": "Doyensec",
+  "link": "https://blog.doyensec.com/2026/11/12/protospector.html",
+  "title": "Introducing ProtoSpector: A Burp Suite Extension for Analyzing, Tampering With, and Testing Protobuf and gRPC Traffic",
+  "published": "2026-11-11T18:00:00-05:00"
+ },
+ {
+  "feed": "DarkRelay",
+  "link": "https://www.darkrelay.com/post/volt-typhoon-living-on-the-edge-apt-weaponize-network-appliances",
+  "title": "Living on the Edge: How APT Groups Weaponize Network Appliances",
+  "published": "2026-11-11T01:48:27-05:00"
+ },
+ {
+  "feed": "Eclypsium",
+  "link": "https://eclypsium.com/blog/php2shell-network-appliances-status/",
+  "title": "Php2shell: A Network Edge Risk Playbook",
+  "published": "2026-11-10T14:30:00-05:00"
+ },
+ {
+  "feed": "Zero Day Initiative",
+  "link": "https://www.thezdi.com/blog/2026/11/10/the-november-2026-security-update-review",
+  "title": "The November 2026 Security Update Review",
+  "published": "2026-11-10T14:02:41-05:00"
+ },
+ {
+  "feed": "Escape DAST",
+  "link": "https://escape.tech/blog/escape-research-found-a-scope-bypass-that-made-gitea-s-restricted-tokens-full-admins-it-s-now-cve-2026-117635/",
+  "title": "Escape research found a scope bypass that made Gitea's restricted tokens full admins. It's now CVE-2026-117635.",
+  "published": "2026-11-10T04:21:44-05:00"
+ },
+ {
+  "feed": "Trail of Bits",
+  "link": "https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/",
+  "title": "After Binance, check what your signing systems can approve",
+  "published": "2026-11-06T07:00:00-05:00"
+ },
+ {
+  "feed": "DarkRelay",
+  "link": "https://www.darkrelay.com/post/cybersecurity-beginner-kickstart-career-darkrelay",
+  "title": "Cybersecurity Beginner Path: Networking, Linux, and First Recon Habits",
+  "published": "2026-11-06T01:48:02-05:00"
+ },
+ {
+  "feed": "Sam Curry",
+  "link": "https://samcurry.net/wardogs",
+  "title": "Leaking the WARDOGS Server Binary via Remote Code Execution on a Hosting Partner",
+  "published": "2026-11-05T19:00:00-05:00"
+ },
+ {
+  "feed": "watchTowr Labs",
+  "link": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+  "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
+  "published": "2026-11-05T16:19:58-05:00"
+ },
+ {
+  "feed": "Escape DAST",
+  "link": "https://escape.tech/blog/launching-continuous-ai-pentesting/",
+  "title": "Launching Continuous AI Pentesting: sharper with every finding, auditable with every release",
+  "published": "2026-11-05T07:54:40-05:00"
+ },
+ {
+  "feed": "PortSwigger",
+  "link": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+  "title": "Making HTTP header injection critical with one prompt",
+  "published": "2026-11-04T10:12:29-05:00"
+ },
+ {
+  "feed": "White Knight Labs",
+  "link": "https://whiteknightlabs.com/2026/11/04/exploiting-php-foundational-vulnerabilities/",
+  "title": "Exploiting PHP Foundational Vulnerabilities",
+  "published": "2026-11-04T09:46:05-05:00"
+ },
+ {
+  "feed": "Sicuranext Blog",
+  "link": "https://blog.sicuranext.com/when-investigating-novel-0-days-leads-to-the-discovery-of-novel-0-days/",
+  "title": "When investigating novel 0-days leads to the discovery of novel 0-days",
+  "published": "2026-11-04T03:47:21-05:00"
+ },
+ {
+  "feed": "Trail of Bits",
+  "link": "https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/",
+  "title": "The cryptography behind electronic voting (and why paper ballots are still essential)",
+  "published": "2026-11-03T07:00:00-05:00"
+ },
+ {
+  "feed": "Compass Security Blog",
+  "link": "https://blog.compass-security.com/2026/11/security-monitoring-of-ai-agents-in-microsoft-defender-xdr/",
+  "title": "Security Monitoring of AI Agents in Microsoft Defender XDR",
+  "published": "2026-11-03T03:00:00-05:00"
+ },
+ {
+  "feed": "Binarly",
+  "link": "https://www.binarly.io/blog/zyxel-gs1900-rce-cve-2026-107441",
+  "title": "Pre-Auth RCE in Zyxel GS1900 Exploited in the Wild as a Zero-Day",
+  "published": "2026-11-03T00:22:44-05:00"
+ },
+ {
+  "feed": "Palo Alto Networks",
+  "link": "https://www.paloaltonetworks.com/blog/2026/11/guiding-customers-through-critical-php-vulnerabilities/",
+  "title": "Guiding Customers Through Critical PHP Vulnerabilities",
+  "published": "2026-11-02T11:59:18-05:00"
+ },
+ {
+  "feed": "Trail of Bits",
+  "link": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
+  "title": "Backporting security fixes at scale with Codex",
+  "published": "2026-11-02T07:00:00-05:00"
+ },
+ {
+  "feed": "Fastly",
+  "link": "https://www.fastly.com/blog/try-fastly-platform-free-aws-account/",
+  "title": "Try the Fastly Platform Free with your AWS Account",
+  "published": "2026-11-01T19:00:00-05:00"
+ },
+ {
+  "feed": "Kevin Beaumont",
+  "link": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2?source=rss-7db6d2df42a6------2",
+  "title": "Anthropic hacked to deliver remote access trojan to Claude developer laptops worldwide",
+  "published": "2026-10-30T06:08:04-04:00"
+ },
+ {
+  "feed": "Infernux Blog",
+  "link": "https://infernux.no/blog/defenderxdr-cdrfields/",
+  "title": "Defender XDR - New custom detection rule fields",
+  "published": "2026-10-29T20:00:00-04:00"
+ },
+ {
+  "feed": "Hybrid Analysis Blog",
+  "link": "https://hybrid-analysis.blogspot.com/2026/10/seo-poisoning-campaign-targets-deepseek.html",
+  "title": "SEO Poisoning Campaign Targets DeepSeek Users: Chinese Threat Actor Deploys Kong RAT via Multi-Stage Attacks",
+  "published": "2026-10-28T10:26:39-04:00"
+ },
+ {
+  "feed": "Snyk",
+  "link": "https://snyk.io/blog/snyk-unfiltered-customer-summit/",
+  "title": "Snyk UNFILTERED: Inside Our First-Ever Customer Summit",
+  "published": "2026-10-27T20:00:00-04:00"
+ },
+ {
+  "feed": "Praetorian",
+  "link": "https://www.praetorian.com/blog/php2shell/",
+  "title": "php2shell in Practice: Exploitable, Conditional, and Hard to Mass-Exploit",
+  "published": "2026-10-27T15:31:40-04:00"
+ },
+ {
+  "feed": "Zero Day Initiative",
+  "link": "https://www.thezdi.com/blog/2026/10/20/cve-2026-35273-ssrf-to-rce-in-oracle-peoplesoft",
+  "title": "CVE-2026-35273: SSRF to RCE in Oracle PeopleSoft",
+  "published": "2026-10-27T12:39:07-04:00"
+ },
+ {
+  "feed": "Sicuranext Blog",
+  "link": "https://blog.sicuranext.com/php2shell-node2shell-from-leak-to-exploits-in-the-wild/",
+  "title": "Two RCEs, one Wednesday: responsible disclosure has run out of time",
+  "published": "2026-10-27T11:57:06-04:00"
+ },
+ {
+  "feed": "Doyensec",
+  "link": "https://blog.doyensec.com/2026/10/27/electrong-oss.html",
+  "title": "ElectroNG is now open source!",
+  "published": "2026-10-26T19:00:00-04:00"
+ },
+ {
+  "feed": "Snyk",
+  "link": "https://snyk.io/blog/php-patches-critical-unauthenticated-rces/",
+  "title": "PHP Patches Two Critical Unauthenticated RCEs (CVE-2026-109618, CVE-2026-109619): [Updated for CVE-2026-115560]",
+  "published": "2026-10-26T00:00:00-04:00"
+ },
+ {
+  "feed": "Onyphe",
+  "link": "https://blog.onyphe.io/en/cobalt-strike-in-microsoft-google-clothing-with-onyphe-and-claude-code/",
+  "title": "Hunting Cobalt Strike in Microsoft and Google clothing, with ONYPHE and Claude Code",
+  "published": "2026-10-22T09:59:12-04:00"
+ },
+ {
+  "feed": "Eye Security Research",
+  "link": "https://labs.eye.security/php2shell-our-assessment-of-the-risk-for-systems-running-php/",
+  "title": "PHP2Shell: Our assessment of the risk for systems running PHP",
+  "published": "2026-10-22T08:34:33-04:00"
+ },
+ {
+  "feed": "Fastly",
+  "link": "https://www.fastly.com/blog/cves-and-good-corporate-citizenship/",
+  "title": "CVEs and Good Corporate Citizenship",
+  "published": "2026-10-21T20:00:00-04:00"
+ },
+ {
+  "feed": "Sansec Threat Research",
+  "link": "https://sansec.io/research/php2shell",
+  "title": "PHP2Shell: PHP RCE (CVE-2026-109618, CVE-2026-109619)",
+  "published": "2026-10-20T20:00:00-04:00"
+ },
+ {
+  "feed": "RCE Security",
+  "link": "https://www.rcesecurity.com/2026/10/imperia-cms-siteactive-template-unauthenticated-ssti-rce-cve-2026-110355/",
+  "title": "Imperia CMS SiteActive TEMPLATE Unauthenticated SSTI Remote Code Execution (CVE-2026-110355)",
+  "published": "2026-10-19T20:00:00-04:00"
+ },
+ {
+  "feed": "RCE Security",
+  "link": "https://www.rcesecurity.com/advisories/cve-2026-110355/",
+  "title": "Imperia CMS <= 11.7.2 SiteActive TEMPLATE Unauthenticated SSTI Remote Code Execution",
+  "published": "2026-10-19T20:00:00-04:00"
+ },
+ {
+  "feed": "Zero Salarium",
+  "link": "https://www.zerosalarium.com/2026/10/PhantomBuffer-Effective-EDR-Evasion-Stealth-Injection.html",
+  "title": "PhantomBuffer: Effective EDR Evasion Through Stealth Injection",
+  "published": "2026-10-17T22:20:28-04:00"
+ },
+ {
+  "feed": "Paultendo",
+  "link": "https://paultendo.github.io/posts/getwill-the-work-around-the-will/",
+  "title": "GetWill, and the case for keeping Word open",
+  "published": "2026-10-17T20:00:00-04:00"
+ },
+ {
+  "feed": "Black Lantern Security",
+  "link": "https://blog.blacklanternsecurity.com/p/iis-shortname-enumeration-in-the",
+  "title": "IIS Shortname Enumeration in the Big \u201826",
+  "published": "2026-10-15T14:53:22-04:00"
+ },
+ {
+  "feed": "Sansec Threat Research",
+  "link": "https://sansec.io/research/blockstrap-magento-rce",
+  "title": "BlockStrap: Magento and Adobe Commerce RCE (CVE-2026-103849)",
+  "published": "2026-10-14T20:00:00-04:00"
+ },
+ {
+  "feed": "Black Lantern Security",
+  "link": "https://blog.blacklanternsecurity.com/p/cve-2026-79957-insecure-direct-object",
+  "title": "CVE-2026-79957 Insecure Direct Object Reference in ServiceNext",
+  "published": "2026-10-14T13:59:44-04:00"
+ },
+ {
+  "feed": "Embrace The Red",
+  "link": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
+  "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
+  "published": "2026-10-13T18:00:40-04:00"
+ },
+ {
+  "feed": "Leviathan Security",
+  "link": "https://www.leviathansecurity.com/blog/october-2026-mobile-platform-security-amp-fraud-prevention-assessment",
+  "title": "October 2026 Mobile Platform Security & Fraud Prevention Assessment",
+  "published": "2026-10-13T16:23:58-04:00"
+ },
+ {
+  "feed": "MaskRay's Blog",
+  "link": "https://maskray.me/blog/who-pays-for-clang",
+  "title": "Who pays for Clang",
+  "published": "2026-10-11T20:00:00-04:00"
+ },
+ {
+  "feed": "MaskRay's Blog",
+  "link": "https://maskray.me/blog/clangir-and-the-cost-of-mlir",
+  "title": "ClangIR and the cost of MLIR",
+  "published": "2026-10-10T20:00:00-04:00"
+ },
+ {
+  "feed": "watchTowr Labs",
+  "link": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
+  "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)",
+  "published": "2026-10-09T13:31:14-04:00"
+ },
+ {
+  "feed": "Infernux Blog",
+  "link": "https://infernux.no/blog/log-baseline/",
+  "title": "Log Baseline 0.5.0 and the log baseline explorer",
+  "published": "2026-10-06T20:00:00-04:00"
+ },
+ {
+  "feed": "watchTowr Labs",
+  "link": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+  "title": "You Won\u2019t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+  "published": "2026-10-06T13:01:36-04:00"
+ },
+ {
+  "feed": "Binary Security",
+  "link": "https://www.binarysecurity.no/posts/2026/10/one-root-case",
+  "title": "Azure\u2019s Weakest Link - Five Full Cross-Tenant Compromises",
+  "published": "2026-10-02T03:00:00-04:00"
+ },
+ {
+  "feed": "Red Siege InfoSec Blog",
+  "link": "https://redsiege.com/blog/2026/10/this-is-not-the-access-policy-youre-looking-for/",
+  "title": "This is not the Access Policy you\u2019re looking for",
+  "published": "2026-10-01T14:32:43-04:00"
+ },
+ {
+  "feed": "Embrace The Red",
+  "link": "https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/",
+  "title": "From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)",
+  "published": "2026-09-30T17:00:40-04:00"
+ },
+ {
+  "feed": "Voidstar Security Research Blog",
+  "link": "https://voidstarsec.com/blog/arm-tracing-etm-itm",
+  "title": "Following the Instructions: Live ARM Tracing with the ETM, ITM, and TPIU",
+  "published": "2026-09-29T02:00:00-04:00"
+ },
+ {
+  "feed": "Zero Salarium",
+  "link": "https://www.zerosalarium.com/2026/09/edr-evasion-process-injection-without-WriteProcessMemory.html",
+  "title": "EDR Evasion: Process Injection Without WriteProcessMemory",
+  "published": "2026-09-26T23:27:13-04:00"
+ },
+ {
+  "feed": "Star Labs",
+  "link": "https://starlabs.sg/blog/2026/09-dirty-cert-cisco-smart-software-managers-silently-patched-rce/",
+  "title": "Dirty Cert: Cisco Smart Software Manager's Silently Patched RCE",
+  "published": "2026-09-23T20:00:00-04:00"
+ },
+ {
+  "feed": "Star Labs",
+  "link": "https://starlabs.sg/blog/2026/09-how-i-found-a-113337-af_alg-linux-local-privilege-escalation-before-copy-fail/",
+  "title": "How I Found a $113,337 AF_ALG Linux Local Privilege Escalation Before Copy Fail",
+  "published": "2026-09-23T20:00:00-04:00"
+ },
+ {
+  "feed": "Voidstar Security Research Blog",
+  "link": "https://voidstarsec.com/blog/scapy-spi-reconstruction",
+  "title": "Extending Scapy for Hardware Reverse Engineering",
+  "published": "2026-09-23T02:00:00-04:00"
+ },
+ {
+  "feed": "Arch Cloud Labs",
+  "link": "https://www.archcloudlabs.com/projects/rc-kernel/",
+  "title": "Testing BTRFS w/ Release Candidate Kernels on Arch Linux",
+  "published": "2026-09-23T00:00:00-04:00"
+ },
+ {
+  "feed": "Project Black",
+  "link": "https://projectblack.io/blog/ensure-administrative-accounts-are-cloud-only/",
+  "title": "Should I Azure AD Sync/Entra Cloud Sync Domain Admins?",
+  "published": "2026-09-21T23:59:10-04:00"
+ },
+ {
+  "feed": "MaskRay's Blog",
+  "link": "https://maskray.me/blog/linker-io-tricks-and-their-downsides",
+  "title": "Linker I/O tricks and their downsides",
+  "published": "2026-09-19T20:00:00-04:00"
+ },
+ {
+  "feed": "Bad Privacy",
+  "link": "https://badprivacy.medium.com/will-canada-verify-age-without-collecting-identity-information-1493c944ba23?source=rss-a0e4b15e6995------2",
+  "title": "Will Canada Verify Age Without Collecting Identity Information?",
+  "published": "2026-09-16T10:13:04-04:00"
+ },
+ {
+  "feed": "Apple Security Research",
+  "link": "https://security.apple.com/blog/apple-reference-image",
+  "title": "Apple Reference Image: A New Approach for Verified Photography",
+  "published": "2026-09-14T20:00:00-04:00"
+ },
+ {
+  "feed": "Himanshu Anand",
+  "link": "https://blog.himanshuanand.com/2026/09/i-missed-one-tlb-shootdown/",
+  "title": "I Missed One TLB Shootdown and Somehow Ended Up Controlling a Page Table",
+  "published": "2026-09-12T20:00:00-04:00"
+ },
+ {
+  "feed": "Red Siege InfoSec Blog",
+  "link": "https://redsiege.com/blog/2026/09/improving-your-simple-windows-domain-for-offensive-testing-installing-ms-sql-server-express-on-windows-server-2022-server-core-edition/",
+  "title": "Improving Your Simple Windows Domain for Offensive Testing: Installing MS SQL Server Express on Windows Server 2022 Server Core Edition",
+  "published": "2026-09-03T08:47:12-04:00"
+ },
+ {
+  "feed": "Compass Security Blog",
+  "link": "https://blog.compass-security.com/2026/09/cra-reporting-what-you-need-to-know/",
+  "title": "CRA Reporting \u2013 What you need to know",
+  "published": "2026-09-03T04:02:30-04:00"
+ },
+ {
+  "feed": "clearbluejar's Blog",
+  "link": "https://clearbluejar.github.io/posts/does-abliteration-skew-your-bug-hunting/",
+  "title": "Don't Let Abliteration Abliterate Your Bug Hunting: Discovering Verdict Bias in Uncensored Models",
+  "published": "2026-09-01T02:00:00-04:00"
+ },
+ {
+  "feed": "Hybrid Analysis Blog",
+  "link": "https://hybrid-analysis.blogspot.com/2026/08/hybrid-analysis-reengineered.html",
+  "title": "Hybrid Analysis, Reengineered",
+  "published": "2026-08-31T16:09:08-04:00"
+ },
+ {
+  "feed": "Boschko Security Blog",
+  "link": "https://boschko.ca/g1-ble-rce/",
+  "title": "UniBLEed: Unauthenticated Root RCE on Any Unitree G1 Humanoid Robot Within Bluetooth Range",
+  "published": "2026-08-27T12:13:22-04:00"
+ },
+ {
+  "feed": "Himanshu Anand",
+  "link": "https://blog.himanshuanand.com/2026/08/a-fake-resume-invoked-chinas-defence-tech-elite-then-installed-vshell/",
+  "title": "a fake resume invoked China's defence-tech elite, then installed VShell",
+  "published": "2026-08-26T20:00:00-04:00"
+ },
+ {
+  "feed": "Himanshu Anand",
+  "link": "https://blog.himanshuanand.com/2026/08/i-had-some-free-time-so-i-tried-to-pwn-v8/",
+  "title": "I had some free time, so I tried to pwn V8",
+  "published": "2026-08-25T20:00:00-04:00"
+ },
+ {
+  "feed": "PortSwigger",
+  "link": "https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently",
+  "title": "What's in a tag name? JavaScript, apparently",
+  "published": "2026-08-25T10:24:32-04:00"
+ },
+ {
+  "feed": "White Knight Labs",
+  "link": "https://whiteknightlabs.com/2026/08/17/uefi-vulnerability-analysis-using-ai-part-4-building-the-application/",
+  "title": "UEFI Vulnerability Analysis using AI Part 4: Building the Application",
+  "published": "2026-08-17T12:50:41-04:00"
+ },
+ {
+  "feed": "Red Siege InfoSec Blog",
+  "link": "https://redsiege.com/blog/2026/08/improving-your-simple-windows-domain-for-offensive-testing-sysmon/",
+  "title": "Improving Your Simple Windows Domain for Offensive Testing: Sysmon",
+  "published": "2026-08-13T14:49:31-04:00"
+ },
+ {
+  "feed": "Hunt and Hackett",
+  "link": "https://www.huntandhackett.com/blog/lpaccom-part-1",
+  "title": "On COM/WinRT initialization, apartments, and lpacCom capability bypasses, Part 1",
+  "published": "2026-08-13T03:55:38-04:00"
+ },
+ {
+  "feed": "Binarly",
+  "link": "https://www.binarly.io/blog/uefi-vulnerability-discovery-ai",
+  "title": "Can AI Hack Firmware? Evaluating LLMs on UEFI Vulnerability Discovery",
+  "published": "2026-08-12T09:26:37-04:00"
+ },
+ {
+  "feed": "Mozilla Security",
+  "link": "https://blog.mozilla.org/security/2026/08/10/updated-gpg-key-for-signing-firefox-and-thunderbird-releases/",
+  "title": "Updated GPG key for signing Firefox and Thunderbird Releases",
+  "published": "2026-08-10T14:37:53-04:00"
+ },
+ {
+  "feed": "Teleport Blog",
+  "link": "https://goteleport.com/blog/ncc-cryptography-audit-go-ssh/",
+  "title": "How Two Small Bugs Led to a Critical Vulnerability and a Cryptography Audit of Go\u2019s SSH Library",
+  "published": "2026-08-09T20:00:00-04:00"
+ },
+ {
+  "feed": "Binarly",
+  "link": "https://www.binarly.io/blog/signature-verification-bypass-in-u-boot-spl",
+  "title": "Hidden beneFITs: Bypassing Signature Verification in U-Boot SPL",
+  "published": "2026-08-06T00:46:28-04:00"
+ },
+ {
+  "feed": "PortSwigger",
+  "link": "https://portswigger.net/research/crlf-powered-desync-attacks",
+  "title": "CRLF-Powered Desync Attacks: Beheading HTTP Streams",
+  "published": "2026-08-05T19:30:00-04:00"
+ },
+ {
+  "feed": "Dark Navy",
+  "link": "https://www.darknavy.org/blog/dognavy_cybergym_technical_report/",
+  "title": "DoGNAVY CyberGym Technical Report",
+  "published": "2026-08-05T02:57:28-04:00"
+ },
+ {
+  "feed": "Compass Security Blog",
+  "link": "https://blog.compass-security.com/2026/08/pipeleek-v1-release/",
+  "title": "Pipeleek v1 Release",
+  "published": "2026-08-04T03:00:00-04:00"
+ },
+ {
+  "feed": "RME-DisCo Research Group",
+  "link": "https://reversea.me/index.php/bringing-structure-to-memory-forensics-a-five-phase-mitre-attck-aligned-workflow/",
+  "title": "Bringing Structure to Memory Forensics: A Five-Phase, MITRE ATT&CK-Aligned Workflow",
+  "published": "2026-08-03T06:16:47-04:00"
+ },
+ {
+  "feed": "Project Black",
+  "link": "https://projectblack.io/blog/bypassing-hotel-wi-fi-captive-portals/",
+  "title": "Guide to Bypassing Hotel Wi-Fi Captive Portals (With Permission)",
+  "published": "2026-08-02T06:54:20-04:00"
+ },
+ {
+  "feed": "s3cur3th1ssh1t's Blog",
+  "link": "https://s3cur3th1ssh1t.github.io/The_Risk_of_Fine_Tuned_Open_Weight_Models/",
+  "title": "The Risk of Fine-Tuned Open-Weight Models",
+  "published": "2026-08-01T20:00:00-04:00"
+ },
+ {
+  "feed": "Dark Navy",
+  "link": "https://www.darknavy.org/blog/patch_in_exploit_out_how_deepsec_reconstructed_the_pwn2own_microsoft_edge_sandbox_escape/",
+  "title": "Patch In, Exploit Out: How deepsec Reconstructed the Pwn2Own Microsoft Edge Sandbox Escape",
+  "published": "2026-07-31T04:12:00-04:00"
+ },
+ {
+  "feed": "Embrace The Red",
+  "link": "https://embracethered.com/blog/posts/2026/pipewire-flatpak-linux-sandbox-escape-cve-2026-5674/",
+  "title": "Escaping Linux Sandboxes via PipeWire (CVE-2026-5674)",
+  "published": "2026-07-30T12:00:00-04:00"
+ },
+ {
+  "feed": "Kevin Beaumont",
+  "link": "https://doublepulsar.com/adform-compromised-to-serve-crypto-stealer-via-supply-chain-attack-2f1ec024f33e?source=rss-7db6d2df42a6------2",
+  "title": "Adform compromised to serve crypto stealer via supply chain attack",
+  "published": "2026-07-30T09:36:19-04:00"
+ },
+ {
+  "feed": "Exodus Blog",
+  "link": "https://blog.exodusintel.com/2026/07/27/from-virtual-share-to-physical-shell-leveraging-windows-inconsistent-access-control-for-lpe/",
+  "title": "From Virtual Share to Physical Shell: Leveraging Windows\u2019 Inconsistent Access Control for LPE",
+  "published": "2026-07-27T11:02:32-04:00"
+ },
+ {
+  "feed": "Star Labs",
+  "link": "https://starlabs.sg/blog/2026/07-when-ai-makes-0-days-feel-like-n-days/",
+  "title": "When AI Makes 0-Days Feel Like N-Days",
+  "published": "2026-07-26T20:00:00-04:00"
+ },
+ {
+  "feed": "Zero Salarium",
+  "link": "https://www.zerosalarium.com/2026/07/pe-oopssec-mind-your-pe-guard-your-opsec.html",
+  "title": "PE OopsSec: Mind your PE, guard your OPSEC",
+  "published": "2026-07-22T19:31:21-04:00"
+ },
+ {
+  "feed": "Artem Golubin",
+  "link": "https://rushter.com/blog/domain-whois-information/",
+  "title": "Domain registration information should be transparent",
+  "published": "2026-07-22T11:14:08-04:00"
+ },
+ {
+  "feed": "Black Lantern Security",
+  "link": "https://blog.blacklanternsecurity.com/p/cve-2026-12118-ibm-webmethods-integration",
+  "title": "CVE-2026-12118 - IBM webMethods Integration Server: Pre-Auth RCE via WmServiceMock",
+  "published": "2026-07-21T14:37:00-04:00"
+ },
+ {
+  "feed": "H\u00e9ber J\u00falio",
+  "link": "https://heberjulio65.medium.com/oscp-the-good-very-good-and-the-bad-7f051edbf1a9?source=rss-9f67a7e42032------2",
+  "title": "OSCP \u2014 The Good, Very Good, and the Bad",
+  "published": "2026-07-21T13:15:41-04:00"
+ },
+ {
+  "feed": "Sicuranext Blog",
+  "link": "https://blog.sicuranext.com/patching-wp2shell-in-the-dark-using-pai/",
+  "title": "Patching WP2Shell in the dark using PAI",
+  "published": "2026-07-21T06:13:13-04:00"
+ },
+ {
+  "feed": "Exodus Blog",
+  "link": "https://blog.exodusintel.com/2026/07/20/dnsmasq-dns-remote-heap-buffer-overflow/",
+  "title": "Dnsmasq DNS Remote Heap Buffer Overflow",
+  "published": "2026-07-20T11:15:06-04:00"
+ },
+ {
+  "feed": "Bad Privacy",
+  "link": "https://badprivacy.medium.com/should-canadas-government-be-more-transparent-about-the-slippery-slope-of-enforcing-digital-id-cf301952372b?source=rss-a0e4b15e6995------2",
+  "title": "Should Canada\u2019s Government Be More Transparent About the Slippery Slope of Enforcing Digital ID?",
+  "published": "2026-07-19T12:55:03-04:00"
+ },
+ {
+  "feed": "Project Black",
+  "link": "https://projectblack.io/blog/should-i-domain-join-backup-servers/",
+  "title": "Should I Domain Join Backup Servers?",
+  "published": "2026-07-19T04:06:57-04:00"
+ },
+ {
+  "feed": "XPN's Blog",
+  "link": "https://blog.xpnsec.com/articles/#benchmarking-malicious-agent",
+  "title": "Benchmarking Malicious Agents",
+  "published": "2026-07-16T15:19:16-04:00"
+ },
+ {
+  "feed": "XPN's Blog",
+  "link": "https://blog.xpnsec.com/articles/#extracting-creds",
+  "title": "Extracting creds with Foundation Model",
+  "published": "2026-07-13T15:19:16-04:00"
+ },
+ {
+  "feed": "Hybrid Analysis Blog",
+  "link": "https://hybrid-analysis.blogspot.com/2026/07/suspected-russian-threat-actor.html",
+  "title": "Suspected Russian Threat Actor Impersonates Legitimate Crypto Wallets to Deploy Remote Utilities",
+  "published": "2026-07-09T09:54:11-04:00"
+ },
+ {
+  "feed": "Teleport Blog",
+  "link": "https://goteleport.com/blog/ai-agents-aws-agentcore/",
+  "title": "When AI Agents Call AWS, Who Does AWS Think They Are?",
+  "published": "2026-07-07T20:00:00-04:00"
+ },
+ {
+  "feed": "RME-DisCo Research Group",
+  "link": "https://reversea.me/index.php/inferring-network-protocols-from-traffic-with-marissa/",
+  "title": "Inferring Network Protocols from Traffic with MARISSA",
+  "published": "2026-07-06T11:37:13-04:00"
+ },
+ {
+  "feed": "Exodus Blog",
+  "link": "https://blog.exodusintel.com/2026/07/06/microsoft-windows-installer-folder-delete-privilege-escalation/",
+  "title": "Microsoft Windows Installer Folder Delete Privilege Escalation",
+  "published": "2026-07-06T11:32:55-04:00"
+ },
+ {
+  "feed": "Shielder Blog",
+  "link": "https://www.shielder.com/blog/2026/06/symfony-yaml-security-audit/",
+  "title": "Symfony YAML Security Audit",
+  "published": "2026-06-30T05:00:00-04:00"
+ },
+ {
+  "feed": "Kevin Beaumont",
+  "link": "https://doublepulsar.com/an-update-on-fortibleed-whats-happening-with-victim-orgs-c0671a50e7f4?source=rss-7db6d2df42a6------2",
+  "title": "An update on FortiBleed\u200a\u2014\u200awhat\u2019s happening with victim orgs",
+  "published": "2026-06-19T15:02:25-04:00"
+ },
+ {
+  "feed": "Bad Privacy",
+  "link": "https://badprivacy.medium.com/protect-children-or-foster-digital-literacy-can-the-canadian-government-solve-a-false-dichotomy-7323bf6e7d0c?source=rss-a0e4b15e6995------2",
+  "title": "Canada\u2019s Digital Rulebook Is Being Rewritten. Parents, Educators and Citizens Should Pay Attention.",
+  "published": "2026-06-15T01:28:42-04:00"
+ },
+ {
+  "feed": "Dark Navy",
+  "link": "https://www.darknavy.org/blog/deepsec_chasing_mythos_with_open_source_llms/",
+  "title": "deepsec: Chasing Mythos with Open-Source LLMs",
+  "published": "2026-06-09T01:43:59-04:00"
+ },
+ {
+  "feed": "Apple Security Research",
+  "link": "https://security.apple.com/blog/expanding-pcc",
+  "title": "Expanding Private Cloud Compute",
+  "published": "2026-06-07T20:00:00-04:00"
+ },
+ {
+  "feed": "Artem Golubin",
+  "link": "https://rushter.com/blog/clickhouse-data-processing/",
+  "title": "Using local ClickHouse for data processing",
+  "published": "2026-06-06T10:14:08-04:00"
+ },
+ {
+  "feed": "clearbluejar's Blog",
+  "link": "https://clearbluejar.github.io/posts/system-over-model-tested-mythos-freebsd-local-openweight/",
+  "title": "System Over Model, Tested: Reproducing Mythos's FreeBSD Find on Local Open-Weight Models",
+  "published": "2026-06-04T03:00:00-04:00"
+ },
+ {
+  "feed": "kqx",
+  "link": "https://kqx.io/post/cve-2026-4447/",
+  "title": "One of the many flaws of Phi untagging: CVE-2026-4447",
+  "published": "2026-06-03T08:00:00-04:00"
+ },
+ {
+  "feed": "MalwareTech",
+  "link": "https://malwaretech.com/2026/06/exploiting-a-remote-kernel-vulnerability-in-comodo-internet-security.html",
+  "title": "ComoDoS - Exploiting a Remote Kernel Vulnerability in Comodo Internet Security",
+  "published": "2026-06-03T06:13:00-04:00"
+ },
+ {
+  "feed": "Malwr Analysis",
+  "link": "https://malwr-analysis.com/2026/05/26/clickfix-site-abusing-cloudflare-pages-to-deliver-lumma-stealer/",
+  "title": "ClickFix Site Abusing Cloudflare Pages to Deliver Lumma Stealer",
+  "published": "2026-05-26T03:40:31-04:00"
+ },
+ {
+  "feed": "kqx",
+  "link": "https://kqx.io/post/qemu-0day/",
+  "title": "Exploiting a 0day on QEMU",
+  "published": "2026-05-24T17:30:00-04:00"
+ },
+ {
+  "feed": "Malwr Analysis",
+  "link": "https://malwr-analysis.com/2026/05/25/fake-microsoft-teams-download-page-delivers-clickfix-chrome-update-payload/",
+  "title": "Fake Microsoft Teams Download Page Delivers ClickFix Chrome Update Payload",
+  "published": "2026-05-24T15:04:35-04:00"
+ },
+ {
+  "feed": "Secret.Club",
+  "link": "https://secret.club/2026/05/21/striga.html",
+  "title": "Striga: Lifting x86 to LLVM IR with Python",
+  "published": "2026-05-21T07:00:00-04:00"
+ },
+ {
+  "feed": "s3cur3th1ssh1t's Blog",
+  "link": "https://s3cur3th1ssh1t.github.io/The_429_Microsoft_Graph_Mystery/",
+  "title": "The 429 Microsoft Graph Mystery",
+  "published": "2026-05-19T20:00:00-04:00"
+ },
+ {
+  "feed": "Buchodi",
+  "link": "https://www.buchodi.com/i-broke-applovins-mediation-cipher-protocol/",
+  "title": "AppLovin's mediation protocol.",
+  "published": "2026-05-15T20:33:59-04:00"
+ },
+ {
+  "feed": "Arkadiy Tetelman's Blog",
+  "link": "https://arkadiyt.com/2026/05/13/removing-the-modem-and-gps-from-my-rav4/",
+  "title": "Removing the Modem and GPS from my 2024 RAV4 Hybrid",
+  "published": "2026-05-13T03:00:00-04:00"
+ },
+ {
+  "feed": "Teleport Blog",
+  "link": "https://goteleport.com/blog/unify-identity-cloud-data-centers/",
+  "title": "Guide: How to Unify Identity Across Cloud and Data Center Infrastructure",
+  "published": "2026-04-30T20:00:00-04:00"
+ },
+ {
+  "feed": "Shielder Blog",
+  "link": "https://www.shielder.com/blog/2026/04/inspektor-gadget-security-audit/",
+  "title": "Inspektor Gadget Security Audit",
+  "published": "2026-04-30T09:30:00-04:00"
+ },
+ {
+  "feed": "Google Security Blog",
+  "link": "http://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html",
+  "title": "AI threats in the wild: The current state of prompt injections on the web",
+  "published": "2026-04-23T17:38:00-04:00"
+ },
+ {
+  "feed": "Google Security Blog",
+  "link": "http://security.googleblog.com/2026/04/bringing-rust-to-pixel-baseband.html",
+  "title": "Bringing Rust to the Pixel Baseband",
+  "published": "2026-04-10T11:12:00-04:00"
+ },
+ {
+  "feed": "Google Security Blog",
+  "link": "http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html",
+  "title": "Protecting Cookies with Device Bound Session Credentials",
+  "published": "2026-04-09T13:07:00-04:00"
+ },
+ {
+  "feed": "Buchodi",
+  "link": "https://www.buchodi.com/chatgpt-wont-let-you-type-until-cloudflare-reads-your-react-state-i-decrypted-the-program-that-does-it/",
+  "title": "ChatGPT Won't Let You Type Until Cloudflare Reads Your React State. I Decrypted the Program That Does It.",
+  "published": "2026-03-29T14:37:43-04:00"
+ },
+ {
+  "feed": "Android Offensive Security Blog",
+  "link": "https://androidoffsec.withgoogle.com/posts/a-technical-deep-dive-into-cve-2024-23380-exploiting-gpu-memory-corruption-to-android-root/",
+  "title": "A Technical Deep Dive into CVE-2024-23380: Exploiting GPU Memory Corruption to Android Root",
+  "published": "2026-03-27T20:00:00-04:00"
+ },
+ {
+  "feed": "RME-DisCo Research Group",
+  "link": "https://reversea.me/index.php/uncovering-threats-in-the-wwindow-nt-heap-with-volatility-3/",
+  "title": "Uncovering Threats In The Windows NT Heap With Volatility 3",
+  "published": "2026-03-25T02:54:03-04:00"
+ },
+ {
+  "feed": "RCE Security",
+  "link": "https://www.rcesecurity.com/2026/03/stackfield-desktop-app-rce-via-path-traversal-and-arbitrary-file-write-cve-2026-28373/",
+  "title": "Stackfield Desktop App: RCE via Path Traversal and Arbitrary File Write (CVE-2026-28373)",
+  "published": "2026-03-22T20:00:00-04:00"
+ },
+ {
+  "feed": "itm4n's Blog",
+  "link": "https://itm4n.github.io/cve-2026-20817-wersvc-eop/",
+  "title": "CVE-2026-20817 - Windows Error Reporting Service EoP",
+  "published": "2026-03-21T19:00:00-04:00"
+ },
+ {
+  "feed": "Tim Blazytko",
+  "link": "https://synthesis.to/2026/03/18/agentic_malware_analysis.html",
+  "title": "Building a Pipeline for Agentic Malware Analysis",
+  "published": "2026-03-17T20:00:00-04:00"
+ },
+ {
+  "feed": "HardenedVault",
+  "link": "https://hardenedvault.net/blog/2026-03-17-beyond-cat-and-mouse-a13xp0p0v-singularity-rootkits/",
+  "title": "Beyond Cat-and-Mouse: From 2021 (a13xp0p0v) to 2026 (Singularity) \u2014 Exploitation Stage Is the Only Real Frontier",
+  "published": "2026-03-17T07:37:21-04:00"
+ },
+ {
+  "feed": "Buchodi",
+  "link": "https://www.buchodi.com/bigo-ads-deploys-c2-style-infrastructure-to-survive-domain-bans-heres-the-decrypted-config/",
+  "title": "BIGO Ads Deploys C2-Style Infrastructure to Survive Domain Bans. Here's the Decrypted Config.",
+  "published": "2026-03-16T20:10:22-04:00"
+ },
+ {
+  "feed": "Malwr Analysis",
+  "link": "https://malwr-analysis.com/2026/03/14/ongoing-phishing-campaign-abusing-google-cloud-storage-to-redirect-users-to-multiple-scam-pages/",
+  "title": "Ongoing Phishing Campaign Abusing Google Cloud Storage to Redirect Users to Multiple Scam Pages",
+  "published": "2026-03-13T17:23:00-04:00"
+ },
+ {
+  "feed": "Claroty",
+  "link": "https://claroty.com/team82/disclosure-dashboard/cve-2026-28256",
+  "title": "CVE-2026-28256",
+  "published": "2026-03-12T09:38:00-04:00"
+ },
+ {
+  "feed": "Claroty",
+  "link": "https://claroty.com/team82/disclosure-dashboard/cve-2026-28255",
+  "title": "CVE-2026-28255",
+  "published": "2026-03-12T09:37:00-04:00"
+ },
+ {
+  "feed": "Claroty",
+  "link": "https://claroty.com/team82/disclosure-dashboard/cve-2026-28254",
+  "title": "CVE-2026-28254",
+  "published": "2026-03-12T09:36:00-04:00"
+ },
+ {
+  "feed": "Maxwell Dulin",
+  "link": "https://maxwelldulin.com/BlogPost?post=45741056",
+  "title": "IBC Client Confusion on Neutron ICQ",
+  "published": "2026-03-01T19:00:00-05:00"
+ },
+ {
+  "feed": "Paultendo",
+  "link": "https://paultendo.github.io/posts/rayspace-prior-art/",
+  "title": "From CT scanners to confusable characters: the prior art behind RaySpace",
+  "published": "2026-03-01T19:00:00-05:00"
+ },
+ {
+  "feed": "Boschko Security Blog",
+  "link": "https://boschko.ca/unitree-go2-rce/",
+  "title": "From DDS Packets to Robot Shells: Two RCEs in Unitree Go2 Robot Dog",
+  "published": "2026-02-26T13:46:05-05:00"
+ },
+ {
+  "feed": "Paultendo",
+  "link": "https://paultendo.github.io/posts/confusable-vision-cjk-hangul-scan/",
+  "title": "28 CJK and Hangul characters look like Latin letters",
+  "published": "2026-02-25T19:00:00-05:00"
+ },
+ {
+  "feed": "itm4n's Blog",
+  "link": "https://itm4n.github.io/cve-2025-59201-ncsi-eop/",
+  "title": "CVE-2025-59201 - Network Connection Status Indicator (NCSI) EoP",
+  "published": "2026-02-23T18:00:00-05:00"
+ },
+ {
+  "feed": "Katie Knowles",
+  "link": "https://kknowl.es/posts/untangling-microsoft-batch/",
+  "title": "Untangling Microsoft Graph's $batch requests in Burp",
+  "published": "2026-02-23T06:00:00-05:00"
+ },
+ {
+  "feed": "Wietze Beukema",
+  "link": "https://www.wietzebeukema.nl/blog/trust-me-im-a-shortcut",
+  "title": "Trust Me, I\u2019m a Shortcut",
+  "published": "2026-02-11T19:00:00-05:00"
+ },
+ {
+  "feed": "kqx",
+  "link": "https://kqx.io/post/firefox0day/",
+  "title": "How a single typo led to RCE in Firefox",
+  "published": "2026-02-04T07:00:00-05:00"
+ },
+ {
+  "feed": "clearbluejar's Blog",
+  "link": "https://clearbluejar.github.io/posts/how-llms-feed-your-re-habit-following-the-uaf-trail-in-clfs/",
+  "title": "How LLMs Feed Your RE Habit: Following the Use-After-Free Trail in CLFS",
+  "published": "2026-02-03T01:15:00-05:00"
+ },
+ {
+  "feed": "Bad Security",
+  "link": "https://www.badsecurity.ca/data-breaches-in-canadas-education-sector-are-nothing-new/",
+  "title": "Canadian Education Sector Data Breaches are Nothing New",
+  "published": "2026-01-26T15:00:21-05:00"
+ },
+ {
+  "feed": "Sean Heelan",
+  "link": "https://sean.heelan.io/2026/01/18/on-the-coming-industrialisation-of-exploit-generation-with-llms/",
+  "title": "On the Coming Industrialisation of Exploit Generation with LLMs",
+  "published": "2026-01-18T15:51:55-05:00"
+ },
+ {
+  "feed": "Bad Security",
+  "link": "https://www.badsecurity.ca/do-the-10-immutable-rules-of-ai-cybersecurity-resonate-in-2026/",
+  "title": "Do The 10 Immutable Rules of AI Cybersecurity Resonate in 2026?",
+  "published": "2026-01-14T09:58:30-05:00"
+ },
+ {
+  "feed": "Lutra Security",
+  "link": "https://lutrasecurity.com/en/articles/cve-2025-1910-watchguard-privilege-escalation/",
+  "title": "WatchGuard Mobile VPN with SSL Client Privilege Escalation (CVE-2025-1910)",
+  "published": "2026-01-06T19:00:00-05:00"
+ },
+ {
+  "feed": "Arch Cloud Labs",
+  "link": "https://www.archcloudlabs.com/projects/kernel_of_doom/",
+  "title": "Kernel of Doom - A Tiny Linux Kernel to Boot into Doom",
+  "published": "2025-12-20T09:22:22-05:00"
+ },
+ {
+  "feed": "Arch Cloud Labs",
+  "link": "https://www.archcloudlabs.com/projects/chatting_with_chippies/",
+  "title": "Chatting with Chippies: Modifying TP-Link AX 1800 Firmware",
+  "published": "2025-12-12T09:22:22-05:00"
+ },
+ {
+  "feed": "XPN's Blog",
+  "link": "https://blog.xpnsec.com/an-evening-with-claude-code/",
+  "title": "An Evening with Claude (Code)",
+  "published": "2025-11-29T14:19:16-05:00"
+ },
+ {
+  "feed": "Keowu Blog's",
+  "link": "https://main--keowu.netlify.app/posts/Ry\u016bjin---Escrevendo-um-Ofuscador-Bin2Bin-do-zero-para-Windows-PE-x64-e-o-Desofuscando-Completamente",
+  "title": "Ry\u016bjin - Escrevendo um Ofuscador Bin2Bin do zero para Windows PE x64 e o Desofuscando Completamente",
+  "published": "2025-11-09T19:00:00-05:00"
+ },
+ {
+  "feed": "Keowu Blog's",
+  "link": "https://main--keowu.netlify.app/posts/Ry\u016bjin---Writing-a-Bin2Bin-Obfuscator-from-Scratch-for-Windows-PE-x64-and-Fully-Deobfuscating-It",
+  "title": "Ry\u016bjin - Writing a Bin2Bin Obfuscator from Scratch for Windows PE x64 and Fully Deobfuscating It",
+  "published": "2025-11-09T19:00:00-05:00"
+ },
+ {
+  "feed": "Caesar Creek Software",
+  "link": "https://cc-sw.com/leveraging-machine-learning-to-enhance-acoustic-eavesdropping-attacks-part-4-of-4/",
+  "title": "Leveraging Machine Learning to Enhance Acoustic Eavesdropping Attacks (Part 4 of 4)",
+  "published": "2025-11-04T12:36:24-05:00"
+ },
+ {
+  "feed": "Milton Valencia",
+  "link": "https://localhost:1313/posts/cve-2018-8617-analysis/",
+  "title": "CVE-2018-8617 Analysis",
+  "published": "2025-10-28T20:00:00-04:00"
+ },
+ {
+  "feed": "Leviathan Security",
+  "link": "https://www.leviathansecurity.com/blog/october-2025-mobile-platform-security-amp-fraud-prevention-assessment",
+  "title": "October 2025 Mobile Platform Security & Fraud Prevention Assessment",
+  "published": "2025-10-28T19:52:40-04:00"
+ },
+ {
+  "feed": "MalwareTech",
+  "link": "https://malwaretech.com/2025/10/exif-smuggling.html",
+  "title": "Passively Downloading Malware Payloads Via Image Caching",
+  "published": "2025-10-24T15:45:00-04:00"
+ },
+ {
+  "feed": "Milton Valencia",
+  "link": "https://localhost:1313/posts/understanding-the-windows-_security_descriptor/",
+  "title": "Understanding the Windows _SECURITY_DESCRIPTOR",
+  "published": "2025-10-21T20:00:00-04:00"
+ },
+ {
+  "feed": "Sam Curry",
+  "link": "https://samcurry.net/hacking-clubwpt-gold",
+  "title": "Hacking the World Poker Tour: Inside ClubWPT Gold\u2019s Back Office",
+  "published": "2025-10-11T20:00:00-04:00"
+ },
+ {
+  "feed": "Apple Security Research",
+  "link": "https://security.apple.com/blog/apple-security-bounty-evolved",
+  "title": "A major evolution of Apple Security Bounty, with the industry's top awards for the most advanced research",
+  "published": "2025-10-09T20:00:00-04:00"
+ },
+ {
+  "feed": "dgl",
+  "link": "https://dgl.cx/2025/10/bash-a-newline-ssh-proxycommand-cve-2025-61984",
+  "title": "Bash a newline: Exploiting SSH via ProxyCommand, again (CVE-2025-61984)",
+  "published": "2025-10-06T23:05:12-04:00"
+ },
+ {
+  "feed": "Maxwell Dulin",
+  "link": "https://maxwelldulin.com/BlogPost?post=9266533376",
+  "title": "Why I Fired My AI Security Assistant (Sort Of)",
+  "published": "2025-10-05T20:00:00-04:00"
+ },
+ {
+  "feed": "Caesar Creek Software",
+  "link": "https://cc-sw.com/chinese-loongarch-architecture-evaluation-part-2-of-3/",
+  "title": "Chinese LoongArch Architecture Evaluation (Part 2 of 3)",
+  "published": "2025-10-03T07:40:04-04:00"
+ },
+ {
+  "feed": "Joe Dillon",
+  "link": "https://outurnate.com/remote-code-execution-and-authentication-bypass-in-materialise-orthoview-cve-2025-23049.html",
+  "title": "Remote Code Execution and Authentication Bypass in Materialise OrthoView (CVE-2025-23049)",
+  "published": "2025-09-29T00:00:00-04:00"
+ },
+ {
+  "feed": "HardenedVault",
+  "link": "https://hardenedvault.net/blog/2025-09-17-dfi-security/",
+  "title": "VED 2026: after CFI - data only",
+  "published": "2025-09-17T07:37:21-04:00"
+ },
+ {
+  "feed": "Binary Security",
+  "link": "https://www.binarysecurity.no/posts/2025/09/securing-gh-actions-part2",
+  "title": "GitHub Actions: A Cloudy Day for Security - Part 2",
+  "published": "2025-09-08T01:00:00-04:00"
+ },
+ {
+  "feed": "Binary Security",
+  "link": "https://www.binarysecurity.no/posts/2025/08/securing-gh-actions-part1",
+  "title": "GitHub Actions: A Cloudy Day for Security - Part 1",
+  "published": "2025-08-25T01:00:00-04:00"
+ },
+ {
+  "feed": "Milton Valencia",
+  "link": "https://localhost:1313/posts/advanced-windows-exploitation-review/",
+  "title": "Advanced Windows Exploitation (AWE) Review",
+  "published": "2025-08-17T20:00:00-04:00"
+ },
+ {
+  "feed": "Pwner Blog",
+  "link": "https://pwner.gg/blog/2025-08-13-fortiweb-cve-2025-52970",
+  "title": "FortMajeure: Authentication Bypass in FortiWeb (CVE-2025-52970)",
+  "published": "2025-08-12T20:00:00-04:00"
+ },
+ {
+  "feed": "Android Offensive Security Blog",
+  "link": "https://androidoffsec.withgoogle.com/posts/binder-fuzzing/",
+  "title": "Binder Fuzzing",
+  "published": "2025-08-05T20:00:00-04:00"
+ },
+ {
+  "feed": "Mateusz Lewczak Blog",
+  "link": "https://leftarcode.com/posts/afd-reverse-engineering-part3/",
+  "title": "Under the Hood of AFD.sys Part 3: Sending TCP packets",
+  "published": "2025-07-30T04:00:00-04:00"
+ },
+ {
+  "feed": "Mateusz Lewczak Blog",
+  "link": "https://leftarcode.com/posts/afd-reverse-engineering-part2/",
+  "title": "Under the Hood of AFD.sys Part 2: TCP handshake",
+  "published": "2025-07-23T04:00:00-04:00"
+ },
+ {
+  "feed": "H\u00e9ber J\u00falio",
+  "link": "https://heberjulio65.medium.com/when-an-404-suddenly-turns-200-and-you-didnt-knew-b35e474df44b?source=rss-9f67a7e42032------2",
+  "title": "When an 404 suddenly turns 200 and you didn\u2019t knew",
+  "published": "2025-07-17T03:36:38-04:00"
+ },
+ {
+  "feed": "Mateusz Lewczak Blog",
+  "link": "https://leftarcode.com/posts/afd-reverse-engineering-part1/",
+  "title": "Under the Hood of AFD.sys Part 1: Investigating Undocumented Interfaces",
+  "published": "2025-07-16T03:00:00-04:00"
+ },
+ {
+  "feed": "H\u00e9ber J\u00falio",
+  "link": "https://heberjulio65.medium.com/how-to-stay-aware-of-new-bugbounty-programs-using-reconsnap-3b9e8da26676?source=rss-9f67a7e42032------2",
+  "title": "How to stay aware of new Bugbounty programs using Reconsnap",
+  "published": "2025-07-11T20:07:48-04:00"
+ },
+ {
+  "feed": "Pwner Blog",
+  "link": "https://pwner.gg/blog/2025-07-10-fortiweb-fabric-rce",
+  "title": "FortiWeb Pre-Auth RCE (CVE-2025-25257)",
+  "published": "2025-07-09T20:00:00-04:00"
+ },
+ {
+  "feed": "dgl",
+  "link": "https://dgl.cx/2025/07/git-clone-submodule-cve-2025-48384",
+  "title": "CVE-2025-48384: Breaking git with a carriage return and cloning RCE",
+  "published": "2025-07-09T13:30:00-04:00"
+ },
+ {
+  "feed": "Sabotage Sec Blog",
+  "link": "https://sabotagesec.com/love-for-microsoft-component-object-model-rpc-and-amsi-attack-surface/",
+  "title": "Love for Microsoft Component Object Model, RPC and AMSI attack surface",
+  "published": "2025-07-07T20:38:04-04:00"
+ },
+ {
+  "feed": "Leviathan Security",
+  "link": "https://www.leviathansecurity.com/blog/integrating-security-metrics-into-quality-models-a-dora-aligned-strategy",
+  "title": "Integrating Security Metrics into Quality Models: A DORA-Aligned Strategy",
+  "published": "2025-07-01T19:08:30-04:00"
+ },
+ {
+  "feed": "Retooling_",
+  "link": "https://retooling.io/blog/my-emulation-goes-to-the-moon-until-false-flag",
+  "title": "My Emulation Goes to the Moon... Until False Flag",
+  "published": "2025-06-28T12:30:00-04:00"
+ },
+ {
+  "feed": "Stigward's Blog",
+  "link": "https://stigward.github.io/posts/totolink-ai-binary-analysis/",
+  "title": "AI-Driven Binary Analysis on a TOTOLINK Router - Shooting Bugs-In-A-Barrel",
+  "published": "2025-06-18T02:00:00-04:00"
+ },
+ {
+  "feed": "Redteam-Pentesting.de",
+  "link": "https://blog.redteam-pentesting.de/2025/reflective-kerberos-relay-attack/",
+  "title": "A Look in the Mirror - The Reflective Kerberos Relay Attack",
+  "published": "2025-06-10T20:00:00-04:00"
+ },
+ {
+  "feed": "Katie Knowles",
+  "link": "https://kknowl.es/posts/defending-against-entra-id-persistence/",
+  "title": "Persisting Unseen: Defending against Entra ID persistence",
+  "published": "2025-06-04T09:00:00-04:00"
+ },
+ {
+  "feed": "Redteam-Pentesting.de",
+  "link": "https://blog.redteam-pentesting.de/2025/windows-coercion/",
+  "title": "The Ultimate Guide to Windows Coercion Techniques in 2025",
+  "published": "2025-06-03T20:00:00-04:00"
+ },
+ {
+  "feed": "Bad Security",
+  "link": "https://www.badsecurity.ca/so-your-datas-been-breached-now-what/",
+  "title": "So, Your Data\u2019s Been Breached. Now What?",
+  "published": "2025-05-31T09:39:11-04:00"
+ },
+ {
+  "feed": "Evan Connelly",
+  "link": "https://evanconnelly.com/post/my-first-100-hackerone-reports/",
+  "title": "What I Learned From My First 100 HackerOne Reports",
+  "published": "2025-05-25T16:05:04-04:00"
+ },
+ {
+  "feed": "Hay Mizrachi",
+  "link": "https://haymiz.dev//security/2025/05/23/go-middleware-cors/",
+  "title": "Insecure CORS Configuration in Fiber Middleware Framework",
+  "published": "2025-05-23T08:00:00-04:00"
+ },
+ {
+  "feed": "Sean Heelan",
+  "link": "https://sean.heelan.io/2025/05/22/how-i-used-o3-to-find-cve-2025-37899-a-remote-zeroday-vulnerability-in-the-linux-kernels-smb-implementation/",
+  "title": "How I used o3 to find CVE-2025-37899, a remote zeroday vulnerability in the Linux kernel\u2019s SMB implementation",
+  "published": "2025-05-22T06:25:30-04:00"
+ },
+ {
+  "feed": "Keowu Blog's",
+  "link": "https://main--keowu.netlify.app/posts/Escrevendo-um-Debugger-para-Windows-ARM64-com-foco-em-Engenharia-Reversa-KoiDbg",
+  "title": "Escrevendo um Debugger para Windows ARM64 com foco em Engenharia Reversa - KoiDbg",
+  "published": "2025-05-02T20:00:00-04:00"
+ },
+ {
+  "feed": "Stigward's Blog",
+  "link": "https://stigward.github.io/posts/supernote-nomad-0click-rce/",
+  "title": "Uncovering a 0-Click RCE in the SuperNote Nomad E-ink Tablet",
+  "published": "2025-04-06T02:00:00-04:00"
+ },
+ {
+  "feed": "Evan Connelly",
+  "link": "https://evanconnelly.com/post/hacking-call-records/",
+  "title": "Hacking the Call Records of Millions of Americans",
+  "published": "2025-04-01T20:44:20-04:00"
+ },
+ {
+  "feed": "Satoshi's Blog",
+  "link": "https://tandasat.github.io/blog/2025/04/02/sss.html",
+  "title": "What keeps kernel shadow stack effective against kernel exploits?",
+  "published": "2025-04-01T20:00:00-04:00"
+ },
+ {
+  "feed": "Hay Mizrachi",
+  "link": "https://haymiz.dev//security/2025/03/28/wordpress-vulnerability-plugins/",
+  "title": "Hunting 12 Zero Days in Popular WooCommerce Plugins - A Research Journey",
+  "published": "2025-03-28T08:00:00-04:00"
+ },
+ {
+  "feed": "Wietze Beukema",
+  "link": "https://www.wietzebeukema.nl/blog/bypassing-detections-with-command-line-obfuscation",
+  "title": "Bypassing Detections with Command-Line Obfuscation",
+  "published": "2025-03-23T20:00:00-04:00"
+ },
+ {
+  "feed": "Zavier's Blog",
+  "link": "http://gatari.dev/posts/cape-experience/",
+  "title": "The CAPE Experience",
+  "published": "2025-03-20T20:00:00-04:00"
+ },
+ {
+  "feed": "Moblig",
+  "link": "https://medium.com/@moblig/exposing-pii-and-ssns-through-persistent-session-tokens-15-000-bug-bounty-293ab06c1606?source=rss-1f29e54064c3------2",
+  "title": "Exposing PII and SSNs through Persistent Session Tokens\u200a\u2014\u200a$15,000 Bug Bounty",
+  "published": "2025-03-09T16:28:41-04:00"
+ },
+ {
+  "feed": "Cyber Geeks",
+  "link": "https://cybergeeks.tech/russian-campaign-targeting-romanian-whatsapp-numbers/",
+  "title": "Russian campaign targeting Romanian WhatsApp numbers",
+  "published": "2025-02-27T07:01:47-05:00"
+ },
+ {
+  "feed": "s3cur3th1ssh1t's Blog",
+  "link": "https://s3cur3th1ssh1t.github.io/Bypass_AMSI_in_2025/",
+  "title": "Bypass AMSI in 2025",
+  "published": "2025-02-04T19:00:00-05:00"
+ },
+ {
+  "feed": "Sam Curry",
+  "link": "https://samcurry.net/hacking-subaru",
+  "title": "Hacking Subaru: Tracking and Controlling Cars via the STARLINK Admin Panel",
+  "published": "2025-01-22T19:00:00-05:00"
+ },
+ {
+  "feed": "Maxwell Dulin",
+  "link": "https://maxwelldulin.com/BlogPost?post=1217920000",
+  "title": "NaN Of Your Business - My Favorite Unintended CTF Solution",
+  "published": "2025-01-20T19:00:00-05:00"
+ },
+ {
+  "feed": "Shielder Blog",
+  "link": "https://www.shielder.com/blog/2025/01/karmada-security-audit/",
+  "title": "Karmada Security Audit",
+  "published": "2025-01-16T10:37:00-05:00"
+ },
+ {
+  "feed": "dgl",
+  "link": "https://dgl.cx/2024/12/ghostty-terminal-title",
+  "title": "D\u00e9j\u00e0 vu: Ghostly CVEs in my terminal title",
+  "published": "2024-12-31T17:11:37-05:00"
+ },
+ {
+  "feed": "Katie Knowles",
+  "link": "https://kknowl.es/posts/graph-explorer-security-reviews/",
+  "title": "Security Reviews with Azure's Resource Graph Explorer!",
+  "published": "2024-12-14T08:30:00-05:00"
+ },
+ {
+  "feed": "Pwner Blog",
+  "link": "https://pwner.gg/blog/Android's-CVE-2022-20201",
+  "title": "Android's CVE-2022-20201 (InstalldNativeService)",
+  "published": "2024-12-11T19:00:00-05:00"
+ },
+ {
+  "feed": "Joe Dillon",
+  "link": "https://outurnate.com/authentication-bypass-vulnerability-in-philips-intellispace-cardiovascular.html",
+  "title": "CVE-2025-2229 & CVE-2025-2230: Authentication Bypass Vulnerability in Philips IntelliSpace Cardiovascular",
+  "published": "2024-12-09T00:00:00-05:00"
+ },
+ {
+  "feed": "Hay Mizrachi",
+  "link": "https://haymiz.dev//security/2024/11/25/stored-xss-takeover/",
+  "title": "From XSS Vulnerability to Full Admin Access",
+  "published": "2024-11-25T07:00:00-05:00"
+ },
+ {
+  "feed": "Security Cafe",
+  "link": "https://securitycafe.ro/2024/11/19/azure-cloudquarry-searching-for-secrets-in-public-vm-images/",
+  "title": "Azure CloudQuarry: Searching for secrets in Public VM Images",
+  "published": "2024-11-19T05:12:13-05:00"
+ },
+ {
+  "feed": "Security Cafe",
+  "link": "https://securitycafe.ro/2024/10/25/chained-vulnerabilities-in-web-applications/",
+  "title": "Chained Vulnerabilities in Web Applications",
+  "published": "2024-10-25T05:39:14-04:00"
+ },
+ {
+  "feed": "Moblig",
+  "link": "https://medium.com/@moblig/how-i-accessed-microsofts-servicenow-exposing-all-microsoft-employee-emails-chat-support-5f8d535eb63b?source=rss-1f29e54064c3------2",
+  "title": "How I Accessed Microsoft\u2019s ServiceNow\u200a\u2014\u200aExposing ALL Microsoft Employee emails, Chat Support\u2026",
+  "published": "2024-10-24T11:02:07-04:00"
+ },
+ {
+  "feed": "Lutra Security",
+  "link": "https://lutrasecurity.com/en/articles/html-smuggling/",
+  "title": "HTML Smuggling",
+  "published": "2024-10-21T20:00:00-04:00"
+ },
+ {
+  "feed": "Secret.Club",
+  "link": "https://secret.club/2024/10/21/unnecessarily-exhaustice-rca.html",
+  "title": "\u2018Reflections on Trusting Trust\u2019, but completely by accident this time",
+  "published": "2024-10-20T20:00:00-04:00"
+ },
+ {
+  "feed": "Sabotage Sec Blog",
+  "link": "https://sabotagesec.com/i-hate-you-com-pitfalls-of-com-object-activation/",
+  "title": "I hate you COM \u2013 Pitfalls of COM object activation",
+  "published": "2024-10-19T11:05:25-04:00"
+ },
+ {
+  "feed": "Grsecurity Blog",
+  "link": "https://www.grsecurity.net/cross_process_spectre_exploitation.php",
+  "title": "Cross-Process Spectre Exploitation",
+  "published": "2024-10-18T00:00:00-04:00"
+ },
+ {
+  "feed": "Grsecurity Blog",
+  "link": "https://www.grsecurity.net/cross_process_spectre_exploitation.php",
+  "title": "Cross-Process Spectre Exploitation",
+  "published": "2024-10-18T00:00:00-04:00"
+ },
+ {
+  "feed": "Cyber Geeks",
+  "link": "https://cybergeeks.tech/call-stack-spoofing-explained-using-apt41-malware/",
+  "title": "Call stack spoofing explained using APT41 malware",
+  "published": "2024-10-17T08:50:13-04:00"
+ },
+ {
+  "feed": "Almond Offensive Security Blog",
+  "link": "https://offsec.almond.consulting/privilege-escalation-f5-CVE-2024-45844.html",
+  "title": "CVE-2024-45844: Privilege escalation in F5 BIG-IP",
+  "published": "2024-10-17T07:37:00-04:00"
+ },
+ {
+  "feed": "Mozilla Security",
+  "link": "https://blog.mozilla.org/security/2024/10/11/behind-the-scenes-fixing-an-in-the-wild-firefox-exploit/",
+  "title": "Behind the Scenes: Fixing an In-the-Wild Firefox Exploit",
+  "published": "2024-10-11T08:14:24-04:00"
+ },
+ {
+  "feed": "EvilSocket",
+  "link": "https://www.evilsocket.net/2024/09/26/Attacking-UNIX-systems-via-CUPS-Part-I/",
+  "title": "Attacking UNIX Systems via CUPS, Part I",
+  "published": "2024-09-26T10:51:30-04:00"
+ },
+ {
+  "feed": "Android Offensive Security Blog",
+  "link": "https://androidoffsec.withgoogle.com/posts/binder-internals/",
+  "title": "Binder Internals",
+  "published": "2024-09-19T20:00:00-04:00"
+ },
+ {
+  "feed": "Nettitude Labs",
+  "link": "https://labs.nettitude.com/blog/binary-ninja-plugin-fix-stomped-imports/",
+  "title": "Binary Ninja Plugin: fix-stomped-imports",
+  "published": "2024-09-18T09:29:21-04:00"
+ },
+ {
+  "feed": "Security Cafe",
+  "link": "https://securitycafe.ro/2024/09/11/red-team-finds-a-way-insecure-by-design/",
+  "title": "Red Team Finds A Way  \u2013 (IN)Secure By Design",
+  "published": "2024-09-11T08:03:36-04:00"
+ },
+ {
+  "feed": "Zavier's Blog",
+  "link": "http://gatari.dev/posts/ad-linux/",
+  "title": "The Art of Exploiting Active Directory from Linux",
+  "published": "2024-09-06T20:00:00-04:00"
+ },
+ {
+  "feed": "Conduition",
+  "link": "https://conduition.io/code/mercury-disclosure/",
+  "title": "Mercury Layer Vulnerability Disclosures Report",
+  "published": "2024-09-05T20:00:00-04:00"
+ },
+ {
+  "feed": "Embee Research",
+  "link": "https://www.embeeresearch.io/advanced-cyberchef-techniques-defeating-nanocore-obfuscation-with-math-and-flow-control/",
+  "title": "Advanced Cyberchef Techniques - Defeating Nanocore Obfuscation With Math and Flow Control",
+  "published": "2024-09-03T03:44:52-04:00"
+ },
+ {
+  "feed": "Nettitude Labs",
+  "link": "https://labs.nettitude.com/blog/this-badge-is-my-badge/",
+  "title": "This Badge is My Badge",
+  "published": "2024-08-28T06:53:54-04:00"
+ },
+ {
+  "feed": "MalwareTech",
+  "link": "https://malwaretech.com/2024/08/exploiting-CVE-2024-38063.html",
+  "title": "CVE-2024-38063 - Remotely Exploiting The Kernel Via IPv6",
+  "published": "2024-08-27T02:46:00-04:00"
+ },
+ {
+  "feed": "Redteam-Pentesting.de",
+  "link": "https://blog.redteam-pentesting.de/2024/moodle-rce/",
+  "title": "Back to School - Exploiting a Remote Code Execution Vulnerability in Moodle",
+  "published": "2024-08-26T20:00:00-04:00"
+ },
+ {
+  "feed": "HardenedVault",
+  "link": "https://hardenedvault.net/blog/2024-08-25-slubstick-risk-assessment-embedded-system/",
+  "title": "SLUBStick risk assessment for embedded systems",
+  "published": "2024-08-24T19:37:21-04:00"
+ },
+ {
+  "feed": "Retooling_",
+  "link": "https://retooling.io/blog/an-unexpected-journey-into-microsoft-defenders-signature-world",
+  "title": "An unexpected journey into Microsoft Defender's signature World",
+  "published": "2024-06-28T09:24:00-04:00"
+ },
+ {
+  "feed": "Grsecurity Blog",
+  "link": "https://www.grsecurity.net/cve-2021-4440_linux_cna_case_study.php",
+  "title": "CVE-2021-4440: A Linux CNA Case Study",
+  "published": "2024-06-26T00:00:00-04:00"
+ },
+ {
+  "feed": "Evan Connelly",
+  "link": "https://evanconnelly.com/post/ios-oauth/",
+  "title": "Mobile OAuth Attacks - iOS URL Scheme Hijacking Revamped",
+  "published": "2024-06-17T20:44:20-04:00"
+ },
+ {
+  "feed": "Matteo Malvica's Blog",
+  "link": "https://www.matteomalvica.com/blog/2024/06/05/intro-v8-exploitation-maglev/",
+  "title": "An Introduction to Chrome Exploitation  - Maglev Edition",
+  "published": "2024-06-04T20:00:00-04:00"
+ },
+ {
+  "feed": "Meta Red Team",
+  "link": "https://rtx.meta.security/exploitation/2024/06/03/Android-Zygote-injection.html",
+  "title": "Becoming any Android app via Zygote command injection",
+  "published": "2024-06-03T01:00:00-04:00"
+ },
+ {
+  "feed": "Semantically Secure",
+  "link": "https://scottarc.blog/2024/06/02/encryption-at-rest-whose-threat-model-is-it-anyway/",
+  "title": "Encryption At Rest: Whose Threat Model Is It Anyway?",
+  "published": "2024-06-02T23:30:46-04:00"
+ },
+ {
+  "feed": "Timddg's Blog",
+  "link": "https://www.timdbg.com/posts/writing-a-debugger-from-scratch-part-8/",
+  "title": "Writing a Debugger From Scratch - DbgRs Part 8 - Source and Symbols",
+  "published": "2024-05-29T11:50:13-04:00"
+ },
+ {
+  "feed": "Almond Offensive Security Blog",
+  "link": "https://offsec.almond.consulting/post-exploiting-f5-BIG-IP.html",
+  "title": "Post-Exploiting an F5 Big-IP: root, and now what?",
+  "published": "2024-05-29T07:37:00-04:00"
+ },
+ {
+  "feed": "Embee Research",
+  "link": "https://www.embeeresearch.io/advanced-guide-to-infrastructure-analysis-tracking-apt-sidewinder-domains/",
+  "title": "Tracking APT SideWinder Domains By Combining Regex Patterns, Whois Records and Domain Registrars",
+  "published": "2024-05-23T07:17:07-04:00"
+ },
+ {
+  "feed": "Nettitude Labs",
+  "link": "https://labs.nettitude.com/blog/cve-2024-20356-jailbreaking-a-cisco-appliance-to-run-doom/",
+  "title": "CVE-2024-20356: Jailbreaking a Cisco appliance to run DOOM",
+  "published": "2024-04-18T10:47:59-04:00"
+ },
+ {
+  "feed": "Embee Research",
+  "link": "https://www.embeeresearch.io/infrastructure-tracking-locating-vultur-domains-with-passive-dns/",
+  "title": "How To Track Malicious Infrastructure With DNS Records - Vultur Banking Trojan",
+  "published": "2024-04-11T05:46:32-04:00"
+ },
+ {
+  "feed": "0ffset's Blog",
+  "link": "https://www.0ffset.net/reverse-engineering/capstone-resolving-stack-strings/",
+  "title": "Resolving Stack Strings with Capstone Disassembler & Unicorn in Python",
+  "published": "2024-04-10T10:20:09-04:00"
+ },
+ {
+  "feed": "Boschko Security Blog",
+  "link": "https://boschko.ca/incinerator/",
+  "title": "Incinerator: The Ultimate Android Malware Reversing Tool",
+  "published": "2024-04-03T11:47:31-04:00"
+ },
+ {
+  "feed": "Pwning Tech",
+  "link": "https://pwning.tech/nftables/",
+  "title": "Flipping Pages: An analysis of a new Linux vulnerability in nf_tables and hardened exploitation techniques",
+  "published": "2024-03-26T07:45:00-04:00"
+ },
+ {
+  "feed": "Reversing Engineering for the Soul",
+  "link": "https://ctf.re//kernel/pcie/tutorial/dma/mmio/tlp/2024/03/26/pcie-part-2/",
+  "title": "PCIe Part 2 - All About Memory: MMIO, DMA, TLPs, and more!",
+  "published": "2024-03-25T20:00:00-04:00"
+ },
+ {
+  "feed": "Reversing Engineering for the Soul",
+  "link": "https://ctf.re//pcie/experiment/linux/keysight/protocol-analyzer/2024/03/26/pcie-experiment-1/",
+  "title": "Experiment - Packet Dumping PCIe DMA TLPs with a Protocol Analyzer and Pcileech",
+  "published": "2024-03-25T20:00:00-04:00"
+ },
+ {
+  "feed": "Satoshi's Blog",
+  "link": "https://tandasat.github.io/blog/2024/03/18/ISSR.html",
+  "title": "SMM isolation - Security policy reporting (ISSR)",
+  "published": "2024-03-17T20:00:00-04:00"
+ },
+ {
+  "feed": "env.fail",
+  "link": "https://env.fail/posts/firewreck-1/",
+  "title": "900 Sites, 125 million accounts, 1 vulnerability",
+  "published": "2024-03-17T20:00:00-04:00"
+ },
+ {
+  "feed": "Sami Alaoui's Blog",
+  "link": "https://0x44.cc/radio/2024/03/13/reversing-a-car-key-fob-signal.html",
+  "title": "Reverse engineering a car key fob signal (Part 1)",
+  "published": "2024-03-12T20:00:00-04:00"
+ },
+ {
+  "feed": "Daniel Plohmann's Blog",
+  "link": "https://danielplohmann.github.io/blog/2024/03/08/malpediaflossed.html",
+  "title": "MalpediaFLOSSed",
+  "published": "2024-03-08T05:00:00-05:00"
+ },
+ {
+  "feed": "Meta Red Team",
+  "link": "https://rtx.meta.security/exploitation/2024/03/04/Android-run-as-forgery.html",
+  "title": "Bypassing the \u201crun-as\u201d debuggability check on Android via newline injection",
+  "published": "2024-03-04T01:00:00-05:00"
+ },
+ {
+  "feed": "Arkadiy Tetelman's Blog",
+  "link": "https://arkadiyt.com/2024/03/03/reverse-engineering-protobuf-definitiions-from-compiled-binaries/",
+  "title": "Reverse Engineering Protobuf Definitions From Compiled Binaries",
+  "published": "2024-03-03T03:00:00-05:00"
+ },
+ {
+  "feed": "Zavier's Blog",
+  "link": "http://gatari.dev/posts/memory-lane/",
+  "title": "A Trip Down Memory Lane",
+  "published": "2024-03-02T19:00:00-05:00"
+ },
+ {
+  "feed": "Satoshi's Blog",
+  "link": "https://tandasat.github.io/blog/2024/02/29/ISRD.html",
+  "title": "SMM isolation - SMI deprivileging (ISRD)",
+  "published": "2024-02-28T19:00:00-05:00"
+ },
+ {
+  "feed": "Sabotage Sec Blog",
+  "link": "https://sabotagesec.com/the-lazy-guide-to-reverse-rpc/",
+  "title": "The Lazy Guide To Reverse RPC",
+  "published": "2024-02-25T10:20:32-05:00"
+ },
+ {
+  "feed": "Cyber Geeks",
+  "link": "https://cybergeeks.tech/a-technical-analysis-of-the-backmydata-ransomware-used-to-attack-hospitals-in-romania/",
+  "title": "A technical analysis of the BackMyData ransomware used to attack hospitals in Romania",
+  "published": "2024-02-18T20:42:00-05:00"
+ },
+ {
+  "feed": "Arkadiy Tetelman's Blog",
+  "link": "https://arkadiyt.com/2024/02/18/detecting-manual-aws-actions-an-update/",
+  "title": "Detecting Manual AWS Actions: An Update!",
+  "published": "2024-02-18T03:00:00-05:00"
+ },
+ {
+  "feed": "Adepts of 0xCC",
+  "link": "https://adepts.of0x.cc/gtbcc-pwned/",
+  "title": "A christmas tale: pwning GTB Central Console (CVE-2024-22107 &amp; CVE-2024-22108)",
+  "published": "2024-01-22T19:00:00-05:00"
+ },
+ {
+  "feed": "Secret.Club",
+  "link": "https://secret.club/2023/12/24/riscy-business.html",
+  "title": "RISC-Y Business: Raging against the reduced machine",
+  "published": "2023-12-24T06:00:00-05:00"
+ },
+ {
+  "feed": "Pwning Tech",
+  "link": "https://pwning.tech/ksmbd-syzkaller/",
+  "title": "Tickling ksmbd: fuzzing SMB in the Linux kernel",
+  "published": "2023-09-16T09:48:24-04:00"
+ },
+ {
+  "feed": "Meta Red Team",
+  "link": "https://rtx.meta.security/mitigation/2023/09/12/CVE-2023-4039.html",
+  "title": "CVE-2023-4039: GCC\u2019s -fstack-protector fails to guard dynamic stack allocations on ARM64",
+  "published": "2023-09-12T01:00:00-04:00"
+ },
+ {
+  "feed": "Conduition",
+  "link": "https://conduition.io/scriptless/adaptorsigs/",
+  "title": "The Riddles of Adaptor Signatures",
+  "published": "2023-09-07T20:00:00-04:00"
+ },
+ {
+  "feed": "Timddg's Blog",
+  "link": "https://www.timdbg.com/posts/run-my-code/",
+  "title": "Run My Code! (code injection on Windows)",
+  "published": "2023-08-27T18:13:28-04:00"
+ },
+ {
+  "feed": "Semantically Secure",
+  "link": "https://scottarc.blog/2023/08/18/innovations-in-the-aws-database-encryption-sdk/",
+  "title": "Innovations in the AWS Database Encryption SDK",
+  "published": "2023-08-18T02:06:55-04:00"
+ },
+ {
+  "feed": "Pwning Tech",
+  "link": "https://pwning.tech/ksmbd/",
+  "title": "Unleashing ksmbd: crafting remote exploits of the Linux kernel",
+  "published": "2023-08-04T14:57:34-04:00"
+ },
+ {
+  "feed": "Daniel Plohmann's Blog",
+  "link": "https://danielplohmann.github.io/blog/2023/08/02/mcrit_blocks.html",
+  "title": "Upgraded MCRIT Feature: IDA Plugin",
+  "published": "2023-08-02T06:20:00-04:00"
+ },
+ {
+  "feed": "Daniel Plohmann's Blog",
+  "link": "https://danielplohmann.github.io/blog/2023/08/01/kf-hardening-win10.html",
+  "title": "Knowledge Fragment: Hardening Win10 x64 on VirtualBox for Malware Analysis",
+  "published": "2023-08-01T03:00:00-04:00"
+ },
+ {
+  "feed": "Almond Offensive Security Blog",
+  "link": "https://offsec.almond.consulting/windows-msiexec-eop-cve-2020-0911.html",
+  "title": "Windows Installer arbitrary content manipulation Elevation of Privilege (CVE-2020-0911)",
+  "published": "2023-07-06T08:45:00-04:00"
+ },
+ {
+  "feed": "Sean Heelan",
+  "link": "https://sean.heelan.io/2023/06/30/application-optimisation-with-llms-finding-faster-equivalent-software-libraries/",
+  "title": "Application optimisation with LLMs: Finding faster, equivalent, software libraries.",
+  "published": "2023-06-30T07:33:27-04:00"
+ },
+ {
+  "feed": "Bored Pentester",
+  "link": "https://boredpentester.com/retreading-the-amlogic-a113x-trustzone-exploit-process/?utm_source=rss&utm_medium=rss&utm_campaign=retreading-the-amlogic-a113x-trustzone-exploit-process",
+  "title": "Retreading The AMLogic A113X TrustZone Exploit Process",
+  "published": "2023-06-30T03:57:07-04:00"
+ },
+ {
+  "feed": "0ffset's Blog",
+  "link": "https://www.0ffset.net/development/malware-development/obfuscating-python-opcodes/",
+  "title": "Python Opcode Obfuscation: A Powerful Anti-Analysis Technique",
+  "published": "2023-06-18T16:39:05-04:00"
+ },
+ {
+  "feed": "Lutra Security",
+  "link": "https://lutrasecurity.com/en/articles/cve-2023-25392/",
+  "title": "CVE-2023-25392",
+  "published": "2023-04-05T20:00:00-04:00"
+ },
+ {
+  "feed": "Stigward's Blog",
+  "link": "https://stigward.github.io/posts/fiio-m6-exploit/",
+  "title": "Rooting the FiiO M6 - Part 2 - Writing an LPE Exploit For Our Overflow Bug",
+  "published": "2023-03-27T23:33:00-04:00"
+ },
+ {
+  "feed": "Timddg's Blog",
+  "link": "https://www.timdbg.com/posts/writing-a-debugger-from-scratch-part-2/",
+  "title": "Writing a Debugger From Scratch - DbgRs Part 2 - Register State and Stepping",
+  "published": "2023-03-06T11:44:39-05:00"
+ },
+ {
+  "feed": "Reversing Engineering for the Soul",
+  "link": "https://ctf.re//windows/kernel/pcie/tutorial/2023/02/14/pcie-part-1/",
+  "title": "A Practical Tutorial on PCIe for Total Beginners on Windows (Part 1)",
+  "published": "2023-02-13T19:00:00-05:00"
+ },
+ {
+  "feed": "0ffset's Blog",
+  "link": "https://www.0ffset.net/reverse-engineering/guloaders-stack-manipulation/",
+  "title": "GuLoader\u2019s Unique Approach to Obfuscation: Understanding Stack Manipulation",
+  "published": "2022-12-04T05:04:34-05:00"
+ },
+ {
+  "feed": "Matteo Malvica's Blog",
+  "link": "https://www.matteomalvica.com/blog/2022/09/22/bypassing-intel-cet-counterfeit-objects/",
+  "title": "Bypassing Intel CET with Counterfeit Objects",
+  "published": "2022-09-21T20:00:00-04:00"
+ },
+ {
+  "feed": "Wietze Beukema",
+  "link": "https://www.wietzebeukema.nl/blog/save-the-environment-variables",
+  "title": "Save the Environment (Variable)",
+  "published": "2022-08-15T20:00:00-04:00"
+ },
+ {
+  "feed": "Matteo Malvica's Blog",
+  "link": "https://www.matteomalvica.com/blog/2022/01/03/irqls-rootkits/",
+  "title": "IRQLs Close Encounters of the Rootkit Kind",
+  "published": "2022-01-02T19:00:00-05:00"
+ },
+ {
+  "feed": "Sami Alaoui's Blog",
+  "link": "https://0x44.cc/reversing/2021/07/21/reversing-x86-and-c-code-for-beginners.html",
+  "title": "Reversing for dummies - x86 assembly and C code (Beginner/ADHD friendly)",
+  "published": "2021-07-20T20:00:00-04:00"
+ },
+ {
+  "feed": "Tim Blazytko",
+  "link": "https://synthesis.to/2021/06/30/automating_string_decryption.html",
+  "title": "Automation in Reverse Engineering: String Decryption",
+  "published": "2021-06-29T20:00:00-04:00"
+ },
+ {
+  "feed": "Sami Alaoui's Blog",
+  "link": "https://0x44.cc/automation/2021/03/02/google-assistant-youtube-smart-tvs.html",
+  "title": "Google Assistant YouTube command for smart TVs",
+  "published": "2021-03-01T19:00:00-05:00"
+ },
+ {
+  "feed": "Courk's Blog",
+  "link": "https://courk.cc/running-custom-code-google-home-mini-part2",
+  "title": "Running Custom Code on a Google Home Mini (Part 2)",
+  "published": "2020-07-27T18:00:00-04:00"
+ },
+ {
+  "feed": "Courk's Blog",
+  "link": "https://courk.cc/running-custom-code-google-home-mini-part1",
+  "title": "Running Custom Code on a Google Home Mini (Part 1)",
+  "published": "2020-07-25T14:00:00-04:00"
+ },
+ {
+  "feed": "Voidstar Security Research Blog",
+  "link": "https://voidstarsec.com/blog/buildroot-tutorial",
+  "title": "Using Buildroot for Reverse Engineering",
+  "published": "2019-09-28T02:00:00-04:00"
+ },
+ {
+  "feed": "EvilSocket",
+  "link": "https://www.evilsocket.net/2019/05/22/How-to-create-a-Malware-detection-system-with-Machine-Learning/",
+  "title": "How to Create a Malware Detection System With Machine Learning",
+  "published": "2019-05-22T17:59:13-04:00"
+ },
+ {
+  "feed": "Bored Pentester",
+  "link": "https://boredpentester.com/rooting-hive-ip-cameras/?utm_source=rss&utm_medium=rss&utm_campaign=rooting-hive-ip-cameras",
+  "title": "Rooting a Hive Camera",
+  "published": "2019-04-15T15:29:33-04:00"
+ },
+ {
+  "feed": "EvilSocket",
+  "link": "https://www.evilsocket.net/2019/02/13/Pwning-WiFi-networks-with-bettercap-and-the-PMKID-client-less-attack/",
+  "title": "Pwning WPA/WPA2 Networks With Bettercap and the PMKID Client-Less Attack",
+  "published": "2019-02-13T10:53:31-05:00"
+ },
+ {
+  "feed": "Courk's Blog",
+  "link": "https://courk.cc/a-remote-vulnerability",
+  "title": "A \"Remote\" Vulnerability",
+  "published": "2018-06-01T17:00:00-04:00"
+ },
+ {
+  "feed": "Francesco Pompo",
+  "link": "http://francesco.cc/posts/code_injection_techniques_in_windows_os/",
+  "title": "Code Injection Techniques in Windows OS: A Step-by-Step Guide",
+  "published": "2018-05-27T10:13:22-04:00"
+ },
+ {
+  "feed": "Synacktiv",
+  "link": "https://www.synacktiv.com/en/publications/star-wars-episode-i-racer.html",
+  "title": "Star Wars Episode I: Racer",
+  "published": null
+ },
+ {
+  "feed": "Synacktiv",
+  "link": "https://www.synacktiv.com/en/publications/simulating-legitimate-active-directory-services-on-the-network-the-case-of-gpo.html",
+  "title": "Simulating legitimate Active Directory services on the network: the case of GPO exploitation",
+  "published": null
+ },
+ {
+  "feed": "Synacktiv",
+  "link": "https://www.synacktiv.com/en/publications/aws-eks-forensics-data-sources-and-investigation-tooling.html",
+  "title": "AWS EKS forensics: data sources and investigation tooling",
+  "published": null
+ }
+]

@@ -1,0 +1,30 @@
+# Local Claude Code settings (per machine, may contain personal permissions)
+.claude/settings.local.json
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs and temporary files
+*.log
+tmp/
