@@ -1,6 +1,6 @@
 # Phase 1: Collection and IoC extraction (Validate)
 
-Raw data and scripts behind the Phase 1 findings in Notion (Source Inventory, Article Collection Log, Data Quality Findings). Collected on 2026-12-04 in a single pull.
+Raw data and scripts behind the Phase 1 findings in Notion (Article Feed Sources, Article Collection Log, Data Quality Findings; candidate additional sources are in Threat Intel Sources (Candidates)). Collected on 2026-12-04 in a single pull.
 
 ## Data (`data/`)
 
