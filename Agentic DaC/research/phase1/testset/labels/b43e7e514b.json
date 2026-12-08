@@ -53,6 +53,17 @@
    "context": "- An earlier wave. One analysis found a small precursor from 24 to 29 October 2026: 80 payload commits from 7 accounts in 12 repositories, sending data to 45.61.182[.]54 on ports 8080 and 8081. It already used all four delivery methods."
   },
   {
+   "value": "193.32.204.199",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "GhostAction (October wave) collection server, still receiving data from leftover workflows",
+   "time_window": "October 2026",
+   "context": "October GhostAction wave. Three of our samples were injected into a security-audit.yml left behind by GhostAction, which still sent data to 193.32.204[.]199, the October wave's collection server. Later public analysis found the stealer injected into GhostAction's own workflow files in more than 100 "
+  },
+  {
    "value": "b42d70a7aab9140ca19e8249",
    "type": "callback_token",
    "in_focus": false,

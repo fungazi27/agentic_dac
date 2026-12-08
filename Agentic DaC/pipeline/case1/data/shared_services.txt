@@ -1,0 +1,20 @@
+# Shared services where each subdomain belongs to one user (tunnels, free
+# hosting). The bare domain is dropped; an attacker's own subdomain is kept.
+lhr.life
+trycloudflare.com
+ngrok.io
+ngrok-free.app
+ngrok.app
+serveo.net
+loca.lt
+pages.dev
+workers.dev
+vercel.app
+netlify.app
+herokuapp.com
+fly.dev
+fly.io
+onrender.com
+glitch.me
+duckdns.org
+no-ip.com

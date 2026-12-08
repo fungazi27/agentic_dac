@@ -1,0 +1,5 @@
+# Local run data: ledger, cleaned article text (other sites' content), downloaded lists
+case1/data/case1.db
+case1/data/text/
+case1/data/popular_domains.txt
+__pycache__/

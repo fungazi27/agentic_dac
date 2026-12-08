@@ -29,6 +29,26 @@
    "context": "t least 11 different ways, and two families send their first request through PowerShell. Underneath, all of them use api.failproxy.space or api.nailproxy.space and the same HMAC key. Those constants are what to detect."
   },
   {
+   "value": "failproxy.space",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "delivery domain (parent of api.failproxy.space; listed in the block advice)",
+   "context": "its C2 address in at least 11 different ways, and two families send their first request through PowerShell. Underneath, all of them use api.failproxy.space or api.nailproxy.space and the same HMAC key. Those constants are what to detect."
+  },
+  {
+   "value": "nailproxy.space",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "first-wave delivery domain (parent of api.nailproxy.space)",
+   "context": "ast 11 different ways, and two families send their first request through PowerShell. Underneath, all of them use api.failproxy.space or api.nailproxy.space and the same HMAC key. Those constants are what to detect."
+  },
+  {
    "value": "62.60.226.113",
    "type": "ipv4",
    "in_focus": true,

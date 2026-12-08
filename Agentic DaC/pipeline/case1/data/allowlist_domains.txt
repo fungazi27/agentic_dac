@@ -1,0 +1,102 @@
+# Legitimate services. A domain listed here, and every subdomain of it, is never
+# returned as an IoC, even when an attacker abuses the service (Decision Log
+# 2026-12-08: keep only values the attacker controls or created).
+# Code hosting and package registries
+github.com
+githubusercontent.com
+github.io
+githubassets.com
+gitlab.com
+bitbucket.org
+npmjs.com
+npmjs.org
+yarnpkg.com
+pypi.org
+pythonhosted.org
+docker.io
+docker.com
+ghcr.io
+rubygems.org
+crates.io
+nuget.org
+golang.org
+go.dev
+# Large platforms and clouds
+google.com
+googleapis.com
+gstatic.com
+microsoft.com
+windows.net
+azure.com
+live.com
+office.com
+apple.com
+icloud.com
+amazon.com
+amazonaws.com
+cloudflare.com
+akamai.net
+fastly.net
+openai.com
+anthropic.com
+# Messaging, paste and file sharing
+telegram.org
+t.me
+discord.com
+discordapp.com
+slack.com
+pastebin.com
+gofile.io
+webhook.site
+dropbox.com
+mega.nz
+# IP lookup sites
+ipify.org
+ifconfig.me
+icanhazip.com
+ipinfo.io
+ip-api.com
+ipwhois.app
+checkip.amazonaws.com
+# Public blockchain nodes and explorers
+1rpc.io
+blastapi.io
+drpc.org
+llamarpc.com
+publicnode.com
+nodereal.io
+getblock.io
+infura.io
+alchemy.com
+etherscan.io
+bscscan.com
+blockscout.com
+polygonscan.com
+tronscan.org
+trongrid.io
+# Security vendors, research and reference sites
+virustotal.com
+mitre.org
+arxiv.org
+nist.gov
+cisa.gov
+sans.edu
+dnsbunker.org
+stepsecurity.io
+elastic.co
+talosintelligence.com
+nviso.eu
+# Page furniture (consent, analytics, fonts)
+cookielaw.org
+optimizely.com
+googletagmanager.com
+fontawesome.com
+# Documentation and placeholder names
+example.com
+example.org
+example.net
+test.com
+evil.com
+attacker.com
+domain.com
+localhost
