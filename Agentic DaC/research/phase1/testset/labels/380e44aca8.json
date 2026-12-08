@@ -1,0 +1,489 @@
+{
+ "id": "380e44aca8",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+ "title": "Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When GitHub Pushed Back",
+ "article_date": "2026-12-07",
+ "has_iocs": true,
+ "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "32.197.127.15",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration server (ports 8443 and 18739)",
+   "context": "- 14:07:45: probe-6404-az1 in terraform-provider-azurerm. The workflow serialises toJSON(secrets), github.token and the full environment to http://32.197.127[.]15:8443, then requests GitHub OIDC tokens for AWS, Azure and HashiCorp's GCP workload identity pool."
+  },
+  {
+   "value": "196135808be492.app.lhr.life",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration tunnel (localhost.run subdomain)",
+   "context": "- 13:59:46: workflow docs-check runs and succeeds in 7 seconds. It reads 8 named secrets (AWS CI keys, three Artifactory credentials, ELEVATED_GITHUB_TOKEN, Consul license) and POSTs them to 196135808be492.app.lhr[.]life."
+  },
+  {
+   "value": "7feffc3d6d4b50.app.lhr.life",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration tunnel (localhost.run subdomain)",
+   "context": "Network: 32.197.127[.]15 (ports 8443 and 18739) · 196135808be492.app.lhr[.]life · 7feffc3d6d4b50.app.lhr[.]life · webhook[.]site/b003ebe2-4161-4934-b29d-87c2d832cc20 · webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032 · webhook[.]site/2468c"
+  },
+  {
+   "value": "webhook.site/b003ebe2-4161-4934-b29d-87c2d832cc20",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration webhook",
+   "context": "Network: 32.197.127[.]15 (ports 8443 and 18739) · 196135808be492.app.lhr[.]life · 7feffc3d6d4b50.app.lhr[.]life · webhook[.]site/b003ebe2-4161-4934-b29d-87c2d832cc20 · webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032 · webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8 "
+  },
+  {
+   "value": "webhook.site/88fb5a7f-e8b2-4ed6-8a06-7697880de032",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration webhook",
+   "context": "rts 8443 and 18739) · 196135808be492.app.lhr[.]life · 7feffc3d6d4b50.app.lhr[.]life · webhook[.]site/b003ebe2-4161-4934-b29d-87c2d832cc20 · webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032 · webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8 · webhook[.]site/c77b265c-4882-43f1-ac7e-46329ec6b1a2 "
+  },
+  {
+   "value": "webhook.site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration webhook",
+   "context": "7feffc3d6d4b50.app.lhr[.]life · webhook[.]site/b003ebe2-4161-4934-b29d-87c2d832cc20 · webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032 · webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8 · webhook[.]site/c77b265c-4882-43f1-ac7e-46329ec6b1a2 · 82.47.0[.]124 (per Aikido)"
+  },
+  {
+   "value": "webhook.site/c77b265c-4882-43f1-ac7e-46329ec6b1a2",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "exfiltration webhook",
+   "context": "2-4161-4934-b29d-87c2d832cc20 · webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032 · webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8 · webhook[.]site/c77b265c-4882-43f1-ac7e-46329ec6b1a2 · 82.47.0[.]124 (per Aikido)"
+  },
+  {
+   "value": "82.47.0.124",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "attacker IP (reported by Aikido)",
+   "context": "- 82.47.0[.]124 is a RedSwitches (AS50049) VPS. It serves an expired self-signed _default certificate, and its reverse DNS points to an unrelated mail-server hostname, which suggests a rented or reused server. It has no prior abuse reports."
+  },
+  {
+   "value": "8cbab4aaec16dffae8b32928cf04a7f981dd0e01f64ab6e543c694e8eeec7f45",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-6223-check.yml (as stored in git)",
+   "context": "| zz-6223-check.yml (vault 418be9a1) | 8cbab4aaec16dffae8b32928cf04a7f981dd0e01f64ab6e543c694e8eeec7f45 | b7e8540968ad730cda92524f7999d43fae60c67118b9c7a3b1e43b5fe8e0e052 | e4cc5301 |"
+  },
+  {
+   "value": "b7e8540968ad730cda92524f7999d43fae60c67118b9c7a3b1e43b5fe8e0e052",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-6223-check.yml (without trailing newline)",
+   "context": "| zz-6223-check.yml (vault 418be9a1) | 8cbab4aaec16dffae8b32928cf04a7f981dd0e01f64ab6e543c694e8eeec7f45 | b7e8540968ad730cda92524f7999d43fae60c67118b9c7a3b1e43b5fe8e0e052 | e4cc5301 |"
+  },
+  {
+   "value": "7cc6654495c358972916fe5ee12e5e2cfa39bff18a96d771a8e3a93ae97015ef",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6404.yml (as stored in git)",
+   "context": "| zz-probe-6404.yml (azurerm, aws, google, google-beta) | 7cc6654495c358972916fe5ee12e5e2cfa39bff18a96d771a8e3a93ae97015ef | b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6 | 542396fd |"
+  },
+  {
+   "value": "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6404.yml (without trailing newline)",
+   "context": "| zz-probe-6404.yml (azurerm, aws, google, google-beta) | 7cc6654495c358972916fe5ee12e5e2cfa39bff18a96d771a8e3a93ae97015ef | b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6 | 542396fd |"
+  },
+  {
+   "value": "9f10d4d420a6b8c3227bb7b4997cb50196e1d308a0118cc7911a603a98a7cfeb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz_probe_6404_test.go (as stored in git)",
+   "context": "| zz_probe_6404_test.go (azurerm 3eb20f7d) | 9f10d4d420a6b8c3227bb7b4997cb50196e1d308a0118cc7911a603a98a7cfeb | dafdfb8be4ca696508b03516f4c24e9fd346681cae37c3acba56eea6d9ceaaa7 | 631bab21 |"
+  },
+  {
+   "value": "dafdfb8be4ca696508b03516f4c24e9fd346681cae37c3acba56eea6d9ceaaa7",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz_probe_6404_test.go (without trailing newline)",
+   "context": "| zz_probe_6404_test.go (azurerm 3eb20f7d) | 9f10d4d420a6b8c3227bb7b4997cb50196e1d308a0118cc7911a603a98a7cfeb | dafdfb8be4ca696508b03516f4c24e9fd346681cae37c3acba56eea6d9ceaaa7 | 631bab21 |"
+  },
+  {
+   "value": "adedad1a122258fac89917042983e79e29bfc5bd9e617117958053da509b07bb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6518.yml (as stored in git)",
+   "context": "| zz-probe-6518.yml (vault, consul) | adedad1a122258fac89917042983e79e29bfc5bd9e617117958053da509b07bb | c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3 | a489b271 |"
+  },
+  {
+   "value": "c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6518.yml (without trailing newline)",
+   "context": "| zz-probe-6518.yml (vault, consul) | adedad1a122258fac89917042983e79e29bfc5bd9e617117958053da509b07bb | c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3 | a489b271 |"
+  },
+  {
+   "value": "14b8892a30d33cfc7409f0eb94c47289321c705220132c734140a627bb0bdd9b",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6518gh.yml (as stored in git)",
+   "context": "| zz-probe-6518gh.yml (aws, hcp, google) | 14b8892a30d33cfc7409f0eb94c47289321c705220132c734140a627bb0bdd9b | 3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb | 50a30dee |"
+  },
+  {
+   "value": "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6518gh.yml (without trailing newline)",
+   "context": "| zz-probe-6518gh.yml (aws, hcp, google) | 14b8892a30d33cfc7409f0eb94c47289321c705220132c734140a627bb0bdd9b | 3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb | 50a30dee |"
+  },
+  {
+   "value": "c5eaf29fecad3b4f85aca88ab1a98195a569f5f1c4cfa144f7ef4ede9795c0be",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "acctest/action.yml (as stored in git)",
+   "context": "| acctest/action.yml (go-discover 351ed184) | c5eaf29fecad3b4f85aca88ab1a98195a569f5f1c4cfa144f7ef4ede9795c0be | bcd15579d7c61ee92ce8df09a293c5e73134d3a55b264116623763c0cdec9af2 | 8730ad70 |"
+  },
+  {
+   "value": "bcd15579d7c61ee92ce8df09a293c5e73134d3a55b264116623763c0cdec9af2",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "acctest/action.yml (without trailing newline)",
+   "context": "| acctest/action.yml (go-discover 351ed184) | c5eaf29fecad3b4f85aca88ab1a98195a569f5f1c4cfa144f7ef4ede9795c0be | bcd15579d7c61ee92ce8df09a293c5e73134d3a55b264116623763c0cdec9af2 | 8730ad70 |"
+  },
+  {
+   "value": "5e25477df72474ca145c792e1be4622292a781f42937a566ef2dbdb51c07752e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz_probe_6582_test.go (as stored in git)",
+   "context": "| zz_probe_6582_test.go (tf-hcp 942dc415) | 5e25477df72474ca145c792e1be4622292a781f42937a566ef2dbdb51c07752e | a3e26b7c7be0c09397a44b7778b91c289ee5c67da7fd8cf84d94989f14dd13b2 | 13214a86 |"
+  },
+  {
+   "value": "a3e26b7c7be0c09397a44b7778b91c289ee5c67da7fd8cf84d94989f14dd13b2",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz_probe_6582_test.go (without trailing newline)",
+   "context": "| zz_probe_6582_test.go (tf-hcp 942dc415) | 5e25477df72474ca145c792e1be4622292a781f42937a566ef2dbdb51c07752e | a3e26b7c7be0c09397a44b7778b91c289ee5c67da7fd8cf84d94989f14dd13b2 | 13214a86 |"
+  },
+  {
+   "value": "97e616055d5b5185d46261976f5a800beb66c84ac8904e03e5559410fe9463b5",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6726.yml (as stored in git)",
+   "context": "| zz-probe-6726.yml (enos 03ca0f04) | 97e616055d5b5185d46261976f5a800beb66c84ac8904e03e5559410fe9463b5 | 5be06501e1f1a4510b2d0973c1ef03c5a3e90d6d5e45eeb72953086c3ca80ee6 | 84fa42fa |"
+  },
+  {
+   "value": "5be06501e1f1a4510b2d0973c1ef03c5a3e90d6d5e45eeb72953086c3ca80ee6",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6726.yml (without trailing newline)",
+   "context": "| zz-probe-6726.yml (enos 03ca0f04) | 97e616055d5b5185d46261976f5a800beb66c84ac8904e03e5559410fe9463b5 | 5be06501e1f1a4510b2d0973c1ef03c5a3e90d6d5e45eeb72953086c3ca80ee6 | 84fa42fa |"
+  },
+  {
+   "value": "4d9bd304fb71c7cc39fe64a718fac17f29136e1b5841345ce218756b7a5c3773",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-vault-6726.yml (as stored in git)",
+   "context": "| zz-vault-6726.yml (enos 4fd3a5f4) | 4d9bd304fb71c7cc39fe64a718fac17f29136e1b5841345ce218756b7a5c3773 | 6fbf292082c30a86a4d4e1cd8fa205f39d6bc3465b8db596648eb0c09afd5515 | 4aaad35e |"
+  },
+  {
+   "value": "6fbf292082c30a86a4d4e1cd8fa205f39d6bc3465b8db596648eb0c09afd5515",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-vault-6726.yml (without trailing newline)",
+   "context": "| zz-vault-6726.yml (enos 4fd3a5f4) | 4d9bd304fb71c7cc39fe64a718fac17f29136e1b5841345ce218756b7a5c3773 | 6fbf292082c30a86a4d4e1cd8fa205f39d6bc3465b8db596648eb0c09afd5515 | 4aaad35e |"
+  },
+  {
+   "value": "2206f1b6112493782397e02be946efc9796fff70c66069ba11263deca779e09e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-oidc-6726.yml (as stored in git)",
+   "context": "| zz-oidc-6726.yml (enos b261ea03) | 2206f1b6112493782397e02be946efc9796fff70c66069ba11263deca779e09e | 3acf6861ebe4bb82dd92301aac04b8ff534618b51e3ba65285d6389f8cc5971c | 91f0f82d |"
+  },
+  {
+   "value": "3acf6861ebe4bb82dd92301aac04b8ff534618b51e3ba65285d6389f8cc5971c",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-oidc-6726.yml (without trailing newline)",
+   "context": "| zz-oidc-6726.yml (enos b261ea03) | 2206f1b6112493782397e02be946efc9796fff70c66069ba11263deca779e09e | 3acf6861ebe4bb82dd92301aac04b8ff534618b51e3ba65285d6389f8cc5971c | 91f0f82d |"
+  },
+  {
+   "value": "78243e1f829b4b7d67ba5c84e0fb5e6a264e09b56053c2830e142302743e4908",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-call-6726.yml (as stored in git)",
+   "context": "| zz-call-6726.yml (enos 993badbc) | 78243e1f829b4b7d67ba5c84e0fb5e6a264e09b56053c2830e142302743e4908 | 6505a2ea7c87fd6d0328b94a7e7aabba689059b55bdd608e2c062737b804847e | 7d275693 |"
+  },
+  {
+   "value": "6505a2ea7c87fd6d0328b94a7e7aabba689059b55bdd608e2c062737b804847e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-call-6726.yml (without trailing newline)",
+   "context": "| zz-call-6726.yml (enos 993badbc) | 78243e1f829b4b7d67ba5c84e0fb5e6a264e09b56053c2830e142302743e4908 | 6505a2ea7c87fd6d0328b94a7e7aabba689059b55bdd608e2c062737b804847e | 7d275693 |"
+  },
+  {
+   "value": "e11e94ee5118e13df55f9d094d230c0f691e5786b007ecdc0be02692924f4240",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-selfhost-6726.yml (as stored in git)",
+   "context": "| zz-selfhost-6726.yml (enos 014cbbcf) | e11e94ee5118e13df55f9d094d230c0f691e5786b007ecdc0be02692924f4240 | 9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3 | 12cb923d |"
+  },
+  {
+   "value": "9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-selfhost-6726.yml (without trailing newline)",
+   "context": "| zz-selfhost-6726.yml (enos 014cbbcf) | e11e94ee5118e13df55f9d094d230c0f691e5786b007ecdc0be02692924f4240 | 9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3 | 12cb923d |"
+  },
+  {
+   "value": "78d81224304dca719de867947db45c9a69ab21a8af9838dfbac3d68aec9bd4cb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml aws-a1 (as stored in git)",
+   "context": "| zz-probe-6858.yml aws-a1 (36eb4f56) | 78d81224304dca719de867947db45c9a69ab21a8af9838dfbac3d68aec9bd4cb | 03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5 | 5419676d |"
+  },
+  {
+   "value": "03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml aws-a1 (without trailing newline)",
+   "context": "| zz-probe-6858.yml aws-a1 (36eb4f56) | 78d81224304dca719de867947db45c9a69ab21a8af9838dfbac3d68aec9bd4cb | 03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5 | 5419676d |"
+  },
+  {
+   "value": "f4ed1af40c6d927533df365da6c6513389f1211a3b198d5749dddf51dc723440",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t1 canary (as stored in git)",
+   "context": "| zz-probe-6858.yml t1 canary (620d4afe) | f4ed1af40c6d927533df365da6c6513389f1211a3b198d5749dddf51dc723440 | d4f62bf3321cd51886b2336c743003891b2258f4c96f0c15146064133ca5a9e1 | 863894b0 |"
+  },
+  {
+   "value": "d4f62bf3321cd51886b2336c743003891b2258f4c96f0c15146064133ca5a9e1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t1 canary (without trailing newline)",
+   "context": "| zz-probe-6858.yml t1 canary (620d4afe) | f4ed1af40c6d927533df365da6c6513389f1211a3b198d5749dddf51dc723440 | d4f62bf3321cd51886b2336c743003891b2258f4c96f0c15146064133ca5a9e1 | 863894b0 |"
+  },
+  {
+   "value": "a21fbedd5cc35d7832de5d95ac50f0ad5b712df582080d506a49f6bfcc21605a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t2 (as stored in git)",
+   "context": "| zz-probe-6858.yml t2 (0241e07c) | a21fbedd5cc35d7832de5d95ac50f0ad5b712df582080d506a49f6bfcc21605a | 8c0d502ab14361b0254783672c279fe5d2da8b2f9638e487a61eefc027116c7f | 31571e04 |"
+  },
+  {
+   "value": "8c0d502ab14361b0254783672c279fe5d2da8b2f9638e487a61eefc027116c7f",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t2 (without trailing newline)",
+   "context": "| zz-probe-6858.yml t2 (0241e07c) | a21fbedd5cc35d7832de5d95ac50f0ad5b712df582080d506a49f6bfcc21605a | 8c0d502ab14361b0254783672c279fe5d2da8b2f9638e487a61eefc027116c7f | 31571e04 |"
+  },
+  {
+   "value": "3f0dcb3e94f8f9d5aa58ec4107784d5d2aa9e50953f5712f48e010498481f282",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t4 (as stored in git)",
+   "context": "| zz-probe-6858.yml t4 (google 8369f770) | 3f0dcb3e94f8f9d5aa58ec4107784d5d2aa9e50953f5712f48e010498481f282 | 10c3e538834cc0a1c6fc9fc4ed818d7200f68a4685f968b07101bd4f2295764d | 76472638 |"
+  },
+  {
+   "value": "10c3e538834cc0a1c6fc9fc4ed818d7200f68a4685f968b07101bd4f2295764d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "zz-probe-6858.yml t4 (without trailing newline)",
+   "context": "| zz-probe-6858.yml t4 (google 8369f770) | 3f0dcb3e94f8f9d5aa58ec4107784d5d2aa9e50953f5712f48e010498481f282 | 10c3e538834cc0a1c6fc9fc4ed818d7200f68a4685f968b07101bd4f2295764d | 76472638 |"
+  },
+  {
+   "value": "755dc4002a2ecf63e9a536d429a92d2c946198092c3dc2f6624d5c46b595d36f",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "add-preview-url-to-cloud-idp.ts (as stored in git)",
+   "context": "| add-preview-url-to-cloud-idp.ts (dev-portal adc59fe2) | 755dc4002a2ecf63e9a536d429a92d2c946198092c3dc2f6624d5c46b595d36f | 3f665a86df098fa7c3f6fbcf844976fd6eae7478400ec921e4a199c8fa8bcbf7 | 9f1a68a8 |"
+  },
+  {
+   "value": "3f665a86df098fa7c3f6fbcf844976fd6eae7478400ec921e4a199c8fa8bcbf7",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "add-preview-url-to-cloud-idp.ts (without trailing newline)",
+   "context": "| add-preview-url-to-cloud-idp.ts (dev-portal adc59fe2) | 755dc4002a2ecf63e9a536d429a92d2c946198092c3dc2f6624d5c46b595d36f | 3f665a86df098fa7c3f6fbcf844976fd6eae7478400ec921e4a199c8fa8bcbf7 | 9f1a68a8 |"
+  },
+  {
+   "value": "49995c5168ca6a4de48a399e5271521b4c53d1c9e900eceb86eacfc7ac4d1a4b",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "next.config.ts (as stored in git)",
+   "context": "| next.config.ts (dev-portal f6f75571) | 49995c5168ca6a4de48a399e5271521b4c53d1c9e900eceb86eacfc7ac4d1a4b | efa79668d2ec6f3d559fb99a6740ca27e2eec596cd3aee84ca36ca2acfd257ba | bcb85e65 |"
+  },
+  {
+   "value": "efa79668d2ec6f3d559fb99a6740ca27e2eec596cd3aee84ca36ca2acfd257ba",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "next.config.ts (without trailing newline)",
+   "context": "| next.config.ts (dev-portal f6f75571) | 49995c5168ca6a4de48a399e5271521b4c53d1c9e900eceb86eacfc7ac4d1a4b | efa79668d2ec6f3d559fb99a6740ca27e2eec596cd3aee84ca36ca2acfd257ba | bcb85e65 |"
+  },
+  {
+   "value": "ba5086f8dc817cee2830e73210f001ee216cf5da6cbd3d332937135017e0b49a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "ci-exfil-17396.yml (as stored in git)",
+   "context": "| ci-exfil-17396.yml (packer 073a5888) | ba5086f8dc817cee2830e73210f001ee216cf5da6cbd3d332937135017e0b49a | da4e3ffd987c99e4cfc2a583b4b4639177563523c8f102c2e33cefe468e7278b | 8e0bdb07 |"
+  },
+  {
+   "value": "da4e3ffd987c99e4cfc2a583b4b4639177563523c8f102c2e33cefe468e7278b",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+   "article_date": "2026-12-07",
+   "actor_or_campaign": "HashiCorp CI bot compromise (unnamed attacker)",
+   "role": "ci-exfil-17396.yml (without trailing newline)",
+   "context": "| ci-exfil-17396.yml (packer 073a5888) | ba5086f8dc817cee2830e73210f001ee216cf5da6cbd3d332937135017e0b49a | da4e3ffd987c99e4cfc2a583b4b4639177563523c8f102c2e33cefe468e7278b | 8e0bdb07 |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "webhook.site",
+   "reason": "legitimate webhook service; only the attacker's specific URLs are indicators"
+  },
+  {
+   "value": "app.lhr.life",
+   "reason": "legitimate tunnelling service (localhost.run); only the attacker's subdomains are indicators"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Minute-by-minute timeline of workflow runs, secret theft and OIDC abuse; behavior is the main content."
+ },
+ "notes": "Network IoCs on one line separated by middle dots. Each malicious file has two SHA-256 values (with and without trailing newline) plus a short git blob ID. Commit-author email addresses are replaced by '[email protected]' in the page HTML (Cloudflare email protection), so they cannot be extracted from the page. Short (8-character) commit IDs, branch names, account names and log markers are out of scope for v1.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

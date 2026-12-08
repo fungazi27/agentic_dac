@@ -1,0 +1,19 @@
+{
+ "id": "1b0648b0de",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+ "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+ "article_date": "2026-12-03",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "linked_iocs": null,
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "Vulnerability write-up (code injection in a GitHub Action)."
+ },
+ "notes": "Negative case: one CVE ID, no indicators.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

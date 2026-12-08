@@ -1,0 +1,224 @@
+{
+ "id": "0bc0d6cc25",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+ "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+ "article_date": "2026-11-26",
+ "has_iocs": true,
+ "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "publishes the current C2 server address",
+   "context": "als from developer machines, and uses them to push itself into more repositories. This loader reads its server address from Ethereum wallet 0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3, the wallet of the HuntRole fake recruiter that we tied to the AccuraSoftHire fake interview campaign. The wallet was"
+  },
+  {
+   "value": "95.135.181.84",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "C2 server",
+   "time_window": "current, since 2026-11-12",
+   "context": "- Server address: read from Ethereum wallet 0x1eef…cef3, which has named five servers since September 4. The current one is 95.135.181.84, and the wallet was still posting it about every 3 hours 20 minutes on November 27."
+  },
+  {
+   "value": "95.135.181.151",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "C2 server",
+   "time_window": "2026-10-16 to 2026-11-12",
+   "context": "| Oct 16 | The wallet switches to 95.135.181.151 |"
+  },
+  {
+   "value": "103.179.143.219",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "earlier C2 server",
+   "time_window": "2026-10-14 to 2026-10-16",
+   "context": "| 103.179.143.219 | Oct 14, 01:52 | Oct 16, 02:07 | 28 |"
+  },
+  {
+   "value": "23.27.13.72",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "earlier C2 server",
+   "time_window": "2026-10-14",
+   "context": "| 23.27.13.72 | Oct 14, 04:52 | Oct 14, 04:52 | 1 |"
+  },
+  {
+   "value": "166.88.134.75",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "earlier C2 server",
+   "time_window": "2026-09-04 to 2026-09-12",
+   "context": "| Sep 4 | Wallet 0x1eef…cef3 posts its first server address, 166.88.134.75 |"
+  },
+  {
+   "value": "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "api.js (AsyncAPI and CircuitVerse)",
+   "context": "| SHA-256 | b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5 | api.js, AsyncAPI and CircuitVerse |"
+  },
+  {
+   "value": "41a69ba3946396d2d1c15f2e43be705f0793e8773dee0f3dda89a541d31c00d9",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "api.js (Open Food Facts, ES module variant)",
+   "context": "|  | 41a69ba3946396d2d1c15f2e43be705f0793e8773dee0f3dda89a541d31c00d9 | api.js, Open Food Facts (ES module variant) |"
+  },
+  {
+   "value": "3ae470cabb9412bf5f0e64e1f71b458e14eb10b19070845597d5b8230b27d552",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "fake font public/fonts/fa-solid.lkf",
+   "context": "|  | 3ae470cabb9412bf5f0e64e1f71b458e14eb10b19070845597d5b8230b27d552 | public/fonts/fa-solid.lkf, CircuitVerse |"
+  },
+  {
+   "value": "0e2d8001ae47ec85b75295585ff982f2e8f65527",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in asyncapi/generator",
+   "context": "| Malicious commits | 0e2d8001ae47ec85b75295585ff982f2e8f65527, a89182973f350b1500ab4bedb1faa5a3928fb810 | asyncapi/generator |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "a89182973f350b1500ab4bedb1faa5a3928fb810",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in asyncapi/generator",
+   "context": "| Malicious commits | 0e2d8001ae47ec85b75295585ff982f2e8f65527, a89182973f350b1500ab4bedb1faa5a3928fb810 | asyncapi/generator |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "c3d3f36443c98c6ee8473a87deeb1e4ce8a81bee",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in CircuitVerse/cv-frontend-vue",
+   "context": "|  | c3d3f36443c98c6ee8473a87deeb1e4ce8a81bee, 05e3ffbbfcdf5ab9e8f31b9313e46bef3ae35d6a (and 8 more) | CircuitVerse/cv-frontend-vue |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "05e3ffbbfcdf5ab9e8f31b9313e46bef3ae35d6a",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in CircuitVerse/cv-frontend-vue",
+   "context": "|  | c3d3f36443c98c6ee8473a87deeb1e4ce8a81bee, 05e3ffbbfcdf5ab9e8f31b9313e46bef3ae35d6a (and 8 more) | CircuitVerse/cv-frontend-vue |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "a6569a93cf547382dfe69cd126c846f6af4e7df9",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in openfoodfacts/openfoodfacts-explorer",
+   "context": "|  | a6569a93cf547382dfe69cd126c846f6af4e7df9, edb26d5a44e40a9e3266ee8a83a0b2902fd93b6d, 91557f66b31c5ab0b5bb95895cb1d2717524b0b1, 86016a03178a2314cdb0bfbbc14dc6db5d6efa6b | openfoodfacts/openfoodfacts-explorer |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "edb26d5a44e40a9e3266ee8a83a0b2902fd93b6d",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in openfoodfacts/openfoodfacts-explorer",
+   "context": "|  | a6569a93cf547382dfe69cd126c846f6af4e7df9, edb26d5a44e40a9e3266ee8a83a0b2902fd93b6d, 91557f66b31c5ab0b5bb95895cb1d2717524b0b1, 86016a03178a2314cdb0bfbbc14dc6db5d6efa6b | openfoodfacts/openfoodfacts-explorer |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "91557f66b31c5ab0b5bb95895cb1d2717524b0b1",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in openfoodfacts/openfoodfacts-explorer",
+   "context": "|  | a6569a93cf547382dfe69cd126c846f6af4e7df9, edb26d5a44e40a9e3266ee8a83a0b2902fd93b6d, 91557f66b31c5ab0b5bb95895cb1d2717524b0b1, 86016a03178a2314cdb0bfbbc14dc6db5d6efa6b | openfoodfacts/openfoodfacts-explorer |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "86016a03178a2314cdb0bfbbc14dc6db5d6efa6b",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+   "article_date": "2026-11-26",
+   "actor_or_campaign": "PolinRider malware (force-pushed into open-source repositories)",
+   "role": "malicious commit in openfoodfacts/openfoodfacts-explorer",
+   "context": "|  | a6569a93cf547382dfe69cd126c846f6af4e7df9, edb26d5a44e40a9e3266ee8a83a0b2902fd93b6d, 91557f66b31c5ab0b5bb95895cb1d2717524b0b1, 86016a03178a2314cdb0bfbbc14dc6db5d6efa6b | openfoodfacts/openfoodfacts-explorer |",
+   "looks_like": "sha1"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "1rpc.io",
+   "reason": "legitimate Ethereum RPC service"
+  },
+  {
+   "value": "eth.drpc.org",
+   "reason": "legitimate Ethereum RPC service"
+  },
+  {
+   "value": "ethereum-rpc.publicnode.com",
+   "reason": "legitimate Ethereum RPC service"
+  },
+  {
+   "value": "eth-mainnet.public.blastapi.io",
+   "reason": "legitimate Ethereum RPC service"
+  },
+  {
+   "value": "eth.blockscout.com",
+   "reason": "legitimate blockchain explorer API"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Timeline of C2 changes driven by blockchain posts; build markers, HTTP headers and file names listed as indicators."
+ },
+ "notes": "Network IoCs NOT defanged. Each IP has a time window, in a timeline table and in the IoC table. Git commit IDs are 40-hex strings that look exactly like SHA-1 hashes (labeled as type git_commit). Eight more CircuitVerse commits are mentioned but not listed.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

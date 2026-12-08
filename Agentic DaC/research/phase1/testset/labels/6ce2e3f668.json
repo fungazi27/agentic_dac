@@ -1,0 +1,19 @@
+{
+ "id": "6ce2e3f668",
+ "source": "NVISO Labs",
+ "url": "https://blog.nviso.eu/2026/10/23/php2shell-operational-guidance/",
+ "title": "PHP2Shell Operational Guidance",
+ "article_date": "2026-10-23",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "linked_iocs": null,
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "Operational guidance for a vulnerability; no ATT&CK IDs."
+ },
+ "notes": "Negative case: CVE IDs but no indicators.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

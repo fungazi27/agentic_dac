@@ -1,0 +1,62 @@
+A("27f9a1ce72", "Backdoored PHP obfuscation website (obfuscator.tools)", True,
+  iocs=[("obfuscator[.]tools","domain","web-based PHP obfuscator that inserts a backdoor"),
+        ("siyahi.top","domain","collection server for backdoored pages (appears to be a compromised website)"),
+        ("https://siyahi.top/ghost/","url","receives the full URL of each backdoored page (Base64-encoded in the payload)"),
+        ("http[s:]//betelgoldap[.]pl/wp-content/themes/faith-theme/languages/LEVIATHAN/haxorcgiapi/sitemap.php","url","webshell pulled in through the upload backdoor",None,"betelgoldap[.]pl/wp-content")],
+  excluded=[("54.38.58.236","known VPN endpoint the upload request came from; shared infrastructure, not attacker-owned"),
+            ("https://telegram.me/solevisible","contact link of the 2020 webshell's original author (Alfa-Team), not this actor"),
+            ("https://youtube.com/solevisible","contact link of the 2020 webshell's original author, not this actor"),
+            ("solevisible@gmail.com","webshell author's address in a 2020 tool header (hidden by Cloudflare email protection), not this actor")],
+  attack_ids="auto",
+  ttp_notes="No ATT&CK IDs. Short diary: deobfuscated PHP shows URL beaconing and an arbitrary-upload backdoor; a follow-up shows the webshell upload.",
+  notes="Inline IoCs only, no IoC section. Mixed defanging: obfuscator[.]tools defanged, siyahi.top and https://siyahi.top/ghost/ not defanged, and an unusual 'http[s:]//' form. The C2 URL also appears Base64-encoded in the payload (aHR0cHM6Ly9zaXlhaGkudG9wL2dob3N0Lw==).")
+A("cd17c7b5da", "SSH brute-force and cryptominer drop seen on a Cowrie honeypot", True,
+  iocs=[("195.178.110.228","ipv4","SSH login and payload download source (main example)","2026-10-27"),
+        ("195.178.110.227","ipv4","related source, same probe pattern","2026-10-25"),
+        ("92.118.39.77","ipv4","related source, same probe pattern","2026-10-25"),
+        ("92.118.39.14","ipv4","related source, same probe pattern","2026-10-28"),
+        ("80.94.92.55","ipv4","related source, same probe pattern","2026-10-25"),
+        ("80.94.92.234","ipv4","related source, same probe pattern","2026-10-27"),
+        ("a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125","sha256","payload downloaded in the session")],
+  excluded=[("195.178.110.0/24","hosting provider range given as routing context"),("92.118.39.0/24","hosting provider range given as routing context"),
+            ("80.94.92.0/24","hosting provider range given as routing context"),
+            ("sha256:baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d","digest of the official Cowrie honeypot image used to reproduce the test"),
+            ("085ed091a84ae1cee7f15b6e8aa549d11826a0f7","Cowrie source revision; looks like a SHA-1 hash"),
+            ("127.0.0.1","loopback address")],
+  attack_ids="auto",
+  ttp_notes="No ATT&CK IDs. Session-by-session reconstruction of commands, with reproduction scripts.",
+  notes="Inline IoCs in prose, JSON log excerpts and a session table; not defanged. Six-hex session IDs sit next to the IPs. Includes a legitimate image digest and source revision that look like hashes.")
+A("e1e06a5d24", "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)", True,
+  iocs=[("109.160.32.0/24","cidr","scanning subnet (159 IPs seen)","since 2026-09-05")]
+  + [(ip,"ipv4","sample scanning IP from the subnet") for ip in "109.160.32.34 109.160.32.141 109.160.32.147 109.160.32.150 109.160.32.200 109.160.32.12 109.160.32.66 109.160.32.80 109.160.32.88".split()],
+  excluded=[("109.160.32.0","range start in a query, not a host"),("109.160.32.255","range end in a query, not a host")],
+  attack_ids="auto",
+  ttp_notes="No ATT&CK IDs. Network-level behavior (TTL and IPID patterns, single uname command then disconnect) with ES|QL, DSL and tshark queries.",
+  notes="Indicator is a whole /24; individual IPs appear in Shodan output, JSON queries and VirusTotal reference URLs. Not defanged. Range-boundary addresses in queries look like host IPs.")
+A("399cc84f95", None, False,
+  excluded=[("73.148.200.126","Host header of a captured request (the target), not the attacker"),
+            ("asusrouter--","user agent of a widespread ASUS router exploit; not tied to an actor")],
+  attack_ids="auto",
+  ttp_notes="No ATT&CK IDs. Describes exploit attempts seen on a honeypot in prose and request excerpts.",
+  notes="Negative case: honeypot observations with no attributed indicators. Request excerpts contain a target IP and exploit strings.")
+A("fc1fe5cb80", "ARTEX (agentic AI penetration-testing framework abused by threat actors)", False,
+  attack_ids="auto",
+  ttp_notes="Rich TTP content: long ATT&CK mapping of what ARTEX automates. Good Case 2 material.",
+  notes="Negative case for IoCs: a long threat article with many ATT&CK IDs and no indicators.")
+A("2a3576b7db", None, False,
+  attack_ids="auto",
+  ttp_notes="Describes device-code phishing against AI coding agents; two ATT&CK IDs.",
+  notes="Negative case: technique explainer, no indicators.")
+A("6ce2e3f668", None, False,
+  attack_ids="auto",
+  ttp_notes="Operational guidance for a vulnerability; no ATT&CK IDs.",
+  notes="Negative case: CVE IDs but no indicators.")
+A("27efa78dfa", None, False,
+  attack_ids="auto", ttp_notes="Detection-engineering process article.",
+  notes="Negative case: vendor detection-tuning article, no indicators.")
+A("1b0648b0de", None, False,
+  attack_ids="auto", ttp_notes="Vulnerability write-up (code injection in a GitHub Action).",
+  notes="Negative case: one CVE ID, no indicators.")
+A("c3c6570192", None, False,
+  attack_ids="auto", ttp_notes="Patch Tuesday summary with Snort rule IDs.",
+  notes="Negative case: 102 CVE IDs and Snort rule numbers, no indicators. CVEs are not IoCs.")

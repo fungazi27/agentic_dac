@@ -1,0 +1,437 @@
+{
+ "id": "63a9d84153",
+ "source": "Microsoft Security",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+ "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+ "article_date": "2026-12-02",
+ "has_iocs": true,
+ "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "https://mail.c1a2.top/dl/7zr.exe",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "delivery URL",
+   "context": "| Delivery URLs | hxxps[:]//mail[.]c1a2[.]top/dl/7zr[.]exe hxxps[:]//mail[.]c1a2[.]top/dl/dsv2_py39_agent[.]7z |"
+  },
+  {
+   "value": "https://mail.c1a2.top/dl/dsv2_py39_agent.7z",
+   "type": "url",
+   "in_focus": false,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "delivery URL",
+   "context": "| Delivery URLs | hxxps[:]//mail[.]c1a2[.]top/dl/7zr[.]exe hxxps[:]//mail[.]c1a2[.]top/dl/dsv2_py39_agent[.]7z |"
+  },
+  {
+   "value": "mail.c1a2.top",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "staging",
+   "context": "| Delivery URLs | hxxps[:]//mail[.]c1a2[.]top/dl/7zr[.]exe hxxps[:]//mail[.]c1a2[.]top/dl/dsv2_py39_agent[.]7z |"
+  },
+  {
+   "value": "c1a2.top",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "staging (parent domain)",
+   "context": "| Delivery URLs | hxxps[:]//mail[.]c1a2[.]top/dl/7zr[.]exe hxxps[:]//mail[.]c1a2[.]top/dl/dsv2_py39_agent[.]7z |"
+  },
+  {
+   "value": "cloudfronts.top",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "associated infrastructure",
+   "context": "| Domains | mail[.]c1a2[.]top under c1a2[.]top (staging); cloudfronts[.]top (associated infrastructure). |"
+  },
+  {
+   "value": "8.210.69.51",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "Python RAT command channel, TCP 9876 and 9092; also served downloads",
+   "context": "lication messages, but the transport itself was not protected by Transport Layer Security (TLS). Microsoft also observed TCP connections to 8[.]210[.]69[.]51:9092, including events with the /ws path. The receive loop decrypts incoming messages and routes command requests separately from interactive-"
+  },
+  {
+   "value": "47.238.130.37",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "campaign C2, TCP 443",
+   "context": "or (RemoteIP == \"47.238.130.37\" and RemotePort == 443)"
+  },
+  {
+   "value": "8.210.203.136",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "later-stage C2 for winhost.exe, TCP 443",
+   "context": "After the Python RAT was active, Microsoft observed PowerShell launch C:\\Temp\\winhost.exe. The executable connected to 8[.]210[.]203[.]136:443 from multiple devices over several days."
+  },
+  {
+   "value": "47.239.64.37",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "later-stage C2 for backgroundTask.exe, TCP 7006 and 7007",
+   "context": "A separate native payload, C:\\Users\\Public\\backgroundTask.exe, connected to the campaign C2 at 47[.]239[.]64[.]37 on TCP ports 7006 and 7007 and to 8[.]210[.]20[.]147:443. Both native payloads made network connections independently of the DeviceSync Pytho"
+  },
+  {
+   "value": "8.210.20.147",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "later-stage C2 for backgroundTask.exe, TCP 443",
+   "context": "te native payload, C:\\Users\\Public\\backgroundTask.exe, connected to the campaign C2 at 47[.]239[.]64[.]37 on TCP ports 7006 and 7007 and to 8[.]210[.]20[.]147:443. Both native payloads made network connections independently of the DeviceSync Python agent. Microsoft observed activity from the native "
+  },
+  {
+   "value": "47.238.75.255",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "associated with Python RAT infrastructure",
+   "context": "| Other associated servers | 47[.]238[.]75[.]255 and 47[.]238[.]204[.]139 – Associated with the Python RAT infrastructure. |"
+  },
+  {
+   "value": "47.238.204.139",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "associated with Python RAT infrastructure",
+   "context": "| Other associated servers | 47[.]238[.]75[.]255 and 47[.]238[.]204[.]139 – Associated with the Python RAT infrastructure. |"
+  },
+  {
+   "value": "434b67dd403c74752b336fbb4fc94ee3a6fb615168e3fd31baea71d1a356ecd8",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 434b67dd403c74752b336fbb4fc94ee3a6fb615168e3fd31baea71d1a356ecd8 |"
+  },
+  {
+   "value": "8ac6901a941788ab9675a9ec9bebdbc00074cb76f19a7d84c2e1b0ddbcee4f48",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 8ac6901a941788ab9675a9ec9bebdbc00074cb76f19a7d84c2e1b0ddbcee4f48 |"
+  },
+  {
+   "value": "cf9e2433540d0b8ae8c9f4c9d5f11770343d413c1cfb201c5edae7155f88585a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | cf9e2433540d0b8ae8c9f4c9d5f11770343d413c1cfb201c5edae7155f88585a |"
+  },
+  {
+   "value": "d1a2cf8882c254156848f4a12b6c6837a3cf0e460f876c6f8b00d32a1560640a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | d1a2cf8882c254156848f4a12b6c6837a3cf0e460f876c6f8b00d32a1560640a |"
+  },
+  {
+   "value": "7afa1e77c115eaa7798237039fde67c8a69686e7d9a4034a8df54aff2d1a126d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 7afa1e77c115eaa7798237039fde67c8a69686e7d9a4034a8df54aff2d1a126d |"
+  },
+  {
+   "value": "1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0 |"
+  },
+  {
+   "value": "c41bd9eefd7a63fa329b24144a3483abac012ebc11bd5606b6c8295251d46422",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | c41bd9eefd7a63fa329b24144a3483abac012ebc11bd5606b6c8295251d46422 |"
+  },
+  {
+   "value": "551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d |"
+  },
+  {
+   "value": "7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | 7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48 |"
+  },
+  {
+   "value": "b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized Q-Dir",
+   "context": "| Q-Dir | b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84 |"
+  },
+  {
+   "value": "ee782d990bdeb1d8dd12ad36f1202f8810c63be92a56ad382ba8f117a5c05be3",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | ee782d990bdeb1d8dd12ad36f1202f8810c63be92a56ad382ba8f117a5c05be3 |"
+  },
+  {
+   "value": "c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90 |"
+  },
+  {
+   "value": "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec |"
+  },
+  {
+   "value": "8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | 8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04 |"
+  },
+  {
+   "value": "5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | 5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a |"
+  },
+  {
+   "value": "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99 |"
+  },
+  {
+   "value": "393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | 393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83 |"
+  },
+  {
+   "value": "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "trojanized DesktopOK",
+   "context": "| DesktopOK | ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2 |"
+  },
+  {
+   "value": "1e94b4d50d9d10e20b509d4606c7ca0b35d35c6d7f0bf24242c4050c238e054d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "dsv2 runtime installer",
+   "context": "| dsv2 runtime installer | 1e94b4d50d9d10e20b509d4606c7ca0b35d35c6d7f0bf24242c4050c238e054d |"
+  },
+  {
+   "value": "b64997b57f3b9459fef2ba8d5ab5826a72b1532937c8f9104d63c9f5d5266924",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "dsv2 console installer",
+   "context": "| dsv2 console installer | b64997b57f3b9459fef2ba8d5ab5826a72b1532937c8f9104d63c9f5d5266924 |"
+  },
+  {
+   "value": "ca512d73d5b91f415342e8dfd98aaacb8125cbd448ef95e784af64ab45705ff6",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "b2 agent archive",
+   "context": "| b2 agent archive | ca512d73d5b91f415342e8dfd98aaacb8125cbd448ef95e784af64ab45705ff6 |"
+  },
+  {
+   "value": "2035d4fd9474e8f765ea23b16b748018c0001cdd82e68991b768d7d4b654ce55",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "dsv2 agent archive",
+   "context": "| dsv2 agent archive | 2035d4fd9474e8f765ea23b16b748018c0001cdd82e68991b768d7d4b654ce55 |"
+  },
+  {
+   "value": "2d382bd5998d06dc6a7ab111c077e4468c6d7694af94933f869976115f8e139c",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "VmBaseTool Python agent",
+   "context": "| VmBaseTool Python agent | 2d382bd5998d06dc6a7ab111c077e4468c6d7694af94933f869976115f8e139c |"
+  },
+  {
+   "value": "288ec3ce9379e2f29f246d2fb1286bdf95c4dade99d6b037ead18db35b2a859c",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "winhost.exe native payload",
+   "context": "| winhost.exe | 288ec3ce9379e2f29f246d2fb1286bdf95c4dade99d6b037ead18db35b2a859c |"
+  },
+  {
+   "value": "be30ca3f9298487611dd1d689d963665d8a74e494ad22006b6257518acf8ca44",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "backgroundTask.exe native payload",
+   "context": "| backgroundTask.exe | be30ca3f9298487611dd1d689d963665d8a74e494ad22006b6257518acf8ca44 |"
+  },
+  {
+   "value": "7b4d5c4ab6db6ccdd0a0ad40d4177c85e7c1daa7c58b691303ff9608e8397b6c",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "backgroundTaskHost.exe",
+   "context": "| backgroundTaskHost.exe | 7b4d5c4ab6db6ccdd0a0ad40d4177c85e7c1daa7c58b691303ff9608e8397b6c |"
+  },
+  {
+   "value": "efff67d3ac9fc5f70710c3d915f58c1e9a35ad86a3bc9f716ba72533f13ee1a1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "KKKD worker (winhost)",
+   "context": "| KKKD worker / winhost | efff67d3ac9fc5f70710c3d915f58c1e9a35ad86a3bc9f716ba72533f13ee1a1 |"
+  },
+  {
+   "value": "4b2097d8cbec7d29068111628a7689941c047fcf5478ab0796b9638979c2a535",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "article_date": "2026-12-02",
+   "actor_or_campaign": "SoftwareOK supply-chain compromise (Q-Dir and DesktopOK)",
+   "role": "KKKD worker (backgroundTask)",
+   "context": "| KKKD worker / backgroundTask | 4b2097d8cbec7d29068111628a7689941c047fcf5478ab0796b9638979c2a535 |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "127.0.0.1",
+   "reason": "loopback address where the agent listens; not attacker infrastructure"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1195.002",
+   "T1059.006",
+   "T1059.001",
+   "T1059.003",
+   "T1547.001",
+   "T1053.005",
+   "T1518",
+   "T1057",
+   "T1071.001",
+   "T1105",
+   "T1559"
+  ],
+  "notes": "ATT&CK table by tactic, one row per tactic with technique IDs and a one-line explanation; sub-techniques abbreviated as '/ .001 / .003'. Narrative attack chain in the body."
+ },
+ "notes": "IoCs in tables with role column, fully defanged. Same IPs also appear un-defanged in a KQL hunting query (must not count twice). No actor name; campaign named by the compromised vendor.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

@@ -1,0 +1,360 @@
+{
+ "id": "4abda2ab5a",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+ "title": "The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign",
+ "article_date": "2026-11-13",
+ "has_iocs": true,
+ "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "accurasofthire.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "careers site and payload server",
+   "context": "As of November 13, accurasofthire.com no longer resolves. Its registry record shows a \"client hold\" status, parking name servers, and a last change on November 11. JFrog reports t"
+  },
+  {
+   "value": "tailwind-custom-forms",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "e in ninety minutes. In the version JFrog shows, the project's Tailwind CSS configuration loads eleven plugins. Ten are real. The eleventh, tailwind-custom-forms, is a copy of the official @tailwindcss/forms plugin with a malware loader added to the end of the file. Other versions of the task used o"
+  },
+  {
+   "value": "tailwindcss-contact-forms",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwindcss-contact-forms | September 7 | September 10 | 3 | 16 |"
+  },
+  {
+   "value": "tailwind-form-styles",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-form-styles | September 18 | September 22 | 4 | 51 |"
+  },
+  {
+   "value": "tailwind-forms-kit",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-forms-kit | September 29 | November 4 | 36 | 1,002 |"
+  },
+  {
+   "value": "tailwind-lines-clamps",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-lines-clamps | April 16 | November 13 | 211 | 2,326 |"
+  },
+  {
+   "value": "tailwind-clamps-line",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-clamps-line | May 3 | May 26 | 23 | 201 |"
+  },
+  {
+   "value": "tailwind-lineclamp",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-lineclamp | May 27 | November 12 | 169 | 2,060 |"
+  },
+  {
+   "value": "scrollbar-hide-plugin",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "ckage down within days of a report. We checked every package on JFrog's list against the npm registry on November 13. All of them are gone: scrollbar-hide-plugin was unpublished, and the rest have been replaced with npm's 0.0.1-security placeholder. The registry's publish records show how long each "
+  },
+  {
+   "value": "tailwindcss-anim",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwindcss-anim | July 29 | August 2 | 4 | 53 |"
+  },
+  {
+   "value": "tailwind-anim",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious npm package (any version)",
+   "context": "| tailwind-anim | July 29 | August 3 | 5 | 120 |"
+  },
+  {
+   "value": "0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "publishes the current server address (AccuraSoftHire)",
+   "context": "The loader does not contain its server's address. It reads the most recent transaction sent from the Ethereum wallet 0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a and decodes the server address from the transaction's recipient field. The recipient is not a real account. Its first"
+  },
+  {
+   "value": "0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "publishes HuntRole's current server address (same wallet as PolinRider)",
+   "context": "HuntRole's loader reads a different wallet, 0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3. The public ledger ties it to the AccuraSoftHire wallet:"
+  },
+  {
+   "value": "0xf97062cb1b6ffa18b88e9faea373ed288a87ecd0",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "operator wallet that funded both pointer wallets",
+   "context": "- The same wallet paid for both. 0xf97062cb1b6ffa18b88e9faea373ed288a87ecd0 sent ETH to the AccuraSoftHire wallet on October 13 and 16, received some back from it on October 14, and sent ETH to the HuntRole wallet on November 11."
+  },
+  {
+   "value": "0xee36cc64f82c0b891df975452b91fcbe1b194527",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "operator wallet that posted server addresses in July",
+   "context": "We also listed every transaction ever sent to the eleven server addresses, in the encoded form the loaders read. Only three wallets have used them: the AccuraSoftHire wallet, the HuntRole wallet, and a short-lived wallet from July, 0xee36cc64f82c0b891df975452b91fcbe1b194527."
+  },
+  {
+   "value": "103.179.142.155",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 103.179.142.155 | October 16, 05:24 | October 19, 10:22 | 27 |"
+  },
+  {
+   "value": "23.27.13.72",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 23.27.13.72 | October 14, 00:06 | October 14, 00:14 | 5 |"
+  },
+  {
+   "value": "91.218.183.174",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 91.218.183.174 | September 28, 10:18 | October 6, 04:38 | 67 |"
+  },
+  {
+   "value": "166.88.134.75",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 166.88.134.75 | September 17, 10:35 | September 28, 09:16 | 92 |"
+  },
+  {
+   "value": "193.247.144.38",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 193.247.144.38 | September 4, 00:49 | October 13, 23:57 | 129 |"
+  },
+  {
+   "value": "166.88.73.46",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 166.88.73.46 | August 28, 01:46 | September 3, 13:13 | 61 |"
+  },
+  {
+   "value": "23.27.13.135",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 23.27.13.135 | August 22, 01:28 | August 27, 23:57 | 48 |"
+  },
+  {
+   "value": "166.88.134.62",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the AccuraSoftHire wallet",
+   "context": "| 166.88.134.62 | July 25, 06:48 | August 22, 00:08 | 178 |"
+  },
+  {
+   "value": "95.135.181.84",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the HuntRole wallet",
+   "context": "t has been silent since October 19, but the HuntRole wallet has not. Its latest transaction, at 05:44 UTC on November 24, points loaders at 95.135.181.84. Before that, it pointed at 95.135.181.151 (October 16 to November 12) and 103.179.143.219 (October 14 to 16). We have added all three to the IOC "
+  },
+  {
+   "value": "95.135.181.151",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the HuntRole wallet",
+   "context": "e HuntRole wallet has not. Its latest transaction, at 05:44 UTC on November 24, points loaders at 95.135.181.84. Before that, it pointed at 95.135.181.151 (October 16 to November 12) and 103.179.143.219 (October 14 to 16). We have added all three to the IOC table."
+  },
+  {
+   "value": "103.179.143.219",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "server decoded from the HuntRole wallet",
+   "context": "on, at 05:44 UTC on November 24, points loaders at 95.135.181.84. Before that, it pointed at 95.135.181.151 (October 16 to November 12) and 103.179.143.219 (October 14 to 16). We have added all three to the IOC table."
+  },
+  {
+   "value": "huntrole.org",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "HuntRole sender domain",
+   "context": "| HuntRole domains | huntrole[.]org, huntrole[.]com, jobs.huntrole[.]com, api.huntrole[.]com (23.27.22.119) | Sender, careers site and task server (Savinov). Still resolving on November 24 |"
+  },
+  {
+   "value": "huntrole.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "HuntRole careers site",
+   "context": "ember 16. The extension itself contains no malware. On every editor start, it sends the computer's hostname and VS Code's machine ID to api.huntrole.com. When the assessment panel opens, the server returns two scripts: one is shown on screen, and a different one runs with access to files, the networ"
+  },
+  {
+   "value": "jobs.huntrole.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "HuntRole careers site",
+   "context": "b Desktop, so uninstalling the extension does not remove it. As of November 24, the extension's Marketplace page returns \"not found\", while jobs.huntrole.com and api.huntrole.com still resolve."
+  },
+  {
+   "value": "api.huntrole.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "HuntRole task server",
+   "context": " November 16. The extension itself contains no malware. On every editor start, it sends the computer's hostname and VS Code's machine ID to api.huntrole.com. When the assessment panel opens, the server returns two scripts: one is shown on screen, and a different one runs with access to files, the ne"
+  },
+  {
+   "value": "23.27.22.119",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "address of api.huntrole.com",
+   "context": "| HuntRole domains | huntrole[.]org, huntrole[.]com, jobs.huntrole[.]com, api.huntrole[.]com (23.27.22.119) | Sender, careers site and task server (Savinov). Still resolving on November 24 |"
+  },
+  {
+   "value": "huntrole.assessment-tool@1.0.0",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "malicious VS Code extension",
+   "context": "| VS Code extension | huntrole.assessment-tool 1.0.0 | Removed from the Marketplace by November 24 (Savinov; our check) |"
+  },
+  {
+   "value": "handy.apple117@gmail.com",
+   "type": "email",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "npm publisher tied to the hiring accounts",
+   "context": "| Email addresses | handy.apple117[@]gmail.com, antongoss11995[@]gmail.com | npm publishers tied to the hiring accounts (JFrog) |"
+  },
+  {
+   "value": "antongoss11995@gmail.com",
+   "type": "email",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "AccuraSoftHire / HuntRole fake job interviews (Contagious Interview style; linked to North Korean activity in cited reporting)",
+   "role": "npm publisher tied to the hiring accounts",
+   "context": "| Email addresses | handy.apple117[@]gmail.com, antongoss11995[@]gmail.com | npm publishers tied to the hiring accounts (JFrog) |"
+  }
+ ],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Social-engineering chain (fake job, take-home test, driver update) and blockchain-resolved C2 described in prose."
+ },
+ "notes": "One large IoC table with a 'source' note per row. IPs not defanged; domains defanged with [.]; email addresses defanged with [@]. Wallet and IPs overlap with the PolinRider article (0x1eef..., 95.135.181.84), so the same indicators appear in two stories. npm account names, file paths and code markers are out of scope for v1.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

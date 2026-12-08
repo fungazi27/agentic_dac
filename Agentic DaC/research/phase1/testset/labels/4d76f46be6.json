@@ -1,0 +1,295 @@
+{
+ "id": "4d76f46be6",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+ "title": "Credential harvesting that survives takedowns: REVSTEALER",
+ "article_date": "2026-09-02",
+ "has_iocs": true,
+ "actor_or_campaign": "REVSTEALER infostealer",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "4c897108e8e793d6904110928c996815c302d6975c9bc61162149e855a963d50",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "resightloader.exe (REVSTEALER loader)",
+   "context": "| 4c897108e8e793d6904110928c996815c302d6975c9bc61162149e855a963d50 | SHA-256 | resightloader.exe | REVSTEALER Loader |"
+  },
+  {
+   "value": "adc4aa652965396b52e79435ca54987ae9eb21bf5e67de5e9461b09655165ee4",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "REVSTEALER",
+   "context": "| adc4aa652965396b52e79435ca54987ae9eb21bf5e67de5e9461b09655165ee4 | SHA-256 |  | REVSTEALER |"
+  },
+  {
+   "value": "14b2ac356ed75d10ef40bbaaa48e7dd9fff7de9719c2a43ad123fe843dd4e4e2",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "SoftManager72fb40.exe",
+   "context": "| 14b2ac356ed75d10ef40bbaaa48e7dd9fff7de9719c2a43ad123fe843dd4e4e2 | SHA-256 | SoftManager72fb40.exe | SoftManager |"
+  },
+  {
+   "value": "7c08cf409194056a8517865e5d3433d1499bb8262263b55b49b8b07d9d182fcb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "WinUpdate60e3a3.exe",
+   "context": "| 7c08cf409194056a8517865e5d3433d1499bb8262263b55b49b8b07d9d182fcb | SHA-256 | WinUpdate60e3a3.exe | WinUpdate |"
+  },
+  {
+   "value": "13d7237d7289e67c2d806a65d52580b453ce4987acbe2c4c4d04833f55ebccfa",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "ProManagerServicedc894.exe",
+   "context": "| 13d7237d7289e67c2d806a65d52580b453ce4987acbe2c4c4d04833f55ebccfa | SHA-256 | ProManagerServicedc894.exe | ProManager |"
+  },
+  {
+   "value": "c66d2b77b9e85c53391891212413ad9a99eb66f4b11c6a431e78884a5b2651e5",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "LockAppHost14a02b.exe",
+   "context": "| c66d2b77b9e85c53391891212413ad9a99eb66f4b11c6a431e78884a5b2651e5 | SHA-256 | LockAppHost14a02b.exe | LockAppHost |"
+  },
+  {
+   "value": "8b33e0f32c42a317e3d9cd67d5a6dc68e91a6cf9dd44742162858e7d83cf2073",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "sample with extracted configuration",
+   "context": "Sample sha-256: 8b33e0f32c42a317e3d9cd67d5a6dc68e91a6cf9dd44742162858e7d83cf2073"
+  },
+  {
+   "value": "bd97d5cab2d09b001d1b9e08890bce1a2b2cf8542a4b31c86b2def59328cafb2",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "sample with extracted configuration",
+   "context": "Sample sha-256: bd97d5cab2d09b001d1b9e08890bce1a2b2cf8542a4b31c86b2def59328cafb2"
+  },
+  {
+   "value": "1617552169df805405b1bb70f742d6eac5af342f31c6e39ff6b9613bd2392354",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "sample with extracted configuration",
+   "context": "Sample sha-256: 1617552169df805405b1bb70f742d6eac5af342f31c6e39ff6b9613bd2392354"
+  },
+  {
+   "value": "monitor5.roast-core85.click",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "REVSTEALER C2",
+   "context": "| monitor5.roast-core85[.]click | domain-name |  | REVSTEALER C2 server |"
+  },
+  {
+   "value": "config.hubdisplay.lol",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "ProManager C2",
+   "context": "| config.hubdisplay[.]lol | domain-name |  | ProManager C2 domain |"
+  },
+  {
+   "value": "health.journal-metric.lol",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "WinUpdate C2",
+   "context": "| health.journal-metric[.]lol | domain-name |  | WinUpdate C2 domain |"
+  },
+  {
+   "value": "metric.gardenpark.click",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "SoftManager C2",
+   "context": "| metric.gardenpark[.]click | domain-name |  | SoftManager C2 domain |"
+  },
+  {
+   "value": "polygon.iwmukj.xyz",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 from extracted configuration (port 443)",
+   "context": "Configuration(c2=b'polygon.iwmukj[.]xyz:443', polygon_contract_address=b'0x7e4126ADFE6679B3613F629CD49162Fb08fc53Bd', contract_function_selector=b'0xdbefdad6', contract_return_aes_key='f07666ac22dfa1a361b8a8576baf69eadaf15431db9f3c34e93334d8d2f8d691')"
+  },
+  {
+   "value": "polygon.mnyhgxda.xyz",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 from extracted configuration (port 443)",
+   "context": "Configuration(c2=b'polygon.mnyhgxda[.]xyz:443', polygon_contract_address=b'0x0EC6a6D31b36271eBD06450EA98c84eBa8a191d5', contract_function_selector=b'0xd21368b4', contract_return_aes_key='5c30efd5b9ff75023c3813705f5c47feccc496f439b24b3e572db4c3b08dffe3')"
+  },
+  {
+   "value": "static4.livelab.one",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 from extracted configuration (port 443)",
+   "context": "Configuration(c2=b'static4.livelab[.]one:443', polygon_contract_address=b'0x49cE5712164755ed212209bc71539bBc6fCFF541', contract_function_selector=b'0x071258c6', contract_return_aes_key='83f5b4ca629681abab2b9680472a304572a8c91b4a8ccc1189fbf58c6186db09')"
+  },
+  {
+   "value": "elitecheatsx.live",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "lure site promoted on YouTube (fake game cheats)",
+   "context": "Gen Threat Labs documented REVSTEALER reaching victims through a social-engineering path targeting gamers by advertising free cheats and mod menus. Building on this reporting, we identified at least 17 YouTube channels promoting the two related domains elitecheatsx[.]live and resight-cheats[.]net."
+  },
+  {
+   "value": "resight-cheats.net",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "lure site promoted on YouTube (fake game cheats)",
+   "context": "Gen Threat Labs documented REVSTEALER reaching victims through a social-engineering path targeting gamers by advertising free cheats and mod menus. Building on this reporting, we identified at least 17 YouTube channels promoting the two related domains elitecheatsx[.]live and resight-cheats[.]net."
+  },
+  {
+   "value": "0x98FF8e7cdC13AE46b83B7590B986F25f1560DF03",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "ProManager C2 resolver contract",
+   "context": "| 0x98FF8e7cdC13AE46b83B7590B986F25f1560DF03 | Wallet address |  | ProManager Polygon contract address |"
+  },
+  {
+   "value": "0x0cF1Ec8B9551103de729c3b02D77221Da9d81Acc",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "WinUpdate C2 resolver contract",
+   "context": "| 0x0cF1Ec8B9551103de729c3b02D77221Da9d81Acc | Wallet address |  | WinUpdate Polygon contract address |"
+  },
+  {
+   "value": "0x0E04c59f31E382D2B8A1637f4B9A5f04165EC48d",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "SoftManager C2 resolver contract",
+   "context": "| 0x0E04c59f31E382D2B8A1637f4B9A5f04165EC48d | Wallet address |  | SoftManager Polygon contract address |"
+  },
+  {
+   "value": "0xC4eC9B7be1c2A0B39Eca678673DcB9164CA5df53",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "LockAppHost C2 resolver contract",
+   "context": "| 0xC4eC9B7be1c2A0B39Eca678673DcB9164CA5df53 | Wallet address |  | LockAppHost Polygon contract address |"
+  },
+  {
+   "value": "0x7e4126ADFE6679B3613F629CD49162Fb08fc53Bd",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 resolver contract from extracted configuration",
+   "context": "Configuration(c2=b'polygon.iwmukj[.]xyz:443', polygon_contract_address=b'0x7e4126ADFE6679B3613F629CD49162Fb08fc53Bd', contract_function_selector=b'0xdbefdad6', contract_return_aes_key='f07666ac22dfa1a361b8a8576baf69eadaf15431db9f3c34e93334d8d2f8d691')"
+  },
+  {
+   "value": "0x0EC6a6D31b36271eBD06450EA98c84eBa8a191d5",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 resolver contract from extracted configuration",
+   "context": "Configuration(c2=b'polygon.mnyhgxda[.]xyz:443', polygon_contract_address=b'0x0EC6a6D31b36271eBD06450EA98c84eBa8a191d5', contract_function_selector=b'0xd21368b4', contract_return_aes_key='5c30efd5b9ff75023c3813705f5c47feccc496f439b24b3e572db4c3b08dffe3')"
+  },
+  {
+   "value": "0x49cE5712164755ed212209bc71539bBc6fCFF541",
+   "type": "polygon_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+   "article_date": "2026-09-02",
+   "actor_or_campaign": "REVSTEALER infostealer",
+   "role": "C2 resolver contract from extracted configuration",
+   "context": "Configuration(c2=b'static4.livelab[.]one:443', polygon_contract_address=b'0x49cE5712164755ed212209bc71539bBc6fCFF541', contract_function_selector=b'0x071258c6', contract_return_aes_key='83f5b4ca629681abab2b9680472a304572a8c91b4a8ccc1189fbf58c6186db09')"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "f07666ac22dfa1a361b8a8576baf69eadaf15431db9f3c34e93334d8d2f8d691",
+   "reason": "AES key from malware configuration; looks like a SHA-256 hash"
+  },
+  {
+   "value": "5c30efd5b9ff75023c3813705f5c47feccc496f439b24b3e572db4c3b08dffe3",
+   "reason": "AES key from malware configuration; looks like a SHA-256 hash"
+  },
+  {
+   "value": "83f5b4ca629681abab2b9680472a304572a8c91b4a8ccc1189fbf58c6186db09",
+   "reason": "AES key from malware configuration; looks like a SHA-256 hash"
+  },
+  {
+   "value": "0xdbefdad6",
+   "reason": "contract function selector, not an indicator"
+  },
+  {
+   "value": "0xd21368b4",
+   "reason": "contract function selector, not an indicator"
+  },
+  {
+   "value": "0x071258c6",
+   "reason": "contract function selector, not an indicator"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Targets and techniques described in prose and tables of targeted application paths."
+ },
+ "notes": "Observables table labels Polygon contracts as 'Wallet address'. Extra IoCs (3 samples, 3 C2 domains, 3 contracts) appear only inside Python-style configuration dumps in the body, next to AES keys that look like SHA-256 hashes.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

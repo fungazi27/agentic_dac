@@ -1,0 +1,28 @@
+{
+ "id": "399cc84f95",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/33576",
+ "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+ "article_date": "2026-12-04",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "linked_iocs": null,
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "73.148.200.126",
+   "reason": "Host header of a captured request (the target), not the attacker"
+  },
+  {
+   "value": "asusrouter--",
+   "reason": "user agent of a widespread ASUS router exploit; not tied to an actor"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Describes exploit attempts seen on a honeypot in prose and request excerpts."
+ },
+ "notes": "Negative case: honeypot observations with no attributed indicators. Request excerpts contain a target IP and exploit strings.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

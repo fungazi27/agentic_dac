@@ -1,0 +1,252 @@
+{
+ "id": "894599149a",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+ "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
+ "article_date": "2026-12-04",
+ "has_iocs": true,
+ "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "api.failproxy.space",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "delivery C2",
+   "context": "des its C2 address in at least 11 different ways, and two families send their first request through PowerShell. Underneath, all of them use api.failproxy.space or api.nailproxy.space and the same HMAC key. Those constants are what to detect."
+  },
+  {
+   "value": "api.nailproxy.space",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "delivery C2",
+   "context": "t least 11 different ways, and two families send their first request through PowerShell. Underneath, all of them use api.failproxy.space or api.nailproxy.space and the same HMAC key. Those constants are what to detect."
+  },
+  {
+   "value": "62.60.226.113",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "exfiltration server, port 6673 (tagged StealC C2 on ThreatFox)",
+   "context": "- Beretta, a private C++ infostealer (// Beretta Private build 2.1). It runs only in memory and exfiltrates over X25519 + AES-GCM to 62.60.226[.]113:6673, with spellmarketplace[.]club as a fallback. Its target list covers 105 Chrome wallet extensions, 6 Firefox wallet add-ons, 40 desktop wall"
+  },
+  {
+   "value": "spellmarketplace.club",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "exfiltration fallback, port 443",
+   "context": " C++ infostealer (// Beretta Private build 2.1). It runs only in memory and exfiltrates over X25519 + AES-GCM to 62.60.226[.]113:6673, with spellmarketplace[.]club as a fallback. Its target list covers 105 Chrome wallet extensions, 6 Firefox wallet add-ons, 40 desktop wallets, and 20 authenticator a"
+  },
+  {
+   "value": "shaftgaft.click",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "earlier C2 (registered 2026-01-07)",
+   "context": "- The delivery chain is older than reported. An earlier domain, shaftgaft[.]click, was registered on January 7, 2026 and served the earliest builds we found. VirusTotal holds 28 distinct stage-3 files and at least seven clip"
+  },
+  {
+   "value": "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "stage 3 crypter (fake taskhostw.exe)",
+   "context": "| Stage 3 crypter (fake taskhostw.exe) | 707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee | Apiiro |"
+  },
+  {
+   "value": "0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "newest stage 3 (wuhelper.exe)",
+   "context": "| Newest stage 3 ( wuhelper.exe, 2026-11-22) | 0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11 | StepSecurity |"
+  },
+  {
+   "value": "5726b610b8df672e55f1368d32327b9c93fbe4734c3ded8307a4b4d3b927b9b1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "earliest stage 3 (wmisvc.exe)",
+   "context": "| Earliest stage 3 ( wmisvc.exe, 2026-02-27, contacts shaftgaft.click) | 5726b610b8df672e55f1368d32327b9c93fbe4734c3ded8307a4b4d3b927b9b1 | StepSecurity |"
+  },
+  {
+   "value": "1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "earliest shaftgaft.click client (root1.exe)",
+   "context": "| Earliest shaftgaft.click client (root1.exe, Themida-packed) | 1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608 | StepSecurity |"
+  },
+  {
+   "value": "a403e84d0bd6e1d27608a81f42845aaa10191a813d689a7c96e83be50b5d695e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "malicious repository ZIP",
+   "context": "| Repo ZIP from the December 1 sandbox run | a403e84d0bd6e1d27608a81f42845aaa10191a813d689a7c96e83be50b5d695e | StepSecurity |"
+  },
+  {
+   "value": "886554e14f13abfb254ad8f1778c2c463413e8e16f0f95f26d0dad0aadfbf494",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "runtime archive corelib.pkg",
+   "context": "| Runtime archive corelib.pkg | 886554e14f13abfb254ad8f1778c2c463413e8e16f0f95f26d0dad0aadfbf494 | StepSecurity |"
+  },
+  {
+   "value": "8844cc2e2b41c0058504aafaf3382b610d6fa43fab10491f92ba432bc4f30aba",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-02-27",
+   "context": "| 8844cc2e2b41c0058504aafaf3382b610d6fa43fab10491f92ba432bc4f30aba | 2026-02-27 | 11 / 72 |"
+  },
+  {
+   "value": "6aa320a781cccdb2a7be19d67f929bacd9096ce2db958f72e6cc916ef403bd22",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-05-03",
+   "context": "| 6aa320a781cccdb2a7be19d67f929bacd9096ce2db958f72e6cc916ef403bd22 | 2026-05-03 | 20 |"
+  },
+  {
+   "value": "512487ba5b72d7e3ec02f84f19c2ae3516b9a62b5f6f5675587bd7d9dd94ae86",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-06-11",
+   "context": "| 512487ba5b72d7e3ec02f84f19c2ae3516b9a62b5f6f5675587bd7d9dd94ae86 | 2026-06-11 | 10 |"
+  },
+  {
+   "value": "6c5e49c3870fd20e34aafd9354e4234c84ceb99786296e5c3f685e4e2742ff91",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-06-29",
+   "context": "| 6c5e49c3870fd20e34aafd9354e4234c84ceb99786296e5c3f685e4e2742ff91 | 2026-06-29 | 17 |"
+  },
+  {
+   "value": "397f3ca8e8b3f8498e319e645eb8331478ed495f47ebb41d3d1faa9a5c30eec5",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-08-10",
+   "context": "| 397f3ca8e8b3f8498e319e645eb8331478ed495f47ebb41d3d1faa9a5c30eec5 (ArchLinuxAddict's sample) | 2026-08-10 | 7 / 70 (Dec 5) |"
+  },
+  {
+   "value": "232936d9c26e1057571a4fa755bef7af1d0a143bd36126ee66b3f7e89ea4a6db",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-08-21",
+   "context": "| 232936d9c26e1057571a4fa755bef7af1d0a143bd36126ee66b3f7e89ea4a6db | 2026-08-21 | 5 |"
+  },
+  {
+   "value": "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper DLL build",
+   "time_window": "first seen 2026-09-15",
+   "context": "| b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c (Apiiro's sample) | 2026-09-15 | 31 / 68 |"
+  },
+  {
+   "value": "TL1417xeaNrvU6La3N5Vgpye1e47i4zHUv",
+   "type": "tron_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper destination wallet (received 27,170 USDT on 2026-11-18)",
+   "context": "| 10:11:39 | 27,170 USDT arrives at the clipper's TRON address TL1417xeaNrvU6La3N5Vgpye1e47i4zHUv from TXvftBh4h2NoxBiVKuAdpaP6K2MeHsazMQ | 146a4693… (TRON) |"
+  },
+  {
+   "value": "0xcEBDCBA0a42B2dE9Be38c48d648471C672C007C1",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "article_date": "2026-12-04",
+   "actor_or_campaign": "MIOU (malicious GitHub repositories and fake MCP servers)",
+   "role": "clipper destination wallet (received 28,866.21 DAI on 2026-11-18)",
+   "context": "| 10:27:23 | 28,866.21 DAI arrives at the clipper's Ethereum address 0xcEBDCBA0a42B2dE9Be38c48d648471C672C007C1 | 0xcb7a21ea… |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "104.21.0.1",
+   "reason": "Cloudflare address used as relay fallback with a delivery-domain SNI; shared infrastructure"
+  },
+  {
+   "value": "172.67.0.1",
+   "reason": "Cloudflare address used as relay fallback with a delivery-domain SNI; shared infrastructure"
+  },
+  {
+   "value": "590da1b680437579a4b18c1b59bbb69fd4ea6818cc28a5427ca81e525d959c80",
+   "reason": "HMAC signing key; looks like a SHA-256 hash"
+  },
+  {
+   "value": "590da1b680437579a4b18c1b59bbb69f",
+   "reason": "fragment of the HMAC key in a grep command; looks like an MD5 hash"
+  },
+  {
+   "value": "809c955d521ea87c42a528cc1868ead4",
+   "reason": "fragment of the byte-reversed HMAC key; looks like an MD5 hash"
+  },
+  {
+   "value": "08c959d525e18ac7245a82cc8186ae4d",
+   "reason": "fragment of the reversed HMAC key string; looks like an MD5 hash"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Detailed delivery chain, crypter and clipper analysis, wallet tracing; behavioral markers (stager command line, mutex, registry key) in IoC tables."
+ },
+ "notes": "Several IoC tables by category. Network IoCs defanged; hashes in two places (Finding 7 table and IoC table refers back to it). An HMAC key and fragments of it look like SHA-256 and MD5 hashes. Malicious repository names (910 live, listed in a linked CSV) are out of scope for v1.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

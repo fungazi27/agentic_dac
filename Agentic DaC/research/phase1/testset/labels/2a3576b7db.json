@@ -1,0 +1,22 @@
+{
+ "id": "2a3576b7db",
+ "source": "Microsoft Security",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+ "title": "The risks of device code authentication for AI coding agents",
+ "article_date": "2026-11-17",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "linked_iocs": null,
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1528",
+   "T1566.002"
+  ],
+  "notes": "Describes device-code phishing against AI coding agents; two ATT&CK IDs."
+ },
+ "notes": "Negative case: technique explainer, no indicators.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

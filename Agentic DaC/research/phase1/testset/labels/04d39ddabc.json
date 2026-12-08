@@ -1,0 +1,72 @@
+{
+ "id": "04d39ddabc",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+ "title": "CyberStrikeAI hit AWS: 56 API calls in 141 milliseconds",
+ "article_date": "2026-11-13",
+ "has_iocs": true,
+ "actor_or_campaign": "Unnamed operator using CyberStrikeAI against AWS",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "43.240.29.11",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "Unnamed operator using CyberStrikeAI against AWS",
+   "role": "CyberStrikeAI server, source of all 78 alerts",
+   "time_window": "2026-09-30 to 2026-10-16",
+   "context": "- Between Sep 30 and Oct 16, 2026, one CyberStrikeAI server (43[.]240[.]29[.]11) used credentials from eight AWS identities (five IAM users and three EC2 instance roles) across four accounts and generated 78 alerts."
+  },
+  {
+   "value": "43.240.29.28",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "Unnamed operator using CyberStrikeAI against AWS",
+   "role": "CyberStrikeAI server sharing the same certificate (not seen in telemetry)",
+   "context": "- 43[.]240[.]29[.]28 and 43[.]240[.]29[.]33 serve a CyberStrikeAI page on port 8080 with the same self-signed certificate as 43[.]240[.]29[.]11, which ties the th"
+  },
+  {
+   "value": "43.240.29.33",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "Unnamed operator using CyberStrikeAI against AWS",
+   "role": "CyberStrikeAI server sharing the same certificate (not seen in telemetry)",
+   "context": "- 43[.]240[.]29[.]28 and 43[.]240[.]29[.]33 serve a CyberStrikeAI page on port 8080 with the same self-signed certificate as 43[.]240[.]29[.]11, which ties the three servers together. A"
+  },
+  {
+   "value": "3356730520974368630",
+   "type": "x509_serial",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+   "article_date": "2026-11-13",
+   "actor_or_campaign": "Unnamed operator using CyberStrikeAI against AWS",
+   "role": "self-signed CyberStrikeAI certificate shared by all three IPs",
+   "context": "| Serial number | 3356730520974368630 | Shared |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "127.0.0.1",
+   "reason": "certificate subject alternative name (loopback); not an indicator"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1078.004",
+   "T1087.004",
+   "T1552.005",
+   "T1555.006",
+   "T1651"
+  ],
+  "notes": "ATT&CK table (tactic, technique ID and name, what was observed) plus a list of behavioral indicators to hunt in CloudTrail; the article says behavior is more durable than the IPs."
+ },
+ "notes": "IoC table with 'seen in telemetry' column, then the same IPs repeated in a plain list; defanged consistently. Also appears un-defanged inside a FOFA query string. Certificate fingerprint given as attributes.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

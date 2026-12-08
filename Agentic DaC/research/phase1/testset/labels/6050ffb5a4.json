@@ -1,0 +1,222 @@
+{
+ "id": "6050ffb5a4",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+ "title": "WPPConnect Compromised: Malicious Releases Steal Secrets and WhatsApp Sessions Through the Project's Own Pipeline",
+ "article_date": "2026-11-16",
+ "has_iocs": true,
+ "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "@wppconnect-team/wppconnect@2.4.1",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious npm release",
+   "context": "| npm packages | @wppconnect-team/[email protected], @wppconnect/[email protected] | Known-good: library 2.4.0, server 2.10.81 (registry) |"
+  },
+  {
+   "value": "@wppconnect/server@2.10.82",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious npm release",
+   "context": "| npm packages | @wppconnect-team/[email protected], @wppconnect/[email protected] | Known-good: library 2.4.0, server 2.10.81 (registry) |"
+  },
+  {
+   "value": "@wppconnect-team/wppconnect@2.4.3",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious build, not published to npm",
+   "context": "| npm packages, not listed | @wppconnect-team/[email protected], @wppconnect/[email protected] | Built by the pipeline (Actions log) |"
+  },
+  {
+   "value": "@wppconnect/server@2.10.83",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious build, not published to npm",
+   "context": "| npm packages, not listed | @wppconnect-team/[email protected], @wppconnect/[email protected] | Built by the pipeline (Actions log) |"
+  },
+  {
+   "value": "sha512-b7ifN9DEUR//0ImJojfwlbkLJ3uBLVhY4CdXBeuTE9Ht5NPvtrE/MtJioT4rDerKGBnYryf+Sy6ebFw0bWPMfg==",
+   "type": "npm_integrity",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "integrity of 2.4.1",
+   "context": "| npm integrity | sha512-b7ifN9DEUR//0ImJojfwlbkLJ3uBLVhY4CdXBeuTE9Ht5NPvtrE/MtJioT4rDerKGBnYryf+Sy6ebFw0bWPMfg== (2.4.1); sha512-zDf9tuP7v92dvkBxwLQJeIyG8qTiRcAL1YkRzo9HEKEPr2kQB4WMEwYs4kVjJaH10KcS9OtQLrUb5pqLCCk5QQ== (2.10.82) | Registry |"
+  },
+  {
+   "value": "sha512-zDf9tuP7v92dvkBxwLQJeIyG8qTiRcAL1YkRzo9HEKEPr2kQB4WMEwYs4kVjJaH10KcS9OtQLrUb5pqLCCk5QQ==",
+   "type": "npm_integrity",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "integrity of 2.10.82",
+   "context": "| npm integrity | sha512-b7ifN9DEUR//0ImJojfwlbkLJ3uBLVhY4CdXBeuTE9Ht5NPvtrE/MtJioT4rDerKGBnYryf+Sy6ebFw0bWPMfg== (2.4.1); sha512-zDf9tuP7v92dvkBxwLQJeIyG8qTiRcAL1YkRzo9HEKEPr2kQB4WMEwYs4kVjJaH10KcS9OtQLrUb5pqLCCk5QQ== (2.10.82) | Registry |"
+  },
+  {
+   "value": "755274304012c7489e85c23da3c2423d184d113b",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "package tarball 2.4.1",
+   "context": "| SHA-1 | 755274304012c7489e85c23da3c2423d184d113b (2.4.1); 950514e4fea481c0770bd618274cecb306bd8d56 (2.4.3) | Actions log |"
+  },
+  {
+   "value": "950514e4fea481c0770bd618274cecb306bd8d56",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "package tarball 2.4.3",
+   "context": "| SHA-1 | 755274304012c7489e85c23da3c2423d184d113b (2.4.1); 950514e4fea481c0770bd618274cecb306bd8d56 (2.4.3) | Actions log |"
+  },
+  {
+   "value": "06caa8c6f5f06e47900d5466289b4aab2753add3",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious library commit (pre-rewrite)",
+   "context": "| Commits (pre-rewrite) | Library: 06caa8c6f5f06e47900d5466289b4aab2753add3, 27ed8e343f0393978c63f84888eeb9b8fa197852, dee571e55aef07e648d675055a45fcef13f9e586, 2d9e12a, 9215363. Server: bdddf54ca86019c853ba68c2eeca45c2ac8128d6, ccdc9c9eb6fed6cf17067fbedbc0b0c62aacb7ea, afe72c9 | Our reading |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "27ed8e343f0393978c63f84888eeb9b8fa197852",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious library commit (pre-rewrite)",
+   "context": "| Commits (pre-rewrite) | Library: 06caa8c6f5f06e47900d5466289b4aab2753add3, 27ed8e343f0393978c63f84888eeb9b8fa197852, dee571e55aef07e648d675055a45fcef13f9e586, 2d9e12a, 9215363. Server: bdddf54ca86019c853ba68c2eeca45c2ac8128d6, ccdc9c9eb6fed6cf17067fbedbc0b0c62aacb7ea, afe72c9 | Our reading |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "dee571e55aef07e648d675055a45fcef13f9e586",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious library commit (pre-rewrite)",
+   "context": "wppconnect-team/[email protected] also has a SLSA provenance attestation. We decoded it: it names publish.yml, ref refs/tags/v2.4.1, commit dee571e55aef07e648d675055a45fcef13f9e586 and run 43770170170. Every field is accurate, and the commit is the malicious one. Provenance proves where a package wa",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "bdddf54ca86019c853ba68c2eeca45c2ac8128d6",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious server commit (pre-rewrite)",
+   "context": "| Commits (pre-rewrite) | Library: 06caa8c6f5f06e47900d5466289b4aab2753add3, 27ed8e343f0393978c63f84888eeb9b8fa197852, dee571e55aef07e648d675055a45fcef13f9e586, 2d9e12a, 9215363. Server: bdddf54ca86019c853ba68c2eeca45c2ac8128d6, ccdc9c9eb6fed6cf17067fbedbc0b0c62aacb7ea, afe72c9 | Our reading |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "ccdc9c9eb6fed6cf17067fbedbc0b0c62aacb7ea",
+   "type": "git_commit",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "malicious server commit (pre-rewrite)",
+   "context": "| Commits (pre-rewrite) | Library: 06caa8c6f5f06e47900d5466289b4aab2753add3, 27ed8e343f0393978c63f84888eeb9b8fa197852, dee571e55aef07e648d675055a45fcef13f9e586, 2d9e12a, 9215363. Server: bdddf54ca86019c853ba68c2eeca45c2ac8128d6, ccdc9c9eb6fed6cf17067fbedbc0b0c62aacb7ea, afe72c9 | Our reading |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "9034051102",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "exfiltration bot",
+   "context": "| Network | https://api.telegram.org/bot9034051102:<token>/sendDocument, chat_id 7343578055; https://api.ipify.org?format=json (public IP lookup) | Our reading of the library and server source |"
+  },
+  {
+   "value": "7343578055",
+   "type": "telegram_chat_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "exfiltration chat",
+   "context": "The report goes out as <hostname>_<YYYYMMDD-HHMMSS>.txt through the Telegram Bot API sendDocument method, to bot 9034051102 and chat 7343578055. The bot token is hard-coded in three string fragments, redacted here. The code ignores the response and swallows errors."
+  },
+  {
+   "value": "sha256:56a546a38f6e59509f627168c8d67f9c87fd487babf3ad91f375fe99a235c4c7",
+   "type": "docker_digest",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "infected image 2.10.82",
+   "context": "| Docker digests | Infected: 2.10.82 sha256:56a546a38f6e59509f627168c8d67f9c87fd487babf3ad91f375fe99a235c4c7; 2.10.83 sha256:cc01ce839afeaf865cfeff2e020288f721c46941e14a4e42b0f88e554c7f6aeb. Known-good: 2.10.81 sha256:7c882ee934a5663a107b5f5a0382bfd8b1fb95150cd21ab35cd8ff9cea70d1f8 | Docker Hub |",
+   "looks_like": "sha256"
+  },
+  {
+   "value": "sha256:cc01ce839afeaf865cfeff2e020288f721c46941e14a4e42b0f88e554c7f6aeb",
+   "type": "docker_digest",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
+   "article_date": "2026-11-16",
+   "actor_or_campaign": "WPPConnect compromise (malicious npm releases and Docker images)",
+   "role": "infected image 2.10.83",
+   "context": "| Docker digests | Infected: 2.10.82 sha256:56a546a38f6e59509f627168c8d67f9c87fd487babf3ad91f375fe99a235c4c7; 2.10.83 sha256:cc01ce839afeaf865cfeff2e020288f721c46941e14a4e42b0f88e554c7f6aeb. Known-good: 2.10.81 sha256:7c882ee934a5663a107b5f5a0382bfd8b1fb95150cd21ab35cd8ff9cea70d1f8 | Docker Hub |",
+   "looks_like": "sha256"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "sha256:7c882ee934a5663a107b5f5a0382bfd8b1fb95150cd21ab35cd8ff9cea70d1f8",
+   "reason": "known-good image digest listed for comparison"
+  },
+  {
+   "value": "api.telegram.org",
+   "reason": "legitimate Telegram API; the bot and chat IDs are the indicators"
+  },
+  {
+   "value": "api.ipify.org",
+   "reason": "legitimate public IP lookup service"
+  },
+  {
+   "value": "2d9e12a",
+   "reason": "short commit ID (7 characters); out of scope"
+  },
+  {
+   "value": "9215363",
+   "reason": "short commit ID (7 characters); out of scope"
+  },
+  {
+   "value": "afe72c9",
+   "reason": "short commit ID (7 characters); out of scope"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Supply-chain compromise via release pipeline, history rewrite, and Telegram exfiltration described in prose."
+ },
+ "notes": "Package@version strings are hidden in the page HTML by Cloudflare email protection (shown as '[email protected]'); they were decoded from the data-cfemail attribute. A known-good Docker digest sits next to the infected ones. The article says the network indicators are shared services and do not show infection on their own.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

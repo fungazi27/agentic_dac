@@ -1,0 +1,102 @@
+{
+ "id": "a3cef9df02",
+ "source": "Talos Intelligence",
+ "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+ "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+ "article_date": "2026-11-18",
+ "has_iocs": true,
+ "actor_or_campaign": "UAT-12643 (suspected North Korea-aligned)",
+ "linked_iocs": {
+  "where": "https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing.txt",
+  "iocs": [
+   {
+    "value": "b7dfd524b305f476eebf5fc05c4689ed105df44e66353b0d21212a2192c9c26c",
+    "type": "sha256",
+    "role": "Overlord RAT"
+   },
+   {
+    "value": "16622bb8df60403217ccf8e326e2e9e718e01c85d7b52fe5c5e1cf44d62d25c8",
+    "type": "sha256",
+    "role": "Good Game Stealer"
+   },
+   {
+    "value": "b0b636f5c7e40af94aacf9ebd9a696dac57debcd628127414248908562380d33",
+    "type": "sha256",
+    "role": "Good Game Stealer Python script"
+   },
+   {
+    "value": "5a52d6773840fd5ab45d781d572d9fbd6a8dacb08dcda65036ce8b28548a5224",
+    "type": "sha256",
+    "role": "Good Game Stealer"
+   },
+   {
+    "value": "f1e5174084bfded283b9dcf081615478e6941d12b652793197556beb72cc7588",
+    "type": "sha256",
+    "role": "Clipboard Hijacker"
+   },
+   {
+    "value": "f7951b11be06d59a3e8fdd9bde4f19869978de8385c9107129c635b2cdba5082",
+    "type": "sha256",
+    "role": "LNK generator"
+   },
+   {
+    "value": "19ca4e0e8e7dd62d130afbfed49646f1566dce2633cf937b848d990da3e3e9a2",
+    "type": "sha256",
+    "role": "dl.xml"
+   },
+   {
+    "value": "1b268a08e83839f6e89acf0987657776398de2ba5a323b04b1dd3925ce3a5b45",
+    "type": "sha256",
+    "role": "document.lnk"
+   },
+   {
+    "value": "c8f9ce4b58acec3ce5640041cbc6d4802e30b2dded4a88766ee2de2cefde45f7",
+    "type": "sha256",
+    "role": "payload.hta"
+   },
+   {
+    "value": "eb5730784e7d63e1fe38a0bc28be8f2210666662e9a660efcc3282f0489ef870",
+    "type": "sha256",
+    "role": "payment-invoice.pdf.lnk"
+   },
+   {
+    "value": "68786345f67152eb0d52bb198b5904924cfbdbf50c078432e5329e5d02fc6659",
+    "type": "sha256",
+    "role": "Viber.lnk"
+   },
+   {
+    "value": "41.216.188.11",
+    "type": "ipv4"
+   }
+  ]
+ },
+ "iocs": [
+  {
+   "value": "41.216.188.11",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+   "article_date": "2026-11-18",
+   "actor_or_campaign": "UAT-12643 (suspected North Korea-aligned)",
+   "role": "payload staging server (Flask file delivery on port 8000)",
+   "context": "Talos observed that the actor hosted the malicious files on a server with IP address “41[.]216[.]188[.]11”, running a Flask-based file delivery service on port 8000 with resumable byte-range download support, and serving the payload staging direc"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "upload.gofile.io",
+   "reason": "legitimate file-sharing service abused for exfiltration; not attacker-controlled"
+  },
+  {
+   "value": "https://upload.gofile.io/uploadFile",
+   "reason": "legitimate service URL used for exfiltration; not attacker-controlled"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Detailed prose on C2 discovery through Solana blockchain memos, exfiltration via Discord webhook and gofile, clipboard hijacking, LNK/HTA delivery."
+ },
+ "notes": "One IoC inline in prose, in quotes and defanged. Remaining IoCs only in Talos' GitHub file. Actor wallet addresses are discussed but not published in the article.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

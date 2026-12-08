@@ -1,0 +1,92 @@
+{
+ "id": "29de21c8d6",
+ "source": "Microsoft Security",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+ "title": "Threat actors use AI-assisted framework to target Linux systems",
+ "article_date": "2026-12-01",
+ "has_iocs": true,
+ "actor_or_campaign": "Unnamed actor using CyberStrikeAI (ISP intrusion)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "2.26.80.51",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "article_date": "2026-12-01",
+   "actor_or_campaign": "Unnamed actor using CyberStrikeAI (ISP intrusion)",
+   "role": "CyberStrikeAI console contacted by compromised hosts",
+   "context": "In the ISP intrusion, compromised hosts communicated with 2[.]26[.]80[.]51. When Microsoft analyzed the incident, the web interface at this address and its associated domain, internet-money[.]xyz, was a CyberStrikeAI c"
+  },
+  {
+   "value": "internet-money.xyz",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "article_date": "2026-12-01",
+   "actor_or_campaign": "Unnamed actor using CyberStrikeAI (ISP intrusion)",
+   "role": "domain associated with the console IP",
+   "context": "osts communicated with 2[.]26[.]80[.]51. When Microsoft analyzed the incident, the web interface at this address and its associated domain, internet-money[.]xyz, was a CyberStrikeAI console. This links the operation to a threat actor–controlled CyberStrikeAI instance, though it doesn’t show how each"
+  },
+  {
+   "value": "78.47.123.137",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "article_date": "2026-12-01",
+   "actor_or_campaign": "Unnamed actor using CyberStrikeAI (ISP intrusion)",
+   "role": "executable downloads, connectivity tests, configured relay destination",
+   "context": "| 78[.]47[.]123[.]137 | IP address | Executable-download requests, connectivity tests, and configured relay destination. |"
+  },
+  {
+   "value": "9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "article_date": "2026-12-01",
+   "actor_or_campaign": "Unnamed actor using CyberStrikeAI (ISP intrusion)",
+   "role": "PHP web shell",
+   "context": "| 9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1 | SHA-256 | PHP web shell. |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "ntfy.sh",
+   "reason": "legitimate notification service abused for exfiltration; not attacker-controlled"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1190",
+   "T1059.004",
+   "T1505.003",
+   "T1098.004",
+   "T1053.003",
+   "T1548.003",
+   "T1068",
+   "T1070.004",
+   "T1518.001",
+   "T1552.001",
+   "T1552.004",
+   "T1003.008",
+   "T1187",
+   "T1557.001",
+   "T1649",
+   "T1082",
+   "T1083",
+   "T1046",
+   "T1021.004",
+   "T1570",
+   "T1005",
+   "T1213",
+   "T1090.001",
+   "T1105",
+   "T1041",
+   "T1567.004"
+  ],
+  "notes": "Bulleted ATT&CK list grouped by tactic: technique ID, name, and what was observed. 26 techniques; richest TTP content in the set."
+ },
+ "notes": "Small IoC table (4 values) with a caveat that indicators describe this case only. Most detail is behavioral, not indicators.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

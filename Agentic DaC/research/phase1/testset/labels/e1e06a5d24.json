@@ -1,0 +1,130 @@
+{
+ "id": "e1e06a5d24",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/33550",
+ "title": "Scanning from Subnet 109.160.32.0/24",
+ "article_date": "2026-11-24",
+ "has_iocs": true,
+ "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "109.160.32.0/24",
+   "type": "cidr",
+   "in_focus": false,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "scanning subnet (159 IPs seen)",
+   "time_window": "since 2026-09-05",
+   "context": "Scanning from Subnet 109.160.32.0/24"
+  },
+  {
+   "value": "109.160.32.34",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.34  SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.2 (Ubuntu 26.04 LTS)"
+  },
+  {
+   "value": "109.160.32.141",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.141 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13   (Ubuntu 24.04 LTS)"
+  },
+  {
+   "value": "109.160.32.147",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.147 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13   (Ubuntu 24.04 LTS)"
+  },
+  {
+   "value": "109.160.32.150",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.150 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13   (Ubuntu 24.04 LTS)"
+  },
+  {
+   "value": "109.160.32.200",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.200 SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.2 (Ubuntu 26.04 LTS)"
+  },
+  {
+   "value": "109.160.32.12",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.12"
+  },
+  {
+   "value": "109.160.32.66",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.66"
+  },
+  {
+   "value": "109.160.32.80",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.80"
+  },
+  {
+   "value": "109.160.32.88",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33550",
+   "article_date": "2026-11-24",
+   "actor_or_campaign": "SSH scanning and brute force from 109.160.32.0/24 (BANATSYNC SRL, AS198364)",
+   "role": "sample scanning IP from the subnet",
+   "context": "109.160.32.88"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "109.160.32.0",
+   "reason": "range start in a query, not a host"
+  },
+  {
+   "value": "109.160.32.255",
+   "reason": "range end in a query, not a host"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Network-level behavior (TTL and IPID patterns, single uname command then disconnect) with ES|QL, DSL and tshark queries."
+ },
+ "notes": "Indicator is a whole /24; individual IPs appear in Shodan output, JSON queries and VirusTotal reference URLs. Not defanged. Range-boundary addresses in queries look like host IPs.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

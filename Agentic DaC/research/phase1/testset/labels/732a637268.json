@@ -1,0 +1,134 @@
+{
+ "id": "732a637268",
+ "source": "NVISO Labs",
+ "url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+ "title": "ARTEX leads to persistent ZQAgent backdoor",
+ "article_date": "2026-11-23",
+ "has_iocs": true,
+ "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "37.122.150.15",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent C2",
+   "context": "es3,4 reported from Taiwan. As part of our incident response activities, NVISO was able to confirm all known samples were configured to use 37.122.150[.]15 and bloonspace[.]com for command and control; We currently associate this infrastructure with FOG0003."
+  },
+  {
+   "value": "bloonspace.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent C2",
+   "context": "Taiwan. As part of our incident response activities, NVISO was able to confirm all known samples were configured to use 37.122.150[.]15 and bloonspace[.]com for command and control; We currently associate this infrastructure with FOG0003."
+  },
+  {
+   "value": "c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent",
+   "context": "| SHA256 | c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296 | ZQAgent |"
+  },
+  {
+   "value": "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| SHA256 | 0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f | ZQAgent (Public 03197) |"
+  },
+  {
+   "value": "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| SHA256 | a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357 | ZQAgent (Public a49f4) |"
+  },
+  {
+   "value": "f585e980a16e52b8da2d2328dc5688cb0a1dc5cd",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent",
+   "context": "| SHA1 | f585e980a16e52b8da2d2328dc5688cb0a1dc5cd | ZQAgent |"
+  },
+  {
+   "value": "7e9fd6f02d35806af0b7447038322fdf0eed4318",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| SHA1 | 7e9fd6f02d35806af0b7447038322fdf0eed4318 | ZQAgent (Public 03197) |"
+  },
+  {
+   "value": "2cbeaed3a591219c0eca708b4cb9f4e249231b89",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| SHA1 | 2cbeaed3a591219c0eca708b4cb9f4e249231b89 | ZQAgent (Public a49f4) |"
+  },
+  {
+   "value": "8211127a7bc385bc784822d22f69c426",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent",
+   "context": "| MD5 | 8211127a7bc385bc784822d22f69c426 | ZQAgent |"
+  },
+  {
+   "value": "e9a03f331f3d737a2dcf479a54b94fd7",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| MD5 | e9a03f331f3d737a2dcf479a54b94fd7 | ZQAgent (Public 03197) |"
+  },
+  {
+   "value": "97669d76529bc5efd4fa6506de13fb71",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+   "article_date": "2026-11-23",
+   "actor_or_campaign": "FOG0003 (NVISO cluster), ZQAgent backdoor deployed via ARTEX",
+   "role": "ZQAgent (public sample)",
+   "context": "| MD5 | 97669d76529bc5efd4fa6506de13fb71 | ZQAgent (Public a49f4) |"
+  }
+ ],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1071.001",
+   "T1543.002",
+   "T1053.003"
+  ],
+  "notes": "No ATT&CK table. Technique IDs appear only as YARA rule tags written with underscores (T1071_001, T1543_002, T1053_003); behavior (persistence via systemd service or cron, process-name spoofing, tunneling) is described in prose."
+ },
+ "notes": "Partly defanged (only the last dot: 37.122.150[.]15). Same SHA-256 values repeat inside YARA rule metadata; must not count twice. Each sample listed as SHA-256, SHA-1 and MD5. Host paths (/tmp/zqa/systemd-timesyncd) are out of scope for v1.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

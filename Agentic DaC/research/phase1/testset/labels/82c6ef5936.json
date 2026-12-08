@@ -1,0 +1,40 @@
+{
+ "id": "82c6ef5936",
+ "source": "Talos Intelligence",
+ "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+ "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+ "article_date": "2026-12-03",
+ "has_iocs": true,
+ "actor_or_campaign": "UAT-10147",
+ "linked_iocs": {
+  "where": "https://github.com/Cisco-Talos/IOCs/blob/main/2026/12/uat-10147.txt",
+  "iocs": [
+   {
+    "value": "139.180.197.150",
+    "type": "ipv4"
+   }
+  ]
+ },
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "6.3.0.1",
+   "reason": "software version number (LiteSpeed Cache), looks like an IP"
+  },
+  {
+   "value": "9.1.1.1",
+   "reason": "software version number (Really Simple Security), looks like an IP"
+  },
+  {
+   "value": "6.5.0.1",
+   "reason": "software version number (LiteSpeed Cache), looks like an IP"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "TTPs described in prose and in a table of exploited vulnerabilities (CVE, affected versions, whether used). No ATT&CK IDs."
+ },
+ "notes": "The article page contains no IoCs; the IoC section only links to Talos' GitHub repository. Expected extractor output for the page is empty. Version strings like 6.3.0.1 match an IPv4 pattern.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

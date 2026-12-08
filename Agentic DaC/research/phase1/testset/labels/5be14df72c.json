@@ -1,0 +1,39 @@
+{
+ "id": "5be14df72c",
+ "source": "Talos Intelligence",
+ "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+ "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
+ "article_date": "2026-10-31",
+ "has_iocs": true,
+ "actor_or_campaign": "VOLTA infostealer",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "57ef4242666d78c50df145b34023df564f0fad38812d6a580e66433d427e2279",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+   "article_date": "2026-10-31",
+   "actor_or_campaign": "VOLTA infostealer",
+   "role": "VOLTA sample (9BY0tjwOc3ut.exe / yLP9m5J3i2Aw.exe), first seen 2026-10-11",
+   "context": "| SHA256 | 57ef4242666d78c50df145b34023df564f0fad38812d6a580e66433d427e2279 |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "https://openrouter.ai/api/v1/chat/completions",
+   "reason": "legitimate LLM API endpoint the malware calls; not attacker-controlled"
+  },
+  {
+   "value": "openrouter.ai",
+   "reason": "legitimate LLM API service; not attacker-controlled"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Capabilities listed in prose (credential, cookie, wallet and session theft; LLM-based victim ranking)."
+ },
+ "notes": "Defanged with https[:]// rather than hxxps. Sample metadata in a key/value table (SHA256, filename, type, PE timestamp, first seen). Not in Talos' GitHub repository.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

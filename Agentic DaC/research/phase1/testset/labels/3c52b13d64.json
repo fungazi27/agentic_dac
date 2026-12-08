@@ -1,0 +1,128 @@
+{
+ "id": "3c52b13d64",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+ "title": "Linux cryptomining malware: Inside the SANSAR toolkit",
+ "article_date": "2026-11-12",
+ "has_iocs": true,
+ "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "00c9ac44291f83c72d54302e99d155a3e26d02225a3e516764d5833a99657c9e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+   "role": "sansar miner orchestrator",
+   "context": "| 00c9ac44291f83c72d54302e99d155a3e26d02225a3e516764d5833a99657c9e | SHA-256 | sansar | Miner orchestrator |"
+  },
+  {
+   "value": "675c24728f87f7aa0fa07527027c95c24c246049c65eaef89270ab04ea50a180",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+   "role": "libnvidia-ml.so.1 wrapper (hides GPU use)",
+   "context": "| 675c24728f87f7aa0fa07527027c95c24c246049c65eaef89270ab04ea50a180 | SHA-256 | libnvidia-ml.so.1  | wrapper |"
+  },
+  {
+   "value": "6ba1aa275e0e2826e8b48b36473539ca56cbdc41f429e539a45f8532b084d7a4",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+   "role": "acpi_thermal_mgr.ko kernel module",
+   "context": "| 6ba1aa275e0e2826e8b48b36473539ca56cbdc41f429e539a45f8532b084d7a4 | SHA-256 | acpi_thermal_mgr.ko | Kernel module |"
+  },
+  {
+   "value": "df8ab6fd699e6ae90e63e9696bae8f01342708bafc2ed88af414337e4f237194",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+   "role": "netns backdoor",
+   "context": "| df8ab6fd699e6ae90e63e9696bae8f01342708bafc2ed88af414337e4f237194 | SHA-256 | netns | backdoor |"
+  },
+  {
+   "value": "0x43eb291f56688c63c93e8a93c4591fc997cf6349",
+   "type": "eth_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "SANSAR Linux cryptomining toolkit",
+   "role": "dead-drop contract that returns the C2 IP",
+   "context": "To locate its controller, netns sends eth_call requests over HTTPS through public Ethereum RPC services to the embedded contract 0x43eb291f56688c63c93e8a93c4591fc997cf6349, using selector 0x6ded96e7. The response is expected to contain an encoded IPv4 address. netns decodes it and attempt"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "96fc528ca5e7d1c2b3add5e31b8797cb126f704976c8fbeaecdbf0aa4309ad46",
+   "reason": "hash of XMRig 6.25.0, a public miner; identifies the tool, not this actor (assumed unmodified)"
+  },
+  {
+   "value": "acc706afc9322a3eae1ef49049749e0a7c9f1a123895ac56dc8a289beb2fb5b7",
+   "reason": "hash of SRBMiner-MULTI, a public miner; identifies the tool, not this actor (assumed unmodified)"
+  },
+  {
+   "value": "cc1ad7f14777a098ccc91fd4e8f6143da14418c2b6fdf23b7f8f6b3d1b0b7f1d",
+   "reason": "hash of lyrebird 0.8.1, a Tor Project tool; legitimate software"
+  },
+  {
+   "value": "api.ipify.org",
+   "reason": "legitimate IP-lookup service"
+  },
+  {
+   "value": "ifconfig.me",
+   "reason": "legitimate IP-lookup service"
+  },
+  {
+   "value": "icanhazip.com",
+   "reason": "legitimate IP-lookup service"
+  },
+  {
+   "value": "checkip.amazonaws.com",
+   "reason": "legitimate IP-lookup service"
+  },
+  {
+   "value": "0x6ded96e7",
+   "reason": "Ethereum function selector, not an indicator"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [
+   "T1014",
+   "T1016",
+   "T1021.004",
+   "T1027",
+   "T1059.004",
+   "T1059.006",
+   "T1078.003",
+   "T1082",
+   "T1090.003",
+   "T1095",
+   "T1098.004",
+   "T1102.001",
+   "T1105",
+   "T1136.001",
+   "T1140",
+   "T1190",
+   "T1496.001",
+   "T1498.001",
+   "T1543.002",
+   "T1547.006",
+   "T1611",
+   "T1622",
+   "T1685.006",
+   "T1690"
+  ],
+  "notes": "Bulleted list of 24 ATT&CK techniques (name then ID in parentheses), no per-technique detail. Rich prose on the miner, kernel module, and blockchain dead-drop C2."
+ },
+ "notes": "Observables table mixes attacker-built components with hashes of public tools (XMRig, SRBMiner, lyrebird); the 'drop non-actor values' rule excludes the public tools. Ethereum contract used as a dead-drop resolver. No network IoCs.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

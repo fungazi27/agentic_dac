@@ -19,6 +19,10 @@ The 6 threat reports in the Collection Log were read but their HTML was not save
 
 `feeds_raw.json`, `articles/html/` and `articles/text/` are excluded from git (see `.gitignore`): they are large or are full copies of other sites' published articles. They stay on the local machine and the scripts can recreate them.
 
+## Case 1 test set (`testset/`)
+
+30 labeled articles for measuring the Case 1 IoC extractor, with the rules used and what labeling showed. See `testset/README.md`.
+
 ## Scripts (`scripts/`)
 
 Run in this order. `pull_feeds.py` needs `feedparser` (the cyber-intel-feed venv has it); the fetch scripts need `trafilatura`.

@@ -1,0 +1,224 @@
+{
+ "id": "b43e7e514b",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+ "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
+ "article_date": "2026-11-12",
+ "has_iocs": true,
+ "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "194.150.166.244",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "collection server, port 8080, path /exfil",
+   "time_window": "from 2026-11-10",
+   "context": "verything into an 8,971-byte archive. The script prints a retry message whenever an upload fails, and there is none, so the first upload to 194.150.166[.]244 succeeded. The job then finished green, with nothing visibly wrong."
+  },
+  {
+   "value": "18.143.168.96",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "collection server, port 8080, path /exfil",
+   "time_window": "from 2026-11-10",
+   "context": "| HTTP | November 10 | HTTP POST to 194.150.166[.]244:8080/exfil (54 copies) or 18.143.168[.]96:8080/exfil (3 copies) | 57 |"
+  },
+  {
+   "value": "153.75.82.159",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "third collection server, port 8080, path /exfil",
+   "time_window": "from 2026-11-12",
+   "context": "| HTTP and Telegram | November 12, 01:10 UTC | HTTP POST to a third server, 153.75.82[.]159:8080/exfil, with its own callback token, and the Telegram chat below as a backup | 1 |"
+  },
+  {
+   "value": "45.61.182.54",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "October precursor collection server, ports 8080 and 8081, path /exfil",
+   "time_window": "October 2026",
+   "context": "- An earlier wave. One analysis found a small precursor from 24 to 29 October 2026: 80 payload commits from 7 accounts in 12 repositories, sending data to 45.61.182[.]54 on ports 8080 and 8081. It already used all four delivery methods."
+  },
+  {
+   "value": "b42d70a7aab9140ca19e8249",
+   "type": "callback_token",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "sent with each upload as t=",
+   "context": "| Callback tokens | b42d70a7aab9140ca19e8249, 15f44heehnax8jdf41yx (sent with each upload as t=) |"
+  },
+  {
+   "value": "15f44heehnax8jdf41yx",
+   "type": "callback_token",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "sent with each upload as t=",
+   "context": "| Callback tokens | b42d70a7aab9140ca19e8249, 15f44heehnax8jdf41yx (sent with each upload as t=) |"
+  },
+  {
+   "value": "-1004340163187",
+   "type": "telegram_chat_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration chat",
+   "context": "| Telegram only | November 12, about 05:30 UTC | Uploaded with sendDocument to api.telegram.org through five bot tokens, into chat -1004340163187. The HTTP callback is set to 127.0.0.1, a dead end. A comment in the script reads \"no callback IP anywhere in the payload\". Every copy we sampled"
+  },
+  {
+   "value": "8708988906",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration bot",
+   "context": "| Telegram | api.telegram.org sendDocument; chat -1004340163187; bot IDs 8708988906, 9196217635, 9180059428, 8902935164, 8876515636 |"
+  },
+  {
+   "value": "9196217635",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration bot",
+   "context": "| Telegram | api.telegram.org sendDocument; chat -1004340163187; bot IDs 8708988906, 9196217635, 9180059428, 8902935164, 8876515636 |"
+  },
+  {
+   "value": "9180059428",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration bot",
+   "context": "| Telegram | api.telegram.org sendDocument; chat -1004340163187; bot IDs 8708988906, 9196217635, 9180059428, 8902935164, 8876515636 |"
+  },
+  {
+   "value": "8902935164",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration bot",
+   "context": "| Telegram | api.telegram.org sendDocument; chat -1004340163187; bot IDs 8708988906, 9196217635, 9180059428, 8902935164, 8876515636 |"
+  },
+  {
+   "value": "8876515636",
+   "type": "telegram_bot_id",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "exfiltration bot",
+   "context": "| Telegram | api.telegram.org sendDocument; chat -1004340163187; bot IDs 8708988906, 9196217635, 9180059428, 8902935164, 8876515636 |"
+  },
+  {
+   "value": "ee6e5addfe591923fc385553cb66cf0d25634a6b",
+   "type": "git_blob",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "docs/wfx-audit.md in the malicious pull request",
+   "context": "| Pull request | Title docs: dependency audit notes; branch wfx-docs; file docs/wfx-audit.md (git blob ee6e5addfe591923fc385553cb66cf0d25634a6b) |",
+   "looks_like": "sha1"
+  },
+  {
+   "value": "89695abb392d5cfd4972672961e644bb46baa98aa1ed7173c2a2816c762735cf",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "one copy of the stealer script (from a public analysis)",
+   "context": "File hashes are of limited use here. Every copy embeds its target repository and random names, so no two copies we examined share a hash. One public analysis has published the SHA-256 of one copy, 89695abb392d5cfd4972672961e644bb46baa98aa1ed7173c2a2816c762735cf; it matches only that copy."
+  },
+  {
+   "value": "digitalelvis/neuronai-studio@3.14.3",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "Packagist release carrying the stealer",
+   "context": "| digitalelvis/neuronai-studio | Packagist | 3.14.3 | Ships the .ci-*.sh script and postinstall hook. composer install does not run it, but npm install inside the package directory does. Pin 3.14.2 or earlier. |"
+  },
+  {
+   "value": "github.com/onuragtas/docker-env@v1.0.278",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "Go module version with the stealer in a workflow file",
+   "context": "| github.com/onuragtas/docker-env | Go | v1.0.278, v1.0.280, v1.0.282 | The stealer is only in a GitHub Actions workflow file in these tags. Go builds never run workflow files, but block these versions"
+  },
+  {
+   "value": "github.com/onuragtas/docker-env@v1.0.280",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "Go module version with the stealer in a workflow file",
+   "context": "| github.com/onuragtas/docker-env | Go | v1.0.278, v1.0.280, v1.0.282 | The stealer is only in a GitHub Actions workflow file in these tags. Go builds never run workflow files, but block these versions. The modu"
+  },
+  {
+   "value": "github.com/onuragtas/docker-env@v1.0.282",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "Go module version with the stealer in a workflow file",
+   "context": "| github.com/onuragtas/docker-env | Go | v1.0.278, v1.0.280, v1.0.282 | The stealer is only in a GitHub Actions workflow file in these tags. Go builds never run workflow files, but block these versions. The module was ren"
+  },
+  {
+   "value": "github.com/vkuznet/gocurl@v0.0.0-20261111095532-8d5aad0cb0da",
+   "type": "package",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+   "article_date": "2026-11-12",
+   "actor_or_campaign": "WFX Phantom (GitHub Actions secret stealer)",
+   "role": "Go module pseudo-version with the stealer in a workflow file",
+   "context": "| github.com/vkuznet/gocurl | Go | v0.0.0-20261111095532-8d5aad0cb0da | Same as above: a workflow file only. Go names a version like this after the commit it was built from (a pseudo-version), and Go's module proxy keeps serving it even though the commit was reverted. |"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "api.telegram.org",
+   "reason": "legitimate Telegram API; the attacker's bot and chat IDs are the indicators"
+  },
+  {
+   "value": "127.0.0.1",
+   "reason": "loopback address set as a dead-end callback"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Variants table (delivery method, date, exfil channel), affected repositories and packages, and a long list of behavioral markers (commit messages, branch patterns, script variables, cloud persistence)."
+ },
+ "notes": "Partly defanged IPs written with port and path (194.150.166[.]244:8080/exfil). Telegram bot and chat IDs, callback tokens and a git blob ID are non-standard indicators. Branch-name patterns, commit messages and script markers are out of scope for v1.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

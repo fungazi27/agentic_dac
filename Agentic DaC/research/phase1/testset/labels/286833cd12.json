@@ -1,0 +1,97 @@
+{
+ "id": "286833cd12",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+ "title": "Shai-Hulud strikes again: CHAINDROP worm hits 400+ npm packages",
+ "article_date": "2026-08-06",
+ "has_iocs": true,
+ "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "9fc2570b7cef51c1b8df116d144d11ff4096357be7d2c4c6367cfc2509cf1bcc",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "Math_Symbol.js",
+   "context": "| 9fc2570b7cef51c1b8df116d144d11ff4096357be7d2c4c6367cfc2509cf1bcc | SHA-256 | Math_Symbol.js |  |"
+  },
+  {
+   "value": "fd3ca4007b225fdf8de7af4345a19179d5efa8c4bb9205f88cda806e5684b1eb",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "setup.mjs",
+   "context": "| fd3ca4007b225fdf8de7af4345a19179d5efa8c4bb9205f88cda806e5684b1eb | SHA-256 | setup.mjs |  |"
+  },
+  {
+   "value": "54dc7ea54a1317cca0e890a2770630cf7fa6c97813e0cb9d2caa93012b350668",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "setup.mjs",
+   "context": "| 54dc7ea54a1317cca0e890a2770630cf7fa6c97813e0cb9d2caa93012b350668 | SHA-256 | setup.mjs |  |"
+  },
+  {
+   "value": "npm-cache.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "C2 server",
+   "context": "contract without touching the payload. At the time of our detonation runs, we observed the following dead-drop domains (awqhnjewqjkl[.]icu, npm-cache[.]com). If the contract discovery fails, CHAINDROP searches GitHub commit history for a cryptographically signed marker (thebeautifulmarchoftime) and "
+  },
+  {
+   "value": "awqhnjewqjkl.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "C2 server",
+   "context": " updating the smart contract without touching the payload. At the time of our detonation runs, we observed the following dead-drop domains (awqhnjewqjkl[.]icu, npm-cache[.]com). If the contract discovery fails, CHAINDROP searches GitHub commit history for a cryptographically signed marker (thebeauti"
+  },
+  {
+   "value": "0xE1f2395ee43e45A1556EC6438a88c31B83493103",
+   "type": "eth_contract",
+   "in_focus": false,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+   "article_date": "2026-08-06",
+   "actor_or_campaign": "Shai-Hulud / CHAINDROP npm worm",
+   "role": "C2 resolver contract",
+   "context": "CHAINDROP does not hardcode a C2 domain; instead, it queries an Ethereum smart contract at address 0xE1f2395ee43e45A1556EC6438a88c31B83493103 to retrieve the current exfiltration endpoint at runtime. It uses multiple RPC providers as fallbacks. The practical "
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "go.getblock.io",
+   "reason": "legitimate Ethereum RPC provider"
+  },
+  {
+   "value": "eth.llamarpc.com",
+   "reason": "legitimate Ethereum RPC provider"
+  },
+  {
+   "value": "eth-mainnet.nodereal.io",
+   "reason": "legitimate Ethereum RPC provider"
+  },
+  {
+   "value": "claude@users.noreply.github.com",
+   "reason": "GitHub no-reply address used as commit author; impersonation, not attacker infrastructure"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Short write-up; behavior (worm propagation through npm, blockchain-resolved C2, unauthorized commits) in prose, plus an ES|QL hunting query."
+ },
+ "notes": "IoC table lists npm-cache[.]com twice with different type labels ('domain' and 'domain-name'); the extractor must deduplicate. Legitimate RPC hosts sit next to the C2 domains in the hunting query.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

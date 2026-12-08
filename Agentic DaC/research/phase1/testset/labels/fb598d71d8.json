@@ -1,0 +1,282 @@
+{
+ "id": "fb598d71d8",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+ "title": "OPTIMJACK: Optimizely-Hosted Scripts Loaded a Crypto Clipper and Card Skimmer on 178 Organizations",
+ "article_date": "2026-11-17",
+ "has_iocs": true,
+ "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "1688360.cc",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "payload and exfiltration host",
+   "time_window": "registered 2026-11-16, on hold from 2026-11-17",
+   "context": "- The payload server is down. The registry put 1688360[.]cc on hold at 00:37 UTC on November 17, and it no longer resolves."
+  },
+  {
+   "value": "webshell.lol",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "injector tied to the same actor (per Helme)",
+   "time_window": "first seen 2026-09-17",
+   "context": "Action required: Block 1688360[.]cc, webshell[.]lol and the .icu hosts in the IOC table, and search logs back to 04:00 UTC on November 16. If you use Optimizely Web, read the Project JavaScript fie"
+  },
+  {
+   "value": "136.113.106.136",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "last A record for 1688360.cc",
+   "context": "1688360[.]cc was registered at 05:23:08 UTC on November 16 and pointed at 136.113.106.136, a Google Cloud address in us-central1. The registry put it on clientHold at 00:37 UTC on November 17, and it now returns NXDOMAIN. Helme says t"
+  },
+  {
+   "value": "5e:7a:7f:b3:d7:22:ba:c7:f5:04:5a:b2:5c:0d:8a:73",
+   "type": "ssh_fingerprint",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "ed25519 host key on 136.113.106.136",
+   "context": "| SSH host key | 5e:7a:7f:b3:d7:22:ba:c7:f5:04:5a:b2:5c:0d:8a:73 | ed25519 fingerprint Shodan recorded on 136.113.106.136 on November 5. Useful for finding sibling servers. |"
+  },
+  {
+   "value": "eil786npto9u5bq.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- eil786npto9u5bq[.]icu, 1y69gy2mdzaltz1[.]icu and gm38duxoihbmy5o[.]icu on November 16 at 16:38:42 UTC. All three resolved to 34.87.36.58 in Singapore."
+  },
+  {
+   "value": "1y69gy2mdzaltz1.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- eil786npto9u5bq[.]icu, 1y69gy2mdzaltz1[.]icu and gm38duxoihbmy5o[.]icu on November 16 at 16:38:42 UTC. All three resolved to 34.87.36.58 in Singapore."
+  },
+  {
+   "value": "gm38duxoihbmy5o.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- eil786npto9u5bq[.]icu, 1y69gy2mdzaltz1[.]icu and gm38duxoihbmy5o[.]icu on November 16 at 16:38:42 UTC. All three resolved to 34.87.36.58 in Singapore."
+  },
+  {
+   "value": "5vobauua3ojpklx.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- 5vobauua3ojpklx[.]icu, p55abnw2pnsz0bo[.]icu and je4ft3gn8vxudum[.]icu on November 9 at 17:52:42 UTC. All three resolved to 34.96.213.201 in Hong Kong."
+  },
+  {
+   "value": "p55abnw2pnsz0bo.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- 5vobauua3ojpklx[.]icu, p55abnw2pnsz0bo[.]icu and je4ft3gn8vxudum[.]icu on November 9 at 17:52:42 UTC. All three resolved to 34.96.213.201 in Hong Kong."
+  },
+  {
+   "value": "je4ft3gn8vxudum.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- 5vobauua3ojpklx[.]icu, p55abnw2pnsz0bo[.]icu and je4ft3gn8vxudum[.]icu on November 9 at 17:52:42 UTC. All three resolved to 34.96.213.201 in Hong Kong."
+  },
+  {
+   "value": "l7bcsnwc7nzr3uo.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "- l7bcsnwc7nzr3uo[.]icu on October 28, behind Cloudflare."
+  },
+  {
+   "value": "q1ls1ho9x7wsxlu.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain",
+   "context": "The domain q1ls1ho9x7wsxlu[.]icu, which Helme listed, did not exist at 22:07 UTC on November 16. It was registered at 23:44:57 UTC, about three hours after he published it"
+  },
+  {
+   "value": "ios-hack.icu",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "iOS-stage domain (per Hudson Rock)",
+   "context": "4:57 UTC, about three hours after he published it, and now sits behind Cloudflare. We do not know who registered it. Hudson Rock also lists ios-hack[.]icu, which we confirmed was registered at 23:39:51 UTC, five minutes earlier, and which also sits behind Cloudflare. Both were registered before the "
+  },
+  {
+   "value": "34.87.36.58",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "hosted iOS-stage .icu domains",
+   "context": "- eil786npto9u5bq[.]icu, 1y69gy2mdzaltz1[.]icu and gm38duxoihbmy5o[.]icu on November 16 at 16:38:42 UTC. All three resolved to 34.87.36.58 in Singapore."
+  },
+  {
+   "value": "34.96.213.201",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "hosted iOS-stage .icu domains",
+   "context": "- 5vobauua3ojpklx[.]icu, p55abnw2pnsz0bo[.]icu and je4ft3gn8vxudum[.]icu on November 9 at 17:52:42 UTC. All three resolved to 34.96.213.201 in Hong Kong."
+  },
+  {
+   "value": "617df364120adc47fb4f55dcc0c69a9b6c9e108a92c60bc2b64a266254ab02f3",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "track.js (first capture)",
+   "context": "| File hashes ( track.js) | 617df364120adc47fb4f55dcc0c69a9b6c9e108a92c60bc2b64a266254ab02f3 f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40 c2a34c579e4c2e8802752c93b3a9cc"
+  },
+  {
+   "value": "f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "track.js (final version)",
+   "context": "| File hashes ( track.js) | 617df364120adc47fb4f55dcc0c69a9b6c9e108a92c60bc2b64a266254ab02f3 f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40 c2a34c579e4c2e8802752c93b3a9cca0230610f3e4dd6688f4272459c7c7c162 | The first is urlscan's first"
+  },
+  {
+   "value": "c2a34c579e4c2e8802752c93b3a9cca0230610f3e4dd6688f4272459c7c7c162",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "decoded inline fallback (per Hudson Rock)",
+   "context": "ack.js) | 617df364120adc47fb4f55dcc0c69a9b6c9e108a92c60bc2b64a266254ab02f3 f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40 c2a34c579e4c2e8802752c93b3a9cca0230610f3e4dd6688f4272459c7c7c162 | The first is urlscan's first capture (28 KB). The second is the final version, live from 17:5"
+  },
+  {
+   "value": "0xC4026b06D82b0F0B363eda0642D61CfbDc17884e",
+   "type": "eth_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "| Wallets | ETH 0xC4026b06D82b0F0B363eda0642D61CfbDc17884e BTC 19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW LTC ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u"
+  },
+  {
+   "value": "19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW",
+   "type": "btc_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "| Wallets | ETH 0xC4026b06D82b0F0B363eda0642D61CfbDc17884e BTC 19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW LTC ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_"
+  },
+  {
+   "value": "ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5",
+   "type": "ltc_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "| Wallets | ETH 0xC4026b06D82b0F0B363eda0642D61CfbDc17884e BTC 19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW LTC ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67X"
+  },
+  {
+   "value": "THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa",
+   "type": "tron_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "| ETH 0xC4026b06D82b0F0B363eda0642D61CfbDc17884e BTC 19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW LTC ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n BCH qzkaaf8n6grmpr0d9lx"
+  },
+  {
+   "value": "UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p",
+   "type": "ton_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "bDc17884e BTC 19g9rZcPeiz8rUvyWpTRyXXhPnjsWrc3kW LTC ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n BCH qzkaaf8n6grmpr0d9lx8xutn3r9lk722f566hhpe58 DOGE DBEGrxRF7K"
+  },
+  {
+   "value": "FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n",
+   "type": "sol_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "ltc1q3wp7g6ds0ggg6fl6kncpa4sepn0q3qfacgred5 TRX THvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n BCH qzkaaf8n6grmpr0d9lx8xutn3r9lk722f566hhpe58 DOGE DBEGrxRF7KMSuhTS4c1MFviStU6efdMnu5 | Replacement addresses hard"
+  },
+  {
+   "value": "qzkaaf8n6grmpr0d9lx8xutn3r9lk722f566hhpe58",
+   "type": "bch_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "Hvs6p56XkUiMkJeSc51cAP64u2RsTYqxa TON UQAgM1VqSZQiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n BCH qzkaaf8n6grmpr0d9lx8xutn3r9lk722f566hhpe58 DOGE DBEGrxRF7KMSuhTS4c1MFviStU6efdMnu5 | Replacement addresses hard-coded in track.js. They match the list in the Am"
+  },
+  {
+   "value": "DBEGrxRF7KMSuhTS4c1MFviStU6efdMnu5",
+   "type": "doge_address",
+   "in_focus": false,
+   "source_url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
+   "article_date": "2026-11-17",
+   "actor_or_campaign": "OPTIMJACK (crypto clipper and card skimmer via Optimizely-hosted scripts)",
+   "role": "clipper replacement address",
+   "context": "QiJLSG5w-ovurq5CZdxLEK3_7CMmwALTA5e09p SOL FVtL8NMYS9PA1v3HE67XUGCtGA9JaZUvqav2fU2LrV5n BCH qzkaaf8n6grmpr0d9lx8xutn3r9lk722f566hhpe58 DOGE DBEGrxRF7KMSuhTS4c1MFviStU6efdMnu5 | Replacement addresses hard-coded in track.js. They match the list in the Amirul Cyber write-up. The BTC, LTC and ETH addres"
+  }
+ ],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Loader variants, browser artifacts and exfiltration requests listed in the IoC table; timeline in prose."
+ },
+ "notes": "IPs not defanged, domains defanged. Three SHA-256 values in one table cell separated by spaces. Eight cryptocurrency addresses in one cell, each prefixed by its chain name. Several rows are marked as other researchers' findings not verified by Step Security.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

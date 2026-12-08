@@ -1,0 +1,55 @@
+Microsoft Security|https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+Microsoft Security|https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+Microsoft Security|https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+Microsoft Security|https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
+Microsoft Security|https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/
+NVISO Labs|https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/
+NVISO Labs|https://blog.nviso.eu/2026/10/23/php2shell-operational-guidance/
+NVISO Labs|https://blog.nviso.eu/2026/10/16/keystrokes-in-disguise-forensic-analysis-of-a-digispark-hid-device/
+NVISO Labs|https://blog.nviso.eu/2026/11/13/detection-engineering-implementing-detection-as-code-in-an-existing-environment-part-3-validation-and-future-possibilities/
+Talos Intelligence|https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
+Talos Intelligence|https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/
+Talos Intelligence|https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/
+Talos Intelligence|https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/
+Talos Intelligence|https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/
+Talos Intelligence|https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/apex-accelerator-malicious-npm-packages
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/malicious-browser-extension-kremlin-banking-malware
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain
+Elastic Security Labs|https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows
+Step Security|https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline
+Step Security|https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure
+Step Security|https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests
+Step Security|https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer
+Step Security|https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines
+Step Security|https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer
+Step Security|https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions
+Step Security|https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer
+Step Security|https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions
+ISC SANS|https://isc.sans.edu/diary/33556
+ISC SANS|https://isc.sans.edu/diary/33546
+ISC SANS|https://isc.sans.edu/diary/33576
+ISC SANS|https://isc.sans.edu/diary/33578
+ISC SANS|https://isc.sans.edu/diary/33530
+ISC SANS|https://isc.sans.edu/diary/33532
+ISC SANS|https://isc.sans.edu/diary/33534
+ISC SANS|https://isc.sans.edu/diary/33536
+ISC SANS|https://isc.sans.edu/diary/33538
+ISC SANS|https://isc.sans.edu/diary/33540
+ISC SANS|https://isc.sans.edu/diary/33542
+ISC SANS|https://isc.sans.edu/diary/33544
+ISC SANS|https://isc.sans.edu/diary/33546
+ISC SANS|https://isc.sans.edu/diary/33548
+ISC SANS|https://isc.sans.edu/diary/33550
+ISC SANS|https://isc.sans.edu/diary/33552
+ISC SANS|https://isc.sans.edu/diary/33554
+ISC SANS|https://isc.sans.edu/diary/33556
+ISC SANS|https://isc.sans.edu/diary/33558
+ISC SANS|https://isc.sans.edu/diary/33560
+ISC SANS|https://isc.sans.edu/diary/33562
+ISC SANS|https://isc.sans.edu/diary/33564
+ISC SANS|https://isc.sans.edu/diary/33566

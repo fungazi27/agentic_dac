@@ -1,0 +1,121 @@
+{
+ "id": "cd17c7b5da",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/33546",
+ "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint",
+ "article_date": "2026-12-03",
+ "has_iocs": true,
+ "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+ "linked_iocs": null,
+ "iocs": [
+  {
+   "value": "195.178.110.228",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "SSH login and payload download source (main example)",
+   "time_window": "2026-10-27",
+   "context": "The main example began at 04:12:34 UTC on October 27, 2026, when 195.178.110.228 connected. Cowrie accepted root with the password 12345678. Cowrie emulates an SSH service, so this acceptance describes the honeypot interactio"
+  },
+  {
+   "value": "195.178.110.227",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "related source, same probe pattern",
+   "time_window": "2026-10-25",
+   "context": "| Oct 25 10:09:15 | 195.178.110.227 | 75160b122057 |"
+  },
+  {
+   "value": "92.118.39.77",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "related source, same probe pattern",
+   "time_window": "2026-10-25",
+   "context": "| Oct 25 00:04:35 | 92.118.39.77 | 45a16388c703 |"
+  },
+  {
+   "value": "92.118.39.14",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "related source, same probe pattern",
+   "time_window": "2026-10-28",
+   "context": "| Oct 28 14:11:28 | 92.118.39.14 | 40d224d4f15d |"
+  },
+  {
+   "value": "80.94.92.55",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "related source, same probe pattern",
+   "time_window": "2026-10-25",
+   "context": "| Oct 25 16:41:28 | 80.94.92.55 | e25c25acee87 |"
+  },
+  {
+   "value": "80.94.92.234",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "related source, same probe pattern",
+   "time_window": "2026-10-27",
+   "context": "| Oct 27 13:25:42 | 80.94.92.234 | 8316fc380702 |"
+  },
+  {
+   "value": "a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/33546",
+   "article_date": "2026-12-03",
+   "actor_or_campaign": "SSH brute-force and cryptominer drop seen on a Cowrie honeypot",
+   "role": "payload downloaded in the session",
+   "context": "\"outfile\": \"var/lib/cowrie/downloads/a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125\","
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "195.178.110.0/24",
+   "reason": "hosting provider range given as routing context"
+  },
+  {
+   "value": "92.118.39.0/24",
+   "reason": "hosting provider range given as routing context"
+  },
+  {
+   "value": "80.94.92.0/24",
+   "reason": "hosting provider range given as routing context"
+  },
+  {
+   "value": "sha256:baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d",
+   "reason": "digest of the official Cowrie honeypot image used to reproduce the test"
+  },
+  {
+   "value": "085ed091a84ae1cee7f15b6e8aa549d11826a0f7",
+   "reason": "Cowrie source revision; looks like a SHA-1 hash"
+  },
+  {
+   "value": "127.0.0.1",
+   "reason": "loopback address"
+  }
+ ],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "No ATT&CK IDs. Session-by-session reconstruction of commands, with reproduction scripts."
+ },
+ "notes": "Inline IoCs in prose, JSON log excerpts and a session table; not defanged. Six-hex session IDs sit next to the IPs. Includes a legitimate image digest and source revision that look like hashes.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}

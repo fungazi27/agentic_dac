@@ -1,0 +1,19 @@
+{
+ "id": "27efa78dfa",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
+ "title": "Detection rule tuning: Finding 94% noise before analysts do",
+ "article_date": "2026-12-02",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "linked_iocs": null,
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "ttp": {
+  "attack_ids_stated": [],
+  "notes": "Detection-engineering process article."
+ },
+ "notes": "Negative case: vendor detection-tuning article, no indicators.",
+ "labeled_by": "Claude (Opus 5.5), alone",
+ "labeled_on": "2026-12-08"
+}
