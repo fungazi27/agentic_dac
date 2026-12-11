@@ -1,0 +1,22 @@
+{
+ "id": "7b2ff2109b",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/rss/33588",
+ "title": "Microsoft Patch Tuesday: December 2026",
+ "article_date": "2026-12-08",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "iis2bleed.com",
+   "reason": "researcher disclosure site"
+  },
+  {
+   "value": "asp.net",
+   "reason": "product name"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

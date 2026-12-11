@@ -1,0 +1,341 @@
+Unit 42|2026-12-10|https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/|NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploit
+Unit 42|2026-12-09|https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/|How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
+Unit 42|2026-12-07|https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/|Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
+Unit 42|2026-12-03|https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/|The Risk of Consumer-to-Corporate Re-Sent Emails
+Unit 42|2026-12-02|https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/|Perspectives on the Cryptographic Threat Horizon
+Unit 42|2026-12-02|https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/|Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Ta
+Unit 42|2026-12-01|https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/|Pushing the Boundaries of PPL: EDR Tampering via PPLhost
+Unit 42|2026-12-01|https://unit42.paloaltonetworks.com/incident-response-tipping-point/|Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions
+Unit 42|2026-11-30|https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/|The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+Unit 42|2026-11-25|https://unit42.paloaltonetworks.com/ai-threat-horizon/|The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense
+Unit 42|2026-11-24|https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/|NGINX HTTP/2 Use-After-Free: CVE-2026-123633
+Unit 42|2026-11-24|https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/|Recent Trends and Tactics of Agentic AI Attacks
+Unit 42|2026-11-20|https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/|Dialing for Data: Inside the Com’s High-Profile Heists
+Unit 42|2026-11-17|https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/|Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us
+Unit 42|2026-11-16|https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/|QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments
+Securelist|2026-12-10|https://securelist.com/tr/cve-2026-142748-nemesiis/122238/|Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)
+Securelist|2026-12-08|https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/|Kaspersky Security Bulletin 2026. Statistics
+Securelist|2026-12-03|https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/|From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet cam
+Securelist|2026-12-01|https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/|Exploits and vulnerabilities in Q3 2026
+Securelist|2026-11-25|https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/|How to protect against preinstalled Android malware
+Securelist|2026-11-23|https://securelist.com/black-friday-threat-report-2026/122061/|Black Friday, red flags: too-good-to-be-true deals hiding real threats
+Securelist|2026-11-18|https://securelist.com/auditteam-opsagent-forced-audit/122031/|The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting
+Securelist|2026-11-17|https://securelist.com/operation-shadowcloud-graphdoor/122005/|Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia
+Securelist|2026-11-17|https://securelist.com/operation-shadowcloud-gitdoor/122004/|Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia
+Securelist|2026-11-16|https://securelist.com/retadup-delivers-coffeeloader/121908/|A USB worm’s second life: Retadup spreading CoffeeLoader
+ESET WeLiveSecurity|2026-11-19|https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/|My IoT devices are no longer supported – is my smart home safe?
+ESET WeLiveSecurity|2026-11-18|https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/|Who was that trying to phone me just now? How one-ring phone scams work
+ESET WeLiveSecurity|2026-11-16|https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/|Is it safe to upload my passport or ID online?
+ESET WeLiveSecurity|2026-11-13|https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/|GTA VI isn’t out yet – and the scams are already in full swing
+ESET WeLiveSecurity|2026-11-10|https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/|Exchange for breakfast: Turla’s Cereal tricks are not for kids
+ESET WeLiveSecurity|2026-11-04|https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/|SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malwa
+ESET WeLiveSecurity|2026-11-03|https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/|Gorbag: Orcs at the border harvesting intelligence from Ukraine
+ESET WeLiveSecurity|2026-11-02|https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/|When confusion reigns, trusted vendors must guide their SMB customers
+ESET WeLiveSecurity|2026-10-30|https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/|This month in security with Tony Anscombe – October 2026 edition
+ESET WeLiveSecurity|2026-10-29|https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/|Amatera: How the prolific infostealer works and spreads
+ESET WeLiveSecurity|2026-10-28|https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/|Lessons from cybersecurity Black Week
+ESET WeLiveSecurity|2026-10-28|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|ESET APT Activity Report Q2 2026–Q3 2026
+ESET WeLiveSecurity|2026-10-26|https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/|PHP2Shell: What to know about two critical PHP flaws
+ESET WeLiveSecurity|2026-10-22|https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/|MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaborati
+ESET WeLiveSecurity|2026-10-20|https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/|Is the ad a scam? How to tell before you click
+ESET WeLiveSecurity|2026-10-16|https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/|Inbox flooded with sign-up messages? Email bombing explained
+ESET WeLiveSecurity|2026-10-14|https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/|Medicare scam calls, texts and ads: What to watch for this Open Enrollment
+ESET WeLiveSecurity|2026-10-12|https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/|What to do when a data breach notice doesn't say much
+ESET WeLiveSecurity|2026-10-08|https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/|MATCHBOIL: New tricks, same old evil intentions
+ESET WeLiveSecurity|2026-10-07|https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/|Inside a brand deal scam targeting YouTube creators
+ESET WeLiveSecurity|2026-10-06|https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/|The quest for simplicity: Why SMBs want advanced protection without the complexity
+ESET WeLiveSecurity|2026-09-30|https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/|This month in security with Tony Anscombe – September 2026 edition
+ESET WeLiveSecurity|2026-09-29|https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/|Timeshare exit scams: From fake buyers to recovery fraud
+ESET WeLiveSecurity|2026-09-28|https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/|The devil is still in the email – but wears a new mask
+Sekoia|2026-12-10|https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do|ARTEX and Agentic Attacks: What Defenders Must Change
+Sekoia|2026-12-08|https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents|What CISOs Must Ask Before Handing Work To AI Agents
+Sekoia|2026-12-08|https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve|MI6 Warns On AI Warfare: What It Means For Cyber Defense
+Sekoia|2026-12-02|https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems|Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Syst
+Sekoia|2026-11-19|https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc|On-Premises vs. Cloud: Choosing the Right SOC Deployment
+Sekoia|2026-11-17|https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape|A Glimpse Into The India-China Cyber Espionage Landscape
+Sekoia|2026-11-12|https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence|Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence
+Sekoia|2026-11-10|https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited|Cold Chain Attack: Unpatched Danfoss Controllers Exploited
+Sekoia|2026-11-04|https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits|Poisoned Source: APT29 Watering Holes Targets Mobile Devices
+Sekoia|2026-10-29|https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom|The Future Of The SOC Is Deployment Freedom
+Sekoia|2026-10-28|https://www.sekoia.com/blog/php2shell-was-exploited-before-the-patch-expect-more-of-it|PHP2Shell Was Exploited Before the Patch
+Sekoia|2026-10-27|https://www.sekoia.com/blog/self-hosted-soc-platform-principles|Self-Hosted SOC Platforms Can Keep Pace With Modern Threats
+Sekoia|2026-10-22|https://www.sekoia.com/blog/isoc-ai-agents-and-the-changing-role-of-the-analyst|ISOC, AI Agents, And The New Shape Of Security Operations
+Sekoia|2026-10-21|https://www.sekoia.com/blog/from-mobile-threat-detection-to-autonomous-investigation-connecting-zimperium-with-sekoia|Sekoia + Zimperium: Investigate Mobile Threats In Your SOC
+Sekoia|2026-10-20|https://www.sekoia.com/blog/best-cybersecurity-platforms-for-modern-security-teams|8 Best Cybersecurity Platforms For Security Teams in 2027
+Sekoia|2026-10-20|https://www.sekoia.com/blog/best-soc-platforms-for-modern-security-teams|The 7 Best SOC Platforms For Modern Security Teams in 2027
+Sekoia|2026-10-19|https://www.sekoia.com/blog/a-honeypots-tale-deconstructing-an-attack-on-genai-infrastructure|Sekoia Honeypot Captures an Attack on GenAI Infrastructure
+Sekoia|2026-10-15|https://www.sekoia.com/blog/isoc-when-the-soc-stops-being-a-stack-of-tools|Integrated Security Operations Center (ISOC): What It Means
+Sekoia|2026-10-12|https://www.sekoia.com/blog/with-sekoia-intelligence-we-gave-you-half-the-picture-heres-the-other-half|Introducing Sekoia Digital Risk: Track Identity-Led Breaches
+Sekoia|2026-10-09|https://www.sekoia.com/blog/ai-moves-faster-but-humans-are-setting-the-course|AI And Cybersecurity: An Interview With Cyril Simonnet
+Sekoia|2026-10-07|https://www.sekoia.com/blog/sekoia-is-now-ens-alta-certified-what-it-means-for-security-in-spain|Sekoia Obtains ENS Alta Certification for the Spanish Market
+Sekoia|2026-10-06|https://www.sekoia.com/blog/the-era-of-super-intelligence-is-also-the-era-of-super-intelligent-threats|Super Intelligence: The Rise of Super-Intelligent Threats
+Sekoia|2026-10-01|https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters|Gotta Breach 'Em All! The Journey Of ShinyHunters
+Huntress|2026-12-10|https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet|Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET
+Huntress|2026-12-10|https://www.huntress.com/blog/deepfake-awareness-training-episode-generator|Deepfake Awareness Training | Managed SAT Episode Generator for Employees
+Huntress|2026-12-10|https://www.huntress.com/blog/gta-vi-malware|GTA VI Release Sparks a New Wave of Malware
+Huntress|2026-12-09|https://www.huntress.com/blog/cmmc-change-control|CMMC Change Control: Block Attacks Without Delay | Huntress
+Huntress|2026-12-09|https://www.huntress.com/blog/drupal-webshell-attack|Drupal Webshell Attack Builds a Microsoft 365 Phishing Page
+Huntress|2026-12-09|https://www.huntress.com/blog/deepfake-fraud-statistics|43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress
+Huntress|2026-12-08|https://www.huntress.com/blog/msp-tragic-quadrant-playbook|The MSP Playbook for the Huntress Tragic Quadrant
+Huntress|2026-12-08|https://www.huntress.com/blog/quickbooks-tech-support-scam|QuickBooks Tech Support Scam Hides an Account in QBO
+Huntress|2026-12-07|https://www.huntress.com/blog/detecting-artex-intrusions|ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress
+Huntress|2026-12-04|https://www.huntress.com/blog/huntress-blue-team-resilient-si|Huntress Selected to Help Protect America's Critical Infrastructure
+Huntress|2026-12-04|https://www.huntress.com/blog/clickfix-incident-response|ClickFix Incident Response: A No-Shame Playbook | Huntress
+Huntress|2026-12-03|https://www.huntress.com/blog/operation-broken-ledger|Operation Broken Ledger: Scrambaiters Take on Cybercrime
+Huntress|2026-12-03|https://www.huntress.com/blog/device-code-phishing-m365-registrations|M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations
+Huntress|2026-12-02|https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust|AD RMS Part 3: The Forgery Crosses the Trust
+Huntress|2026-12-01|https://www.huntress.com/blog/what-is-threat-hunting|Threat Hunting: What It Is, How It Works, & Why It Matters
+Huntress|2026-12-01|https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention|Endpoint Attack Prevention with Huntress Managed ESPM
+Huntress|2026-11-25|https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365|Three Attacks, Zero Exploits in Microsoft 365
+Huntress|2026-11-23|https://www.huntress.com/blog/eu-data-hosting|Huntress EU Data Hosting: What Phase 1 Means
+Huntress|2026-11-23|https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure|A Buffet of ClickFix: Lures, Infrastructure & Payloads
+Huntress|2026-11-23|https://www.huntress.com/blog/why-resilience-has-to-come-first|Why Resilience Has to Come First
+Huntress|2026-11-20|https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition|Handling the NIST 800-171 Rev 3 Transition
+Huntress|2026-11-19|https://www.huntress.com/blog/detecting-timeroasting|Detecting Timeroasting the Hard Way
+Huntress|2026-11-19|https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response|RMM Alerts at 2 AM: An MSP and SOC Incident Response Story
+Huntress|2026-11-18|https://www.huntress.com/blog/what-bec-looks-like|What Business Email Compromise (BEC) Looks Like & How to Catch It
+Huntress|2026-11-17|https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365|Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Micr
+Huntress|2026-11-16|https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation|CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Account
+Huntress|2026-11-16|https://www.huntress.com/blog/security-insights-report|New Huntress Security Insights Report & Reporting Center
+Huntress|2026-11-16|https://www.huntress.com/blog/ai-arena-huntress-ctf-2026-retro|The AI Arena: Huntress CTF 2026 Retro
+Huntress|2026-11-14|https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect|Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnec
+Huntress|2026-11-13|https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer|GeoVision Camera Software Abused to Deploy XMRig Cryptominer
+Huntress|2026-11-12|https://www.huntress.com/blog/crafty-microsoft-teams-booking-flow-disguises-device-code-phishing|Crafty Microsoft Teams Booking Flow Disguises Device Code Phishing
+Huntress|2026-11-12|https://www.huntress.com/blog/sckit-worm-rogue-screenconnect|SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds 
+Huntress|2026-11-10|https://www.huntress.com/blog/the-evolving-tradecraft-of-clickfix|Beyond the clipboard: The evolving tradecraft of ClickFix
+Huntress|2026-11-09|https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains|N-able Disables Cloud Services Following Disclosure of "Able2Shell" Exploit Chains
+Huntress|2026-11-09|https://www.huntress.com/blog/ahsaycbs-webshells|Inside an AhsayCBS Intrusion: Hidden Webshells, a CryptoMiner, and a C2 Implant
+Huntress|2026-11-09|https://www.huntress.com/blog/employee-spotlight-sasha-roshan|Sasha Roshan Takes Security Education Beyond the Demo
+Huntress|2026-11-06|https://www.huntress.com/blog/brute-force-sentry|Brute Force Sentry for Managed SIEM | Huntress
+Huntress|2026-11-05|https://www.huntress.com/blog/defense-drill-interventions|Defense Drill Interventions
+Huntress|2026-11-05|https://www.huntress.com/blog/itdr-adversary-infrastructure|Adversary Infrastructure New Huntress ITDR Feature
+Huntress|2026-11-03|https://www.huntress.com/blog/hudu-huntress-integration|Huntress + Hudu Integration: Security Context in Your IT Docs
+Huntress|2026-11-03|https://www.huntress.com/blog/declassified-money-train-episode-four|Gangsters, Money Trails, and Wuffy | Huntress
+Huntress|2026-10-29|https://www.huntress.com/blog/reports-that-siem-is-dead-are-exaggerated|Reports of SIEM's Death Have Been Greatly Exaggerated
+Huntress|2026-10-28|https://www.huntress.com/blog/attackers-turn-mdm-into-remote-access|Managed for Malice: How Attackers Turn MDM into Remote Access
+Huntress|2026-10-27|https://www.huntress.com/blog/camera-management-software-compromise-malware|Camera Management Software Compromise Leads to Malware Deployment
+Huntress|2026-10-26|https://www.huntress.com/blog/connectwise-attack-ai|AI, Scripts, Operator: Inside the ConnectWise Attack
+Huntress|2026-10-26|https://www.huntress.com/blog/introducing-the-huntress-neighborhood-watch-program|Meet the Huntress Neighborhood Watch Program
+Huntress|2026-10-22|https://www.huntress.com/blog/unboxing-phishing-kits|Unboxing Phishing Kits: Huntress Examines 3 Real Kits
+Huntress|2026-10-22|https://www.huntress.com/blog/token-replay-spray|M365 Token Spray and Replay Campaign Compromises Business Email Accounts
+Huntress|2026-10-21|https://www.huntress.com/blog/amazon-clickfix-finger|Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware
+Huntress|2026-10-21|https://www.huntress.com/blog/espm-attack-reduction-clickfix|Attack Reduction in Huntress Managed ESPM: Disrupting ClickFix
+Huntress|2026-10-21|https://www.huntress.com/blog/php2shell-leaked-critical-php-vulnerabilities|Rapid Response: php2shell, Leaked Critical PHP Vulnerabilities (CVE-2026-109618 & CVE-2026
+Huntress|2026-10-20|https://www.huntress.com/blog/managed-itdr-lookback-feature|Introducing ITDR Lookback: Find Out Who Was in Your Microsoft 365 Tenant Before You Were
+Huntress|2026-10-20|https://www.huntress.com/blog/identity-posture-assessment-microsoft-365|Identity Posture Assessment for Microsoft 365 | Managed ISPM
+Huntress|2026-10-16|https://www.huntress.com/blog/vendor-credential-enables-unauthorized-access|ConnectWise (SkyKick) Vendor Credentials Abused in M365 Attacks
+Huntress|2026-10-16|https://www.huntress.com/blog/employee-spotlight-sarah-reddish|Inside the Hunt: Sarah Reddish
+Huntress|2026-10-15|https://www.huntress.com/blog/algapsa-huntress-api-integration|Huntress + AlgaPSA Integration: Built in Days by Nine Minds
+Huntress|2026-10-14|https://www.huntress.com/blog/pulling-back-the-curtain-a-journey-through-the-dark-web|What Does the Dark Web Look Like? Pulling Back the Curtain | Huntress
+Huntress|2026-10-14|https://www.huntress.com/blog/passkeys-raise-the-bar-but-attackers-can-still-get-in|Passkeys Raise the Bar. Here’s Where Attackers Can Still Get In.
+Huntress|2026-10-14|https://www.huntress.com/blog/microsoft-vss-limits-and-best-practices|Microsoft VSS: Still Essential, But Not the Whole Story
+Huntress|2026-10-14|https://www.huntress.com/blog/cybersecurity-frameworks|13 Cybersecurity Frameworks for 2027 and How to Choose What's Best for You
+Huntress|2026-10-14|https://www.huntress.com/blog/manufacturing-cybersecurity-trends|7 Key Manufacturing Cybersecurity Trends for 2027 | Huntress
+Huntress|2026-10-14|https://www.huntress.com/blog/endpoint-security-trends|10 Endpoint Security Trends and Tips for 2027 | Huntress
+Huntress|2026-10-14|https://www.huntress.com/blog/what-is-business-email-compromise-bec|Business Email Compromise (BEC) Attacks: How to Stop Them
+Huntress|2026-10-14|https://www.huntress.com/blog/what-does-the-future-hold-for-todays-cybersecurity-leaders|What Cybersecurity Leaders Must Prioritize in 2027
+Huntress|2026-10-14|https://www.huntress.com/blog/texas-hb-3834-cyber-security-awareness-training-requirements|Texas HB 3834 Cybersecurity & AI Training Requirements
+Huntress|2026-10-13|https://www.huntress.com/blog/fake-watchguard-vpn-credential-phishing|Fake WatchGuard VPN Site Steals Credentials
+Huntress|2026-10-13|https://www.huntress.com/blog/clickfix-bec-tragic-quadrant-doris|ClickFix to BEC in 24 Hours: Tragic Quadrant | Huntress
+Huntress|2026-10-12|https://www.huntress.com/blog/cmmc-level-2-non-negotiable-requirements|CMMC Level 2 Non-Negotiable Requirements Explained | Huntress
+Huntress|2026-10-08|https://www.huntress.com/blog/ahsaycbs-flaws-exploit|Threat Actors Exploit Critical AhsayCBS Flaws to Drop Webshells and XMRig Cryptominer
+Huntress|2026-10-07|https://www.huntress.com/blog/screenconnect-power-bi|Phishing Campaign Abuses Microsoft Power BI to Deploy Rogue RMMs
+Huntress|2026-10-06|https://www.huntress.com/blog/why-smb1001-works-for-small-business|SMB1001: How Huntress Maps to Each Tier
+Huntress|2026-10-06|https://www.huntress.com/blog/mapping-akira-ransomware-attack|Up a Creek Without a Command Line: Mapping an Akira Ransomware Attack
+Huntress|2026-10-05|https://www.huntress.com/blog/fix-for-clickfix|How Huntress Detects and Responds to a ClickFix Attack
+Huntress|2026-10-02|https://www.huntress.com/blog/what-happens-during-a-ransomware-attack|The First 24 Hours: What Happens When Ransomware Lands
+Huntress|2026-10-02|https://www.huntress.com/blog/llm-security-report|Companies Push AI Use But Skip Training and Official Policy
+Huntress|2026-10-01|https://www.huntress.com/blog/security-incident-investigations-partner-view|New Huntress View for Security Incident Investigations
+Huntress|2026-10-01|https://www.huntress.com/blog/huntress-tragic-quadrant-cyber-threats|Huntress Tragic Quadrant: Top Cyber Threats Wrecking Businesses
+Huntress|2026-09-30|https://www.huntress.com/blog/you-can-run-but-you-cant-hide-defender-exclusions|Defender Exclusion Abuse: How Attackers Hide Malware from MDAV
+Huntress|2026-09-30|https://www.huntress.com/blog/parks-recreation-platform-webshell-attack|Determined Attacker Uploads Malicious Webshells to Parks and Rec Management Platform Serve
+Huntress|2026-09-29|https://www.huntress.com/blog/athena-huntress-agentic-soc-analyst|Meet Athena: Huntress' Agentic SOC Analyst
+Huntress|2026-09-28|https://www.huntress.com/blog/chatgpt-custom-gpts-clickfix-rat|Attackers Abuse ChatGPT Custom GPTs to Deliver RAT via ClickFix
+Huntress|2026-09-28|https://www.huntress.com/blog/privilege-hygiene-least-privilege-best-practices|Privilege Hygiene: Least Privilege Best Practices Guide
+Check Point Research|2026-12-10|https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/|Zero Trust Is Not Enough for AI Security: How Agents Fail Together
+Check Point Research|2026-12-09|https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/|Caspian Raven Targets Energy and Defense Across the Caucasus
+Check Point Research|2026-12-07|https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/|7th December– Threat Intelligence Report
+Check Point Research|2026-12-04|https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/|Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players
+Check Point Research|2026-11-30|https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/|30th November – Threat Intelligence Report
+Check Point Research|2026-11-24|https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/|Volant Manticore: Flying Under the Radar
+Check Point Research|2026-11-23|https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/|23rd November – Threat Intelligence Report
+Check Point Research|2026-11-19|https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/|30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerabl
+Check Point Research|2026-11-17|https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/|The State of Ransomware Q3 2026
+Check Point Research|2026-11-16|https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/|16th November – Threat Intelligence Report
+Check Point Research|2026-11-12|https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/|PHP2Shell Exploitation on Check Point Gateway
+Check Point Research|2026-11-10|https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/|Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe
+Check Point Research|2026-11-09|https://research.checkpoint.com/2026/9th-november-threat-intelligence-report/|9th November – Threat Intelligence Report
+Check Point Research|2026-11-05|https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/|Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns
+Check Point Research|2026-11-05|https://research.checkpoint.com/2026/chatgpt-lockdown-mode-bypass-phishing-malware-delivery-and-silent-data-exfiltration/|ChatGPT Lockdown Mode Bypass: Phishing, Malware Delivery, and Silent Data Exfiltration
+SentinelOne Labs|2026-12-02|https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/|LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute
+SentinelOne Labs|2026-11-30|https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/|Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering
+SentinelOne Labs|2026-11-18|https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/|LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the
+SentinelOne Labs|2026-11-12|https://www.sentinelone.com/labs/labscon26-replay-let-s-get-physical-why-cybersecurity-needs-hardware-based-security-to-survive-ai/|LABScon26 Replay | Let’s Get Physical: Why Cybersecurity Needs Hardware-Based Security to 
+SentinelOne Labs|2026-11-04|https://www.sentinelone.com/labs/verifiedida-making-llm-driven-reverse-engineering-inspectable-continuable-and-reusable/|VerifiedIDA | Making LLM-Driven Reverse Engineering Inspectable, Continuable and Reusable
+SentinelOne Labs|2026-11-03|https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/|Defrost and Disrupt | An Assessment of Europe’s Refrigeration Attacks
+SentinelOne Labs|2026-10-28|https://www.sentinelone.com/labs/labscon26-replay-keynote-a-sober-analysis-of-ai-impact/|LABScon26 Replay | Keynote: A Sober Analysis of AI Impact
+Socket|2026-12-10|https://socket.dev/blog/changelog-ai-agents?utm_medium=feed|Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents
+Socket|2026-12-10|https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed|Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs
+Socket|2026-12-09|https://socket.dev/blog/npm-batch-approval?utm_medium=feed|npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits
+Socket|2026-12-07|https://socket.dev/blog/github-mops-stealer?utm_medium=feed|Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads
+Socket|2026-12-07|https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed|NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays
+Socket|2026-12-04|https://socket.dev/blog/automated-remediation-prs?utm_medium=feed|Socket Zero Introduces Automated Remediation PRs
+Socket|2026-12-03|https://socket.dev/blog/zero?utm_medium=feed|Introducing Socket Zero: Automated Vulnerability Remediation at Scale
+Socket|2026-12-02|https://socket.dev/blog/new-alerts-ui-and-alert-management?utm_medium=feed|New Alerts UI, Repository Monitoring, and Alert Management Features
+Socket|2026-12-01|https://socket.dev/blog/socket-firewall-editor-extensions?utm_medium=feed|Socket Firewall Protection for VS Code and Open VSX Extensions Is Now Generally Available
+Socket|2026-11-30|https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed|Introducing Function-Level Reachability for Rust
+Aikido|2026-12-10|https://www.aikido.dev/blog/intruder-alternatives|Top Intruder alternatives for continuous vulnerability monitoring
+Aikido|2026-12-10|https://www.aikido.dev/blog/pr-checks-for-ai-generated-code|What checks your pull request must do when agents write the code
+Aikido|2026-12-09|https://www.aikido.dev/blog/top-cobalt-alternatives-penetration-testing|Top Cobalt alternatives for pentesting (PTaaS) in 2026
+Aikido|2026-12-09|https://www.aikido.dev/blog/check-point-alternatives|Top Check Point alternatives for cloud and network security
+Aikido|2026-12-09|https://www.aikido.dev/blog/hcp-terraform-unauthorized-access|HashiCorp suspends HCP Terraform after finding unauthorized access
+Aikido|2026-12-09|https://www.aikido.dev/blog/nemesiis|NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it (CVE-2026-1427
+Aikido|2026-12-08|https://www.aikido.dev/blog/top-software-security-tools-for-telecom|Top software security tools for telecom companies
+Aikido|2026-12-08|https://www.aikido.dev/blog/top-software-security-tools-for-saas|Top software security tools for SaaS companies
+Aikido|2026-12-07|https://www.aikido.dev/blog/top-open-source-ai-pentesting-tools|Top 6 open source AI pentesting tools in 2026
+Aikido|2026-12-07|https://www.aikido.dev/blog/top-ai-pentesting-tools-for-mobile-applications|Top 6 AI pentesting tools for mobile applications
+Aikido|2026-12-07|https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk|Stolen HashiCorp release keys put Terraform and Vault users at risk
+Aikido|2026-12-05|https://www.aikido.dev/blog/transitive-dependencies|What are transitive dependencies and how do you secure them?
+Aikido|2026-12-04|https://www.aikido.dev/blog/top-software-security-tools-for-fintech|Top software security tools for fintech and payments
+Aikido|2026-12-03|https://www.aikido.dev/blog/top-software-security-tools-for-healthcare|Top software security tools for healthcare in 2026
+Aikido|2026-12-03|https://www.aikido.dev/blog/funding-series-c|We just raised our $370M Series C
+Aikido|2026-12-03|https://www.aikido.dev/blog/nsa-post-quantum-cryptography-advisory|NSA and Cloudflare's CEO urge post-quantum migration, and what we know
+Aikido|2026-12-01|https://www.aikido.dev/blog/wordpress-stored-xss-deep-review|Aikido Deep Review caught an XSS in WordPress only 10 minutes after it was committed
+Aikido|2026-12-01|https://www.aikido.dev/blog/top-ai-pentesting-tools-for-web-applications|Top AI pentesting tools for web applications in 2026
+Aikido|2026-11-27|https://www.aikido.dev/blog/prepare-for-ai-cryptography-break-rsa|Preparing for the future AI cryptography break
+Aikido|2026-11-27|https://www.aikido.dev/blog/aikido-vs-artex|What we learned from benchmarking ARTEX internally
+Aikido|2026-11-25|https://www.aikido.dev/blog/vulnerability-response-readiness|Response readiness starts before the next 2shell appears
+Aikido|2026-11-25|https://www.aikido.dev/blog/deep-review-secure-every-commit|Deep Review: secure every commit
+Aikido|2026-11-24|https://www.aikido.dev/blog/continuous-automated-red-teaming|What is continuous automated red teaming?
+Aikido|2026-11-24|https://www.aikido.dev/blog/hugging-face-phishing-pages|Attackers use Hugging Face’s AI to make phishing pages
+Aikido|2026-11-24|https://www.aikido.dev/blog/artex-ai-pentesting-defenders|What the ARTEX attacks tell defenders about AI pentesting
+Aikido|2026-11-23|https://www.aikido.dev/blog/hardened-container-images-stigs-fips-fedramp|Hardened container images: STIGs, FIPS and FedRAMP explained
+Aikido|2026-11-19|https://www.aikido.dev/blog/ai-incidents-root-causes-patterns|AI incidents of 2026: Rogue agents, stolen keys, and other familiar stories
+Aikido|2026-11-19|https://www.aikido.dev/blog/aikido-launches-agentic-pentesting-for-ios-apps|Aikido launches agentic pentesting for iOS apps
+Aikido|2026-11-19|https://www.aikido.dev/blog/ruby2shell|Ruby2Shell: critical Ruby RCE, affected versions and how to fix it (CVE-2026-132825)
+Aikido|2026-11-18|https://www.aikido.dev/blog/php-security-release-19-november-2026-cve-2026-115560|PHP critical security release, 19 November (CVE-2026-129289, CVE-2026-115560)
+Aikido|2026-11-18|https://www.aikido.dev/blog/deep-review-finds-java4shell-in-pr|Aikido's Deep Review finds Java4Shell in the PR that introduced it
+Aikido|2026-11-18|https://www.aikido.dev/blog/nginx2root-critical-nginx-rce-vulnerabilities|nginx2root: Critical nginx vulnerabilities, including one RCE [CVE-2026-123007, CVE-2026-1
+Aikido|2026-11-17|https://www.aikido.dev/blog/java-17-rce-vulnerability-cve-2026-114938|Java4Shell: RCE flaw in OpenJDK's Base64 decoder, with affected versions and fix (CVE-2026
+Aikido|2026-11-17|https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes|Two malicious agent-framework releases hit PyPI in 33 minutes
+Aikido|2026-11-13|https://www.aikido.dev/blog/upwind-security-alternatives|Top 8 Upwind Security alternatives for code and cloud security
+Aikido|2026-11-13|https://www.aikido.dev/blog/top-qualys-alternatives|Top 9 Qualys alternatives for infrastructure and application security
+Aikido|2026-11-13|https://www.aikido.dev/blog/cve-2026-119618-apache-http-server-rce|Critical Apache HTTP Server vulnerability can allow remote code execution (CVE-2026-119618
+Aikido|2026-11-12|https://www.aikido.dev/blog/top-network-infrastructure-pentesting-tools|Top AI network and infrastructure pentesting tools in 2026
+Aikido|2026-11-12|https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories|wfx-loot campaign pushes CI secret stealer to tens of thousands of repositories
+Aikido|2026-11-05|https://www.aikido.dev/blog/gem-list-runs-someone-elses-code|Even gem list can run someone else's code
+Aikido|2026-11-05|https://www.aikido.dev/blog/leaked-api-key-revoke-it-immediately|Deleting a leaked key from your repo doesn't protect you
+Aikido|2026-11-04|https://www.aikido.dev/blog/cybersecurity-surviving-vulnerabilities-malware-best-practices|Surviving cybersecurity until the end of 2026
+Aikido|2026-11-02|https://www.aikido.dev/blog/linux-kernel-tcp-rce-vulnerability-cve-2026-98432|Critical Linux kernel TCP vulnerability can allow remote code execution (CVE-2026-98432)
+Aikido|2026-10-30|https://www.aikido.dev/blog/ai-agent-security-in-kubernetes-prompt-injection|AI agent security in Kubernetes: Why prompt injection isn't the right term
+Aikido|2026-10-30|https://www.aikido.dev/blog/binance-hack-developer-laptop|Binance hack: how a compromised developer laptop can lead to a $6.3 billion breach
+Aikido|2026-10-29|https://www.aikido.dev/blog/what-are-shell-vulnerabilities|What are shell vulnerabilities? PHP2Shell, Node2Shell (HTTP2Shell), React2Shell and Log4Sh
+Aikido|2026-10-29|https://www.aikido.dev/blog/php2shell-day-after-tomorrow|The day after tomorrow: After PHP2Shell, it gets worse, then defenders win
+Aikido|2026-10-29|https://www.aikido.dev/blog/ghost-php2shell-coordinated-disclosure-faster|Ghost in the PHP2Shell: Why coordinated disclosure and patching will start moving faster
+Aikido|2026-10-28|https://www.aikido.dev/blog/aikido-launches-external-network-pentesting|Aikido launches external network pentesting
+Aikido|2026-10-26|https://www.aikido.dev/blog/how-to-patch-php2shell-with-free-aikido-images|How to patch PHP2Shell with free Aikido Images
+Aikido|2026-10-24|https://www.aikido.dev/blog/ai-pentesting-existing-security-stack|Adding Aikido AI pentesting to your existing security stack
+Aikido|2026-10-23|https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497|Node2Shell evolves to HTTP2Shell. Brotli flaw (CVE-2026-111497) blast radius affects many 
+Aikido|2026-10-22|https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497|Node2Shell: Node.js Brotli vulnerability allows remote code execution (CVE-2026-111497)
+Aikido|2026-10-22|https://www.aikido.dev/blog/emudhra-ca-compromise|eMudhra CA compromise: eight private keys, and one of them is 4 - CVE-2026-111943
+Aikido|2026-10-21|https://www.aikido.dev/blog/software-supply-chain-security-best-practices|How to prevent supply chain attacks
+Aikido|2026-10-21|https://www.aikido.dev/blog/litellm-compromised-infostealer-rat|LiteLLM compromised again: infostealer and RAT found in version 1.107.0
+Aikido|2026-10-21|https://www.aikido.dev/blog/critical-vulnerabilities-in-php-php2shell|PHP2Shell: Critical PHP vulnerabilities, affected versions and fixes | CVE-2026-109618 and
+Aikido|2026-10-20|https://www.aikido.dev/blog/best-email-security-software-platforms|The 10 best email security software platforms in 2026
+Aikido|2026-10-20|https://www.aikido.dev/blog/best-phishing-simulation-tools|The 9 best phishing simulation tools in 2026
+Aikido|2026-10-20|https://www.aikido.dev/blog/knowbe4-alternatives|The 9 best KnowBe4 alternatives in 2026
+Aikido|2026-10-20|https://www.aikido.dev/blog/security-awareness-training-platforms|The 8 best security awareness training platforms in 2026
+Aikido|2026-10-20|https://www.aikido.dev/blog/mimecast-alternatives|The 8 best Mimecast alternatives in 2026
+Aikido|2026-10-20|https://www.aikido.dev/blog/noon-workforce-security|Aikido launches Noon: workforce security for every employee
+Aikido|2026-10-19|https://www.aikido.dev/blog/drata-and-aikido-audit-ready-pentesting-built-into-your-compliance-workflow|Drata and Aikido: audit-ready pentesting, built into your compliance workflow
+Aikido|2026-10-19|https://www.aikido.dev/blog/more-pentesting-same-budget-ai|Yearly pentests can’t keep up. Test more on the same budget
+Aikido|2026-10-17|https://www.aikido.dev/blog/cve-reachable-vs-exploitable|Your CVE is reachable. But is it exploitable?
+Aikido|2026-10-16|https://www.aikido.dev/blog/escape-tech-alternatives|Top Escape.tech alternatives for offensive security in 2026
+Aikido|2026-10-16|https://www.aikido.dev/blog/horizon-alternatives|Top Horizon3 alternatives in 2026
+Aikido|2026-10-12|https://www.aikido.dev/blog/aikido-security-is-now-crest-accredited|Aikido Security is now CREST accredited
+Aikido|2026-10-09|https://www.aikido.dev/blog/vulnerability-remediation|What is vulnerability remediation?
+Aikido|2026-10-09|https://www.aikido.dev/blog/top-developer-security-platforms-enterprise|Top 6 developer security tools for enterprise teams in 2026
+Aikido|2026-10-08|https://www.aikido.dev/blog/top-fedramp-security-compliance-tools|Top FedRAMP-compliant security tools in 2026
+Aikido|2026-10-08|https://www.aikido.dev/blog/tensorlake-npm-package-compromised|tensorlake NPM package compromised with Shai Hulud worm
+Aikido|2026-10-07|https://www.aikido.dev/blog/soc-2-compliance-type-1-and-type-2|How Aikido helps you meet SOC 2 Type 1 and Type 2
+Aikido|2026-10-06|https://www.aikido.dev/blog/aikido-fedramp-moderate-authorization|Aikido Security achieves FedRAMP Moderate authorization
+Aikido|2026-10-02|https://www.aikido.dev/blog/top-vulnerability-remediation-tools|Top vulnerability remediation tools in 2026
+Aikido|2026-10-01|https://www.aikido.dev/blog/top-threat-intelligence-feeds|Top threat intelligence feeds in 2026
+Aikido|2026-10-01|https://www.aikido.dev/blog/top-endpoint-security-tools|Top endpoint security tools for developers in 2026
+Aikido|2026-09-28|https://www.aikido.dev/blog/aikido-openjs-ssp-node-security|Aikido funds Node.js security
+Elastic Security Labs|2026-12-10|https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis|Beyond the exploit: Hunting NemesIIS post-exploitation in the wild
+Elastic Security Labs|2026-12-10|https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell|PHANTOMPULSE revisited: a new resolver and persistent PowerShell
+Elastic Security Labs|2026-12-09|https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection|When the web shell never lands: Detecting NemesIIS and iis2bleed
+Elastic Security Labs|2026-12-08|https://www.elastic.co/security-labs/blog/machine-learning-threat-detection|Machine learning threat detection in Elastic Security
+Elastic Security Labs|2026-12-07|https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd|30 new rules for GitHub attacks that start with a stolen identity
+Elastic Security Labs|2026-12-04|https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval|Four AWS containment workflows that run on one analyst approval
+Elastic Security Labs|2026-12-03|https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases|How Elastic’s SOC decided to let AI close 12% of cases on its own
+Elastic Security Labs|2026-11-23|https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights|Press play on Elastic Security 9.6, banger after banger
+Elastic Security Labs|2026-11-23|https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers|AlertZero in Elastic Security: Every alert answered. Every decision yours
+Elastic Security Labs|2026-11-23|https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp|Elastic ships 143 detection rules for AI agents and LLM platforms
+Elastic Security Labs|2026-11-23|https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents|Thinking fast about prompt injection: New System 1 models in Elastic
+Elastic Security Labs|2026-11-20|https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage|Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security
+Elastic Security Labs|2026-11-19|https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder|From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder
+Elastic Security Labs|2026-11-13|https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex|Inside the loop: Five AI attack frameworks that never ask permission
+Elastic Security Labs|2026-11-04|https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models|Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior
+Elastic Security Labs|2026-11-04|https://www.elastic.co/security-labs/reports/threats-etc-report-november-2026-trouble-with-trust|When trust becomes the payload: Inside the threats, etc quarterly report
+Elastic Security Labs|2026-10-26|https://www.elastic.co/security-labs/blog/windows-endpoint-security-platform-wesp|Kernel eviction notice: What wesp.sys reveals about the Windows Endpoint Security Platform
+Elastic Security Labs|2026-10-23|https://www.elastic.co/security-labs/threat-command/command-injection-zimbra-cve-2026-73570|How CVE-2026-73570 turns a Zimbra log file into remote code execution
+Elastic Security Labs|2026-10-20|https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection|php2shell: Assessing Elastic detection coverage relevant to CVE-2026-109618 and CVE-2026-1
+Elastic Security Labs|2026-10-07|https://www.elastic.co/security-labs/blog/ai-soc-automation-alertzero|Introducing AlertZero: Inbox zero for your alert queue
+Elastic Security Labs|2026-10-05|https://www.elastic.co/security-labs/blog/elastic-siem-detection-rule-tags|Behind the tags: How Elastic SIEM grades 1,781 detection rules on noise, speed, and threat
+Elastic Security Labs|2026-09-29|https://www.elastic.co/security-labs/blog/linux-endpoint-management-elastic-workflows|No MDM for Linux? A 68-line Elastic workflow keeps every endpoint's config current
+Elastic Security Labs|2026-09-28|https://www.elastic.co/security-labs/blog/phishing-incident-response-sublime-security|Quarantined isn't contained: Agentic phishing response with Elastic and Sublime
+Step Security|2026-12-10|https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised|zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windo
+Step Security|2026-12-10|https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline|Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, L
+Step Security|2026-12-10|https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage|HCP Terraform Unauthorized Access: Find and Block HashiCorp Cloud Usage in CI/CD and on De
+Step Security|2026-12-08|https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines|Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines
+Step Security|2026-12-08|https://www.stepsecurity.io/blog/harden-runner-monitors-github-agentic-workflows|Harden-Runner Now Monitors GitHub Agentic Workflows: See What Your AI Agents Actually Do
+Step Security|2026-12-07|https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines|Introducing On-Device Firewall: Block Public Registries and Malicious Domains on Developer
+Step Security|2026-12-07|https://www.stepsecurity.io/blog/pipedream-security-incident|Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full P
+Step Security|2026-12-02|https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis|TrojanPony: What 500 Surviving Fake Skill Forks Show
+Step Security|2026-12-02|https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path|From Developer Access to Production: The GitHub Attack Path
+Step Security|2026-12-02|https://www.stepsecurity.io/blog/fail2install-cve-2026-132165|Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and R
+Step Security|2026-11-25|https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce|nginx2root (CVE-2026-123007): HTTP/2 Flaw Lets Attackers Run Code on Unpatched nginx Serve
+Step Security|2026-11-21|https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a|Protecting where software gets built: StepSecurity’s $20 million Series A
+Step Security|2026-11-18|https://www.stepsecurity.io/blog/introducing-the-stepsecurity-secure-registry-community-tier-integrated-with-harden-runner|Introducing the StepSecurity Secure Registry Community Tier, Integrated with Harden-Runner
+Step Security|2026-11-18|https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised|Microsoft agent-framework PyPI Package Compromised
+Step Security|2026-11-18|https://www.stepsecurity.io/blog/harden-runner-brings-runtime-security-inside-kata-and-nitro-runner-pods|Harden-Runner Brings Runtime Security Inside Kata and Nitro Runner Pods
+Step Security|2026-11-18|https://www.stepsecurity.io/blog/new-stepsecurity-control-audit-github-fork-pr-workflow-approval-policies|New StepSecurity Control: Audit GitHub Fork PR Workflow Approval Policies
+Step Security|2026-11-16|https://www.stepsecurity.io/blog/artex-ai-pentesting-tool-attackers-leaked-secrets|ARTEX: Attackers Adopted This AI Pentesting Tool in Three Months. Leaked Secrets Are Its F
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/cve-2026-126187-react-flight-rce|CVE-2026-126187: React Server Components Flaw Lets Attackers Execute Code Through Smuggled
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/github-package-firewall-vs-stepsecurity-secure-registry-protection-beyond-npm|GitHub Package Firewall vs. StepSecurity Secure Registry: Protection beyond npm
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/railway-security-incident-cicd-runtime-security|Railway’s Security Incident: Why CI/CD Needs Runtime Security
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/ethersphere-bee-js-13-3-0-compromise|@ethersphere/bee-js 13.3.0 Compromised
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/cve-2026-123158-sshhole-openssh-musl-password-bypass|CVE-2026-123158 (*sshole): OpenSSH Password Authentication Bypass on Alpine Linux
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/cve-2026-109518-apt-package-swap-root|CVE-2026-109518: apt Flaw Lets Attackers Swap Packages After Verification and Run Code as 
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/malicious-files-find-what-supply-chain-attacks-leave-behind-in-your-github-repositories-and-on-developer-machines|Malicious Files: Find What Supply Chain Attacks Leave Behind in Your GitHub Repositories a
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/binance-hack-developer-machine-security|Binance’s $6.34 Billion Hack: Developer Machines, AI Tooling, and Wallet Signing
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/claude-code-extension-trojanized|Trojanized Claude Code Extension Delivered Persistent SSH Backdoor to Developer Machines
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/github-actions-native-egress-firewall-vs-harden-runner-five-differences-that-matter|GitHub Actions Native Egress Firewall vs. Harden-Runner: Five Differences That Matter
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/stepsecurity-now-inventories-ai-agent-plugins-in-your-github-repositories-and-on-developer-machines|StepSecurity Now Inventories AI Agent Plugins in Your GitHub Repositories and on Developer
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/ovhcloud-cli-github-release-swap-glassworm|OVHcloud CLI Compromised via GitHub Release Swap: Detonating the Real GlassWorm Loader and
+Step Security|2026-11-15|https://www.stepsecurity.io/blog/emudhra-emsign-ca-compromise-python-pip-ci-cd-update|eMudhra / emSign CA Compromise: What Python, pip, and CI/CD Users Need to Update
+Step Security|2026-10-20|https://www.stepsecurity.io/blog/opencode-security-breach|OpenCode Security Breach: Distillation Attack Hit Console Users With Linked AI Providers. 
+Step Security|2026-10-20|https://www.stepsecurity.io/blog/stepsecurity-now-inventories-ai-agent-skills-in-your-github-repositories-and-on-developer-machines|StepSecurity Now Inventories AI Agent Skills in Your GitHub Repositories and on Developer 
+Step Security|2026-10-20|https://www.stepsecurity.io/blog/tensorlake-npm-compromised-hostage-token-worm|Tensorlake npm Package Compromised: A Worm With a Hostage Token That Wipes Your Machine If
+Step Security|2026-10-20|https://www.stepsecurity.io/blog/subql-ecosystem-compromised|SubQuery Ecosystem Compromise: Hidden Credential Theft and Backdoors
+Step Security|2026-10-09|https://www.stepsecurity.io/blog/ghostaction-returns|GhostAction Returns: Malicious “Security Audit” Workflows Now Mine Credentials from Entire
+Step Security|2026-09-30|https://www.stepsecurity.io/blog/sckit-supply-chain-worm-hits-memtensor-npm-pypi-scopes|Sckit Supply Chain Worm Hits MemTensor npm & PyPi scopes
+ISC SANS|2026-12-11|https://isc.sans.edu/diary/rss/33606|ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (F
+ISC SANS|2026-12-11|https://isc.sans.edu/diary/rss/33604|The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)
+ISC SANS|2026-12-11|https://isc.sans.edu/diary/rss/33602|NemesiIIS Malware Upload, (Thu, Dec 10th)
+ISC SANS|2026-12-10|https://isc.sans.edu/diary/rss/33600|NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)
+ISC SANS|2026-12-10|https://isc.sans.edu/diary/rss/33598|ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, 
+ISC SANS|2026-12-09|https://isc.sans.edu/diary/rss/33592|NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
+ISC SANS|2026-12-09|https://isc.sans.edu/diary/rss/33594|Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)
+ISC SANS|2026-12-09|https://isc.sans.edu/diary/rss/33590|ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, 
+ISC SANS|2026-12-08|https://isc.sans.edu/diary/rss/33588|Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)
+ISC SANS|2026-12-08|https://isc.sans.edu/diary/rss/33586|ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (T
+NVISO Labs|2026-12-09|https://blog.nviso.eu/2026/12/09/the-nsas-advisory-and-what-it-means-for-pqc-migration-and-european-digital-sovereignty/|The NSA’s Advisory and What It Means for PQC Migration and European Digital Sovereignty
+NVISO Labs|2026-11-23|https://blog.nviso.eu/2026/11/23/https-blog-nviso-eu-2026-11-20-artex-fog0003-zqagent-backdoor-de/|ARTEX führt zu einer dauerhaften ZQAgent-Backdoor
+NVISO Labs|2026-11-17|https://blog.nviso.eu/2026/11/17/reducing-microsoft-sentinel-costs-without-compromising-detection-part-3-the-dns-quest/|Reducing Microsoft Sentinel Costs Without Compromising Detection – Part 3: The DNS Quest
+NVISO Labs|2026-11-12|https://blog.nviso.eu/2026/11/12/breaking-the-semantic-cache-a-litellm-case-study-cve-2026-89032/|Breaking the Semantic Cache: A LiteLLM Case Study (CVE-2026-89032)
+NVISO Labs|2026-11-04|https://blog.nviso.eu/2026/11/04/detection-engineering-implementing-detection-as-code-in-an-existing-environment-part-2-execution/|Detection Engineering: Implementing Detection-as-Code in an Existing Environment: Part 2 –
+NVISO Labs|2026-10-30|https://blog.nviso.eu/2026/10/30/detection-engineering-implementing-detection-as-code-in-an-existing-environment-part-1-introduction-and-concept/|Detection Engineering: Implementing Detection-as-Code in an Existing Environment: Part 1 –
+NVISO Labs|2026-10-20|https://blog.nviso.eu/2026/10/20/verborgene-tastenanschlage-forensische-analyse-eines-digispark-hid-gerats/|Verborgene Tastenanschläge: Forensische Analyse eines Digispark HID-Geräts

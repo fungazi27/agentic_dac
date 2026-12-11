@@ -1,0 +1,256 @@
+{
+ "id": "85687e72b8",
+ "source": "Securelist",
+ "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+ "title": "PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet",
+ "article_date": "2026-12-03",
+ "has_iocs": true,
+ "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)",
+ "iocs": [
+  {
+   "value": "05f52c204d17e8e77c49307b20ed51f0",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "1bfe2b9493128574907a8279256a8bcc",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "24425b8093a62f0dd6146433c1512da8",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "3fc2e5595db5fd940064055400ba0b89",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "43f77c670bd24663463f169a533d749c",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "49d010bce681df8d560184e5aaa3cfe2",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "6001829a128fe264b4403138700c11a8",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "6a63d036581e091260e959f2821a7baf",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "8ebef026edb03188c032074521584f67",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "9466aa6a33ee07d0b3cb4189d439a3ca",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "a435b2a7b224fa96a614a12350200d59",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "a73f0fa21e7f895d6182aaa0290d889e",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "c12f657efa3fa47e43e2b313a4e28d27",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "ced9a1d9f49704d4fbc9a3b03d8610a1",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "d7078d00009d85cc42aa367635d4ddc4",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "e2a4fa22e28b65aa5abcaf6ddcb10623",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "implant or tool",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "5.39.253.206",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "107.148.37.48",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "176.32.39.195",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "45.89.229.19",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "82.25.35.104",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "38.180.38.218",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2 or tunnel server",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "top.argshipgis.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "EAGERBEE C2",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "top.glongtim.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  },
+  {
+   "value": "seat.glongtim.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "article_date": "2026-12-03",
+   "role": "C2",
+   "actor_or_campaign": "PhantomNet backdoor (links to EAGERBEE, ShadowRelay)"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "x.bb",
+   "reason": "part of an AES key string"
+  },
+  {
+   "value": "backgrounddesktop.cc",
+   "reason": "source file name"
+  },
+  {
+   "value": "mscoree.cab",
+   "reason": "file name"
+  },
+  {
+   "value": "kaspersky.com",
+   "reason": "vendor contact"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

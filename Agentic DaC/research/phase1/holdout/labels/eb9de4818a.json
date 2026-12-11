@@ -1,0 +1,200 @@
+{
+ "id": "eb9de4818a",
+ "source": "Securelist",
+ "url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+ "title": "The Retadup USB worm is back to spread CoffeeLoader",
+ "article_date": "2026-11-16",
+ "has_iocs": true,
+ "actor_or_campaign": "Retadup worm spreading CoffeeLoader",
+ "iocs": [
+  {
+   "value": "alphanoob.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "newblackage.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "newminersage.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "radnewage.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "minernewage.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "rad2016.publicvm.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "radpal.publicvm.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "roro2016.linkpc.net",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "noobminer.newblackage.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "Retadup C2 host seen in traffic",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "internet-speed-check.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader C2",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "api.internet-speed-check.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader C2 host seen in traffic",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "rurjfvn.rs",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "hosts CoffeeLoader files",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "2272dde17925d6179bea6fcf4d543d20",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader DLL",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "dce55eec553f6af16ba6481eaacb8638",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader DLL",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "449c9e8bc6eb308aa3c46c88959e1a4f",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader DLL",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "58886d45a0c5e802a5d0a7545c36112d",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader NSIS installer",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  },
+  {
+   "value": "cca710c5455c1fe2732771afbac16a09",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+   "article_date": "2026-11-16",
+   "role": "CoffeeLoader NSIS installer",
+   "actor_or_campaign": "Retadup worm spreading CoffeeLoader"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "00000000000000000000000000000000",
+   "reason": "placeholder md5 parameter in a request"
+  },
+  {
+   "value": "d7785198d9341310978e4cedc7bdb735",
+   "reason": "x-content-md5 response header; the article does not present it as a file IoC"
+  },
+  {
+   "value": "a21251838432306f2cd2540593656b9e",
+   "reason": "encryption key"
+  },
+  {
+   "value": "2026f751079659cf71c7ba64b345c12a",
+   "reason": "encryption key"
+  },
+  {
+   "value": "fd0c7ee872277f33e3335530299b836a",
+   "reason": "bot ID in a URL path"
+  },
+  {
+   "value": "62327438664878386332786c5a5841744e6a41774d4441774c584e735a575677",
+   "reason": "hex-encoded command data"
+  },
+  {
+   "value": "1.6.4.0",
+   "reason": "WinHttp version number"
+  },
+  {
+   "value": "a.nel.cloudflare.com",
+   "reason": "Cloudflare reporting endpoint"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

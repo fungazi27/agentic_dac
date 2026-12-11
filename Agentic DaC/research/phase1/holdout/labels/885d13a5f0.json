@@ -1,0 +1,13 @@
+{
+ "id": "885d13a5f0",
+ "source": "Securelist",
+ "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+ "title": "Vulnerability landscape in Q3 2026",
+ "article_date": "2026-12-01",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

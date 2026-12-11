@@ -18,3 +18,12 @@ onrender.com
 glitch.me
 duckdns.org
 no-ip.com
+# Dynamic DNS providers not in the Public Suffix List
+publicvm.com
+linkpc.net
+ddns.net
+hopto.org
+zapto.org
+servehttp.com
+no-ip.org
+dynu.net

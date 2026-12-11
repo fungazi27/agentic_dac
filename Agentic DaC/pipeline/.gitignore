@@ -1,5 +1,8 @@
-# Local run data: ledger, cleaned article text (other sites' content), downloaded lists
+# Local run data: ledger, cleaned article text (other sites' content), downloaded lists, run results
 case1/data/case1.db
 case1/data/text/
 case1/data/popular_domains.txt
 __pycache__/
+.venv/
+case1/results/
+case1/data/public_suffix_private.txt
