@@ -44,7 +44,7 @@ ALLOW = _load_list("allowlist_domains.txt")
 POPULAR = _load_list("popular_domains.txt", required=False)
 # Shared services where a subdomain belongs to one user (tunnels, hosting):
 # the bare domain is dropped, an attacker's own subdomain is kept.
-SHARED = _load_list("shared_services.txt")
+SHARED = _load_list("shared_services.txt") | _load_list("public_suffix_private.txt", required=False)
 ALLOW_NETS = [ipaddress.ip_network(n) for n in _load_list("allowlist_ips.txt")]
 
 # Real TLDs that are also file extensions or code words. Values ending in one
@@ -70,16 +70,20 @@ LABEL = r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?"
 DOMAIN_RX = re.compile(
     rf"(?<![\w@.\-\]])(?<!(?<!/)/)(?:{LABEL}{SEP})+[a-z]{{2,24}}(?![\w-]|{SEP}[a-z0-9])", re.I)
 
-HASH_NAME = re.compile(r"sha-?256|sha-?1\b|\bmd5|\bhash|\bimphash|\bsample", re.I)
+HASH_NAME = re.compile(r"sha-?256|sha-?1\b|\bmd5|\bhash|\bsample", re.I)
 NOT_FILE_HASH = re.compile(
     r"commit|\bblob\b|\btree\b|\bgit\b|\brevision|\brev\b|(?:\b|_)keys?\b|\bhmac|\bxor\b|\bmask|\baes\b|"
     r"\bsecret|\bdigest|\bdocker|\bimage\b|fingerprint|\bspki\b|\bsalt\b|\biv\b|\bnonce|\btoken\b|"
-    r"\buuid|\bguid|fromhex|\bconstant|\btxt record", re.I)
+    r"\buuid|\bguid|fromhex|\bconstant|\btxt record|import hash|\bimphash|\bapi[- ]key|\bcampaign id|\bpassword", re.I)
+# Values the article itself marks as harmless.
+BENIGN = re.compile(r"\((?:benign|clean|legitimate|known[- ]good)\)|\bbenign\b", re.I)
+# PE section table row: ".text   223,232   <sha256>" or "+ 0x14e400  6,861,135  <sha256>" (overlay).
+SECTION_ROW = re.compile(r"^\s*(?:\.\w+|_\w+|\+\s*0x[0-9a-f]+)\s+[\d,]+\s+$", re.I)
 SEARCH_CMD = re.compile(r"^\s*(?:\$\s*)?(?:grep|egrep|rg|findstr|select-string)\b", re.I)
 VERSION_BEFORE = re.compile(r"(?:[≤≥<>~=vV]\s?|\bversions?\s+|\bver\.?\s*|\d+\.\d+(?:\.\d+)*\s*[–-]\s*)$")
-RANGE_NEAR = re.compile(rf"^\s*(?:[–-]|to)\s*(?:{OCTET}{SEP}){{3}}{OCTET}")
+RANGE_NEAR = re.compile(rf"^[ \t]*(?:[–-]|to)[ \t]*(?:{OCTET}{SEP}){{3}}{OCTET}")
 RANGE_BEFORE = re.compile(
-    rf"(?:{OCTET}{SEP}){{3}}{OCTET}\s*(?:[–-]|to)\s*$|[\"'](?:lte?|gte?|from|to|start|end)[\"']\s*:\s*[\"']?$", re.I)
+    rf"(?:{OCTET}{SEP}){{3}}{OCTET}[ \t]*(?:[–-]|to)[ \t]*$|[\"'](?:lte?|gte?|from|to|start|end)[\"']\s*:\s*[\"']?$", re.I)
 ATTACKER_WORDS = re.compile(
     r"domain|\bc2\b|command[- ]and[- ]control|\bexfil|\bserver|beacon|lookalike|look-alike|typosquat|"
     r"malicious|attacker|send[s]? .{0,40}\bto\b|\bblock\b", re.I)
@@ -162,23 +166,31 @@ def _in_defanged_url(text: str, start: int) -> bool:
     return bool(re.match(r"\s*h(?:xx|XX)ps?(?:\[:\]|:|\[://\]|\[s:\])", text[a:start]))
 
 
-def _domain_ok(value, defanged, text, start, end) -> bool:
+def _domain_ok(value, defanged, text, start, end, bad_parents=frozenset()) -> bool:
     labels = value.split(".")
     tld = labels[-1]
     if tld not in TLDS:
         return False
     a, _ = _line_bounds(text, start)
     attacker_words = bool(ATTACKER_WORDS.search(text[max(a, start - 60): start]))
+    # A plain subdomain of a domain the article defangs ("Host: api.bad.com" when
+    # "bad[.]com" is listed) is treated like a defanged value.
+    if not defanged and any(value.endswith("." + p) for p in bad_parents):
+        defanged = True
     if tld in AMBIGUOUS_TLDS and not defanged and not STRONG_WORDS.search(text[max(a, start - 60): start]):
         return False
     if any(l.isdigit() for l in labels[1:-1]) and not defanged:  # "litellm-1.107.0.data"
         return False
+    if _registrable_match(value, ALLOW):  # explicit allowlist wins over everything
+        return False
     shared = _registrable_match(value, SHARED)
     if shared:
-        return value not in (shared, "www." + shared)
-    if _registrable_match(value, ALLOW) or _registrable_match(value, POPULAR):
+        return value not in (shared, "www." + shared) and not BENIGN.search(_line(text, start))
+    if _registrable_match(value, POPULAR):
         return False
     if text[end:end + 1] == "(":  # code: "document.cookie(" / "obj.method("
+        return False
+    if BENIGN.search(_line(text, start)):
         return False
     # A plain (not defanged) domain needs attacker wording nearby. Without it,
     # plain domains are mostly references, vendors and code (tested on a live run).
@@ -197,6 +209,8 @@ def _ip_ok(value, defanged, article_defangs_ips, text, start, end) -> bool:
         return False  # network address or one end of a range
     if VERSION_BEFORE.search(before) and not defanged:
         return False
+    if BENIGN.search(_line(text, start)):
+        return False
     if re.search(r"\bhost:\s*$", before, re.I):  # HTTP Host header: the target, not the attacker
         return False
     if article_defangs_ips and not defanged:
@@ -204,10 +218,28 @@ def _ip_ok(value, defanged, article_defangs_ips, text, start, end) -> bool:
     return True
 
 
+def _prev_label(text: str, a: int) -> str:
+    """For a value alone on its line, the nearest earlier line that is not just a value."""
+    pos = a
+    while pos > 0:
+        pa = text.rfind("\n", 0, pos - 1) + 1
+        prev = text[pa: pos - 1].strip()
+        if prev and not re.fullmatch(r"[0-9a-fA-F]{32,64}|[\w.\[\]-]+", prev):
+            return prev
+        pos = pa
+    return ""
+
+
 def _hash_ok(text: str, start: int, end: int) -> bool:
     line = _line(text, start)
-    if SEARCH_CMD.search(line):
-        return False  # value only inside a search command (constants, markers)
+    value = text[start:end]
+    if len(set(value.lower())) <= 4:
+        return False  # placeholder such as 000...0
+    if SEARCH_CMD.search(line) or BENIGN.search(line):
+        return False  # search-command constants; values the article marks as benign
+    a0, _ = _line_bounds(text, start)
+    if SECTION_ROW.match(text[a0:start]):
+        return False  # PE section hash, not a file hash
     table = _table_context(text, start)
     if table:
         header, label = table
@@ -219,7 +251,12 @@ def _hash_ok(text: str, start: int, end: int) -> bool:
                 return False
         if HASH_NAME.search(header) or HASH_NAME.search(label):
             return True
-    a, _ = _line_bounds(text, start)
+    a, b = _line_bounds(text, start)
+    if text[a:b].strip() == value:
+        # Bare value on its own line: the label above it decides ("SHA256 hashes:" vs "... with that key reveals:").
+        label = _prev_label(text, a)
+        if NOT_FILE_HASH.search(label[-80:]):
+            return False
     before = text[max(a, start - 60): start]
     if NOT_FILE_HASH.search(before) or re.search(r"[\w-]=['\"]?$", before) and not HASH_NAME.search(before[-12:]):
         return False
@@ -251,13 +288,16 @@ def extract(text: str) -> list[dict]:
         if _ip_ok(value, defanged, article_defangs_ips, text, m.start(), m.end()):
             add("ipv4", value, m.start(), defanged)
 
+    found = []
     for m in DOMAIN_RX.finditer(text):
         if any(a <= m.start() < b for a, b in ip_spans):
             continue
         raw = m.group()
         defanged = bool(DEFANG_MARK.search(raw)) or _in_defanged_url(text, m.start())
-        value = _norm(raw)
-        if _domain_ok(value, defanged, text, m.start(), m.end()):
+        found.append((m, _norm(raw), defanged))
+    bad_parents = frozenset(v for _, v, d in found if d)
+    for m, value, defanged in found:
+        if _domain_ok(value, defanged, text, m.start(), m.end(), bad_parents):
             add("domain", value, m.start(), defanged)
 
     return list(out.values())

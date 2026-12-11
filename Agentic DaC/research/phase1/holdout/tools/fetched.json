@@ -1,0 +1,179 @@
+[
+ {
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "key": "5ff0b7e6e1",
+  "status": 200,
+  "final_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "hidden_emails": 0,
+  "words": 2785,
+  "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+  "date": "2026-12-02"
+ },
+ {
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
+  "key": "ccf02002c5",
+  "status": 200,
+  "final_url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
+  "hidden_emails": 0,
+  "words": 7664,
+  "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
+  "date": "2026-11-16"
+ },
+ {
+  "source": "Securelist",
+  "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+  "key": "85687e72b8",
+  "status": 200,
+  "final_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+  "hidden_emails": 0,
+  "words": 7729,
+  "title": "PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet",
+  "date": "2026-12-03"
+ },
+ {
+  "source": "Securelist",
+  "url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+  "key": "eb9de4818a",
+  "status": 200,
+  "final_url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+  "hidden_emails": 0,
+  "words": 1439,
+  "title": "The Retadup USB worm is back to spread CoffeeLoader",
+  "date": "2026-11-16"
+ },
+ {
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+  "key": "39c517c1fc",
+  "status": 200,
+  "final_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+  "hidden_emails": 0,
+  "words": 2144,
+  "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+  "date": "2026-12-09"
+ },
+ {
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+  "key": "3c747f9e42",
+  "status": 200,
+  "final_url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+  "hidden_emails": 0,
+  "words": 6849,
+  "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+  "date": "2026-12-04"
+ },
+ {
+  "source": "Socket",
+  "url": "https://socket.dev/blog/github-mops-stealer",
+  "key": "cc476113ce",
+  "status": 200,
+  "final_url": "https://socket.dev/blog/github-mops-stealer",
+  "hidden_emails": 0,
+  "words": 7413,
+  "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+  "date": "2026-12-07"
+ },
+ {
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+  "key": "9327bd5edc",
+  "status": 200,
+  "final_url": "https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+  "hidden_emails": 0,
+  "words": 2449,
+  "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+  "date": "2026-11-03"
+ },
+ {
+  "source": "Huntress",
+  "url": "https://www.huntress.com/blog/drupal-webshell-attack",
+  "key": "44ffd08233",
+  "status": "HTTP Error 403: Forbidden"
+ },
+ {
+  "source": "Sekoia",
+  "url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+  "key": "32fe209d75",
+  "status": 200,
+  "final_url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+  "hidden_emails": 0,
+  "words": 1871,
+  "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
+  "date": "2026-11-10"
+ },
+ {
+  "source": "Step Security",
+  "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+  "key": "8efd85fa75",
+  "status": 200,
+  "final_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+  "hidden_emails": 1,
+  "words": 3497,
+  "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "ISC SANS",
+  "url": "https://isc.sans.edu/diary/rss/33602",
+  "key": "509bdddb69",
+  "status": 200,
+  "final_url": "https://isc.sans.edu/diary/rss/33602",
+  "hidden_emails": 0,
+  "words": 188,
+  "title": "NemesiIIS Malware Upload",
+  "date": "2026-12-01"
+ },
+ {
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "key": "4edbbf511c",
+  "status": 200,
+  "final_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "hidden_emails": 0,
+  "words": 1836,
+  "title": "PHANTOMPULSE: inside the updated blockchain C2 resolve",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+  "key": "5a7ed17ece",
+  "status": 200,
+  "final_url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+  "hidden_emails": 0,
+  "words": 2721,
+  "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+  "date": "2026-11-24"
+ },
+ {
+  "source": "ISC SANS",
+  "url": "https://isc.sans.edu/diary/rss/33588",
+  "key": "7b2ff2109b",
+  "status": 200,
+  "final_url": "https://isc.sans.edu/diary/rss/33588",
+  "hidden_emails": 0,
+  "words": 30731,
+  "title": "Microsoft Patch Tuesday: December 2026",
+  "date": "2026-12-08"
+ },
+ {
+  "source": "Securelist",
+  "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+  "key": "885d13a5f0",
+  "status": 200,
+  "final_url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+  "hidden_emails": 0,
+  "words": 3157,
+  "title": "Vulnerability landscape in Q3 2026",
+  "date": "2026-12-01"
+ },
+ {
+  "source": "Huntress",
+  "url": "https://www.huntress.com/blog/detecting-timeroasting",
+  "key": "3b95dba022",
+  "status": "HTTP Error 403: Forbidden"
+ }
+]

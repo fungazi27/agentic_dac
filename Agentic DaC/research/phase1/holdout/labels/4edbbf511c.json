@@ -1,0 +1,97 @@
+{
+ "id": "4edbbf511c",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+ "title": "PHANTOMPULSE: inside the updated blockchain C2 resolve",
+ "article_date": "2026-12-10",
+ "has_iocs": true,
+ "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)",
+ "iocs": [
+  {
+   "value": "6dcf6401113111e7b4991efbcbb1735f5abe84a7ea2b866ccda10daf80f86820",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "PHANTOMPULSE loader",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  },
+  {
+   "value": "2ba84f218b65b2f15a8514c0b2ac530f490576d3f083139bf4267c150facf002",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "PHANTOMPULSE v2",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  },
+  {
+   "value": "1d9f89f590f68f12126c1196ed5520c1bf40eb2631392497a55d109e3cec32ed",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "embedded PSBridge helper",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  },
+  {
+   "value": "fddddee32.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "C2 (embedded fallback)",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  },
+  {
+   "value": "panel.fefea22134.net",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "C2 in earlier sample",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  },
+  {
+   "value": "sergifdhs.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+   "article_date": "2026-12-10",
+   "role": "C2 announced on chain",
+   "actor_or_campaign": "PHANTOMPULSE (blockchain C2 resolver)"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "6c1aa12ef380696cbe120249c81f8693f0ba94158b348de81db6c6ca4a670d9b",
+   "reason": "HMAC secret"
+  },
+  {
+   "value": "094394f8e27f01e1ce08c1cb098ebf6d4f0b13342a1b04d01feb7c50ea7d0bdf",
+   "reason": "derived key"
+  },
+  {
+   "value": "5003bee99a8ec49f08758a638b547012586cdf3fc19d051898c7c99ea5f231d8",
+   "reason": "blockchain transaction hash"
+  },
+  {
+   "value": "371423aa899b5a97f88c983a297b5efb458901c640b0cb36b5cee0e16ccb5cfb",
+   "reason": "blockchain transaction hash"
+  },
+  {
+   "value": "b18eca22c43a34021d885c63340e81f4d5a6a68e",
+   "reason": "wallet address (0x-prefixed), not a SHA-1"
+  },
+  {
+   "value": "eac6b7292ee5745bf5c184bca2f8764e",
+   "reason": "nonce"
+  },
+  {
+   "value": "eth.blockscout.com",
+   "reason": "legitimate block explorer"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

@@ -1,0 +1,17 @@
+Unit 42|https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+Unit 42|https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/
+Securelist|https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
+Securelist|https://securelist.com/retadup-delivers-coffeeloader/121908/
+Check Point Research|https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
+Check Point Research|https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
+Socket|https://socket.dev/blog/github-mops-stealer
+ESET WeLiveSecurity|https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/
+Huntress|https://www.huntress.com/blog/drupal-webshell-attack
+Sekoia|https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited
+Step Security|https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised
+ISC SANS|https://isc.sans.edu/diary/rss/33602
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell
+Unit 42|https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/
+ISC SANS|https://isc.sans.edu/diary/rss/33588
+Securelist|https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/
+Huntress|https://www.huntress.com/blog/detecting-timeroasting

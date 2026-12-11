@@ -1,0 +1,22 @@
+{
+ "id": "5a7ed17ece",
+ "source": "Unit 42",
+ "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+ "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+ "article_date": "2026-11-24",
+ "has_iocs": false,
+ "actor_or_campaign": null,
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "metnir.com",
+   "reason": "researcher credit"
+  },
+  {
+   "value": "xint.io",
+   "reason": "researcher credit"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

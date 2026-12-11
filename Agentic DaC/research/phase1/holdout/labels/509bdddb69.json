@@ -1,0 +1,37 @@
+{
+ "id": "509bdddb69",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/rss/33602",
+ "title": "NemesiIIS Malware Upload",
+ "article_date": "2026-12-01",
+ "has_iocs": true,
+ "actor_or_campaign": "NemesIIS (CVE-2026-142748) exploitation, honeypot upload",
+ "iocs": [
+  {
+   "value": "143.246.211.95",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/rss/33602",
+   "article_date": "2026-12-01",
+   "role": "source of the exploit and malware upload",
+   "actor_or_campaign": "NemesIIS (CVE-2026-142748) exploitation, honeypot upload"
+  },
+  {
+   "value": "64.204.80.111",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://isc.sans.edu/diary/rss/33602",
+   "article_date": "2026-12-01",
+   "role": "hosts the payload VMware.exe",
+   "actor_or_campaign": "NemesIIS (CVE-2026-142748) exploitation, honeypot upload"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "sans.edu",
+   "reason": "author's affiliation"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

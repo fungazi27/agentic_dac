@@ -1,0 +1,358 @@
+{
+ "id": "cc476113ce",
+ "source": "Socket",
+ "url": "https://socket.dev/blog/github-mops-stealer",
+ "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+ "article_date": "2026-12-07",
+ "has_iocs": true,
+ "actor_or_campaign": "Mops Stealer via fake GitHub repositories",
+ "iocs": [
+  {
+   "value": "eaf076cc15a3e247fbba3687817919dd",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 1",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "65e7c633d8379100b66411a57994d9b6ad75bbb0",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 1",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "548bf4f4baf538e7edab61afa5d56aa0e7fd1b55c23dae3b0670b1a9a66d6a53",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 1",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "30b2e4bf1ebd6a403710fc6302d17a2f",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 2",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "1159ebd88c5f01ded940904ab1e9c43a2ed9552a",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 2",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "9cfbc29f6d8e2487da7a477186963b8c1074b506e1251902c00b87f027af6b3a",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 2",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "b00b1b2755b69e3fe698e052db56b189",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 3",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "8330c2b5890342a3d7a6b90ada3b151e9e8e2374",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 3",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "83923ae73da008cd76e3691a1c69e8214651c9cf43e2eee556f6226ca7df751b",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "sample 3",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "192.162.199.167",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "C2",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "moooooooooooops.cv",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07",
+   "role": "C2",
+   "actor_or_campaign": "Mops Stealer via fake GitHub repositories"
+  },
+  {
+   "value": "8ef73520e5e42f4419f731430f9599fc",
+   "type": "imphash",
+   "in_focus": false,
+   "looks_like": "md5",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "694a10f92efdb5ba9c32ad08fff67a41",
+   "type": "imphash",
+   "in_focus": false,
+   "looks_like": "md5",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "ec2911b0f43fdaaf9445e393e23df70c",
+   "type": "imphash",
+   "in_focus": false,
+   "looks_like": "md5",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "069f45ef5f0a5cbff4913d010e552428ec4b748ae5d7b80a3cac9d12548b6b38",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "094a99e2500872ca250f3fab599eed49a9b549f75cf0c98bac59a8fc3e5a22a9",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "249e546f7eab81d12b02a58aa2647600f942aa3065d4c0b5224677e56da8762e",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "3c3717a6fd38426bf0d1c3ffa0dbb515f6ffc761f7cf2a747c4997c09b540a89",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "3e9dcd43ff7965f9fdbf5da6af4c78cf7e52a1e9c527b5d59f0294b011b1d51c",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "425166e057cec2ec443763d2a02831bc1398cfaa6cb2960499c86986f31f3a23",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "4ba60b885809ebbc355eb9c1598b0415fe0be2ba159c91655ba5b7866aa91a3e",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "4bcb674ad64f9eeadc767459a759005575acdbfa943693c3e151b6f0b182bb13",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "51ce526f8ed32d2cbf78738416902f281a50f9c67816935009370e69d7ca4355",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "5779bfc6ddbe8348f1cccbad54af4f2295cd08efad4f725b97fd515b3a64dce6",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "5ab843c155abef949db19ddeda00f0ee57a4533e0d52d7e09124ee1f40376831",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "77e6c6339bcc95c02cbce2f4f7b2f6ee3396d24f5f28839813f31e14c33c7d2a",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "7a8de231ab8c515318f1d3f92603f928a436e735751edbb8ccfb759634d52612",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "7ab99f2399ce601ddfe24a3efcc4e9db9e86c0000128068d71cba0f11b628683",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "7ddf19248b5808b3b94172e4007c5eb1b139a7d2d3c46c6d0e1a0b1e515c5b67",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "9d6c01045e1c9fc123b8d1a1060fe35b51fe773a8d65e37aa73ff4f793ee4c6b",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "a9ed9e37053c1170796980bc8a8e805c4eb2662bfab9d2164f1b8bb512523266",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "b22f0afdf1882cafcd799443a8a8d32a769e87a7e42bc85feb8d6d78da621791",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "b7cef99305d6eb03c4a3aebecb2baeb041136423b6d095500ebdded293f5e86b",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "b878563fb03cd45b3ab3e55ce3f91f83fe8b170cd861ee7932bfcc49802183c7",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "be5e9d122df369c4f1aea79f15debe90d3e00423d1d7eaae8cd6b190086cc2b1",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "d27b32779ed2833064973c223477006cb26e399c3fd99c6fd28f47566650985e",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "d5eedac4f79eaf3af848a6707d50201b2df93faaac1a4d5c6c01d6f67265bceb",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  },
+  {
+   "value": "e5c2b7ca9a05c03517e876ad08f0a10dbfef8344cf9f3eb8ca842864d0702b6c",
+   "type": "section_hash",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://socket.dev/blog/github-mops-stealer",
+   "article_date": "2026-12-07"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "3251aa5755006963048b3806fe31d71d",
+   "reason": "AES key"
+  },
+  {
+   "value": "duckdns.org",
+   "reason": "dynamic DNS provider (DGA subdomains not listed)"
+  },
+  {
+   "value": "github.com",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "battle.net",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "mail.ru",
+   "reason": "legitimate service"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

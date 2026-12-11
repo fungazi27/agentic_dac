@@ -1,0 +1,89 @@
+{
+ "id": "5ff0b7e6e1",
+ "source": "Unit 42",
+ "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+ "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+ "article_date": "2026-12-02",
+ "has_iocs": true,
+ "actor_or_campaign": "Neural Override Python RAT",
+ "iocs": [
+  {
+   "value": "5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  },
+  {
+   "value": "7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  },
+  {
+   "value": "bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  },
+  {
+   "value": "cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  },
+  {
+   "value": "e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  },
+  {
+   "value": "fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "article_date": "2026-12-02",
+   "role": "Neural Override sample",
+   "actor_or_campaign": "Neural Override Python RAT"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "manybot.io",
+   "reason": "consumer bot-building service"
+  },
+  {
+   "value": "your-c2.com",
+   "reason": "placeholder domain"
+  },
+  {
+   "value": "api.telegram.org",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "openrouter.ai",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "192.168.1.0",
+   "reason": "private range placeholder"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

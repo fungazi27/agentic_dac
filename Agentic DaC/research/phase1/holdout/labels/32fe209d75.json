@@ -1,0 +1,32 @@
+{
+ "id": "32fe209d75",
+ "source": "Sekoia",
+ "url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+ "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
+ "article_date": "2026-11-10",
+ "has_iocs": true,
+ "actor_or_campaign": "Exploitation of unpatched Danfoss controllers",
+ "iocs": [
+  {
+   "value": "178.83.226.215",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+   "article_date": "2026-11-10",
+   "role": "exploitation source",
+   "actor_or_campaign": "Exploitation of unpatched Danfoss controllers"
+  },
+  {
+   "value": "37.16.75.128",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+   "article_date": "2026-11-10",
+   "role": "exploitation source",
+   "actor_or_campaign": "Exploitation of unpatched Danfoss controllers"
+  }
+ ],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

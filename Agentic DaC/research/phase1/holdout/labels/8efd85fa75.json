@@ -1,0 +1,244 @@
+{
+ "id": "8efd85fa75",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+ "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+ "article_date": "2026-12-10",
+ "has_iocs": true,
+ "actor_or_campaign": "zotero-mcp-server PyPI compromise",
+ "iocs": [
+  {
+   "value": "adoptionsanjose.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "macOS C2",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "asia.adoptionsanjose.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "macOS C2",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "usa.adoptionsanjose.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "macOS C2",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "52579605c381d1b9495d09883ff49f566dcc24a7fd07c5d9bd04c6ea54f5fc3f",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "f6deea19a7d89a672b3e8ae46c8116a665143b821ff86c1d9a2feb4536c3d347",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "23cddc69bc200de9fc08db3c6f4f902f18334425bbb938967a13126337d1667d",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "1f1c1f526d74e11d46451a825d3193e41ffa20844bd954dca7005965df1a35a7",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "d5d15ed06f09f794528e62d129bb87e32dfef12adc7e6be3a2b8829e665e76a8",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "2fa5f2d961d8b3cf0e6a8342f28af285678ff92e32fb0260aa7a93b585c1a7d1",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10",
+   "role": "malicious package or payload file",
+   "actor_or_campaign": "zotero-mcp-server PyPI compromise"
+  },
+  {
+   "value": "acd96eea20faaf6082aa1395fba400dd3ffcf447483e55e971469deac1e6f5b5",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "ebaa4a2e0fad4f203265867743f8a943b81c22568c3b290909f9d6cf73ae2676",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "7b9ea0aa53dba6f2f278e91a4eff724814399f3f92ea6d27aa2c84d9b7faf659",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "c1f87925bdd6a38f5c3fdb7bec35e805a0908f196b5bb7b971d5af44ed7a9edc",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "cc53f163845b888694bad1d7bcd002c777a303df2b15dba55571872b822c0288",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "092c404da6c19901dcbd38b0f65d9f9f74268339555d875edb27b89e0d3e7954",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "aeb9a9dffb6d72a43cd1f21cb5bac37b319a9db2505c9111b4904f2862aeb9ed",
+   "type": "docker_digest",
+   "in_focus": false,
+   "looks_like": "sha256",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "438955bcdd6fb7b80cae6da2c6fcc4eda19a9c1d",
+   "type": "git_commit",
+   "in_focus": false,
+   "looks_like": "sha1",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "5ee06c5ef648f20c4e648c6eba27a8734b93e684",
+   "type": "git_commit",
+   "in_focus": false,
+   "looks_like": "sha1",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  },
+  {
+   "value": "43e94049b244f6829a5b90e384ed685a3353b1d2",
+   "type": "git_commit",
+   "in_focus": false,
+   "looks_like": "sha1",
+   "source_url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "article_date": "2026-12-10"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "a97fa400c013850e79b86eb2280d37f7613e331a02061734dda70419f02db97b",
+   "reason": "digest of the clean 0.18.0 image"
+  },
+  {
+   "value": "1234567890abcdef1234567890abcdef",
+   "reason": "hard-coded AES key"
+  },
+  {
+   "value": "083f607ec91b5e6504bfe60f1c28651d9fd0154cd5d82272ba112fdeb046b112",
+   "reason": "campaign ID sent to C2"
+  },
+  {
+   "value": "5190ef1733183a0dc63fb623357f56d6",
+   "reason": "API key sent to C2"
+  },
+  {
+   "value": "185.199.109.133",
+   "reason": "GitHub address"
+  },
+  {
+   "value": "1.1.1.1",
+   "reason": "public DNS resolver"
+  },
+  {
+   "value": "raw.githubusercontent.com",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "ghcr.io",
+   "reason": "legitimate service"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "39c517c1fc",
+ "source": "Check Point Research",
+ "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+ "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+ "article_date": "2026-12-09",
+ "has_iocs": true,
+ "actor_or_campaign": "Caspian Raven",
+ "iocs": [
+  {
+   "value": "5.180.20.229",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "45.11.181.125",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "185.32.124.201",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "185.120.78.88",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "143.20.97.146",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "46.30.188.124",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "Caspian Raven infrastructure",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "regiontoday.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "C2",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "5dfa47b84bb4738e7ec7b38c9bf853bb",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "malicious Word document",
+   "actor_or_campaign": "Caspian Raven"
+  },
+  {
+   "value": "4cd50ab93b32ec271abf5d7248a31d8f",
+   "type": "md5",
+   "in_focus": true,
+   "source_url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "article_date": "2026-12-09",
+   "role": "download.py mailbox downloader",
+   "actor_or_campaign": "Caspian Raven"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "145.224.109.36",
+   "reason": "Starlink address marked benign by the article"
+  },
+  {
+   "value": "127.0.0.1",
+   "reason": "loopback"
+  },
+  {
+   "value": "63680900b42bf3f41f71c3a4cff80e15",
+   "reason": "plink.exe, marked benign"
+  },
+  {
+   "value": "bccf1142ac13d64ffcdc03524654dce6",
+   "reason": "cloudflared installer, marked benign"
+  },
+  {
+   "value": "aad3b435b51404eeaad3b435b51404ee",
+   "reason": "empty LM hash constant in code"
+  },
+  {
+   "value": "download.py",
+   "reason": "file name"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}
