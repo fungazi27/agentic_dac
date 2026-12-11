@@ -1,6 +1,7 @@
 A("27f9a1ce72", "Backdoored PHP obfuscation website (obfuscator.tools)", True,
   iocs=[("obfuscator[.]tools","domain","web-based PHP obfuscator that inserts a backdoor"),
         ("siyahi.top","domain","collection server for backdoored pages (appears to be a compromised website)"),
+        ("betelgoldap[.]pl","domain","hosts the webshell pulled in through the upload backdoor (appears to be a compromised WordPress site)"),
         ("https://siyahi.top/ghost/","url","receives the full URL of each backdoored page (Base64-encoded in the payload)"),
         ("http[s:]//betelgoldap[.]pl/wp-content/themes/faith-theme/languages/LEVIATHAN/haxorcgiapi/sitemap.php","url","webshell pulled in through the upload backdoor",None,"betelgoldap[.]pl/wp-content")],
   excluded=[("54.38.58.236","known VPN endpoint the upload request came from; shared infrastructure, not attacker-owned"),

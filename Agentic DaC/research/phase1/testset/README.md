@@ -34,7 +34,7 @@ The labels were written against `articles/text/`. If a page changes later, re-fe
 
 The 7 articles without IoCs (vulnerability write-ups, a Patch Tuesday summary, a detection-engineering post, a honeypot diary, and two technique articles) check that the extractor returns nothing when there is nothing to find.
 
-Totals: 380 IoCs in article text, 13 more only in Talos' GitHub files, and 75 excluded look-alikes.
+Totals: 384 IoCs in article text, 13 more only in Talos' GitHub files, and 75 excluded look-alikes.
 
 ## Label file format
 
@@ -88,7 +88,7 @@ Totals: 380 IoCs in article text, 13 more only in Talos' GitHub files, and 75 ex
 
 Decided 2026-12-08: the extractor is built and scored on **MD5, SHA-1 and SHA-256 hashes, IPv4 addresses and domains** first. Each IoC record has `"in_focus": true` for these types.
 
-- **In focus:** 262 of the 380 IoCs (138 SHA-256, 60 IPv4, 56 domains, 5 SHA-1, 3 MD5), plus 13 linked Talos IoCs (11 SHA-256, 2 IPv4).
+- **In focus:** 266 of the 384 IoCs (138 SHA-256, 61 IPv4, 59 domains, 5 SHA-1, 3 MD5), plus 13 linked Talos IoCs (11 SHA-256, 2 IPv4).
 - **Scoring for now:** count only `in_focus` IoCs as expected results. Out-of-focus IoCs (URLs, packages, wallets and so on) are neither rewarded nor penalised, with one exception below.
 - **Look-alikes still count against the extractor.** Records with a `looks_like` field (15 git commits and 1 git blob that look like SHA-1, 5 Docker digests and 1 key fingerprint that look like SHA-256) must not be returned as hashes, and neither may any `excluded_lookalikes` value.
 - **URLs:** not in focus, but the attacker-controlled host of a URL is usually labeled as a domain as well, so the domain is still expected.
@@ -115,6 +115,10 @@ These go beyond the Phase 1 findings and matter for the extractor:
 7. **Supply-chain reports dominate.** Step Security and Elastic contribute many non-network indicators (packages, commits, digests, wallets) that a classic IP/domain/hash extractor would miss.
 8. **The same indicators appear in two stories.** PolinRider and AccuraSoftHire share a wallet and five IPs, which is what story-level deduplication and corroboration (Case 3) need to handle.
 9. **TTPs are mostly prose.** Only 7 of 30 articles state ATT&CK IDs (Microsoft and Elastic, plus NVISO as YARA tags). Mapping behavior to ATT&CK (Case 2) will mostly mean reading prose.
+
+## Corrections
+
+- **2026-12-08 (v1.1):** four IoCs added after the first extractor run showed they had been missed while labeling: `failproxy.space` and `nailproxy.space` (MIOU; the article says to block them, only their `api.` subdomains had been labeled), `193.32.204.199` (WFX Phantom; GhostAction's collection server), and `betelgoldap.pl` (backdoored PHP obfuscator; host of the webshell URL that was already labeled). Totals went from 380 to 384 IoCs, 262 to 266 in focus.
 
 ## Rebuilding
 
