@@ -1,0 +1,369 @@
+{
+  "id": "4d76f46be6",
+  "set": "main",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer",
+  "title": "Credential harvesting that survives takedowns: REVSTEALER",
+  "article_date": "2026-09-02",
+  "text_from": "research/phase1/testset/articles/text/4d76f46be6.txt",
+  "actor_or_campaign": "REF2859 / REVSTEALER",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1586",
+      "name": "Compromise Accounts",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Existing channels with established subscriber bases were hijacked"
+      ]
+    },
+    {
+      "technique": "T1204.002",
+      "name": "Malicious File",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a social-engineering path targeting gamers by advertising free cheats and mod menus"
+      ]
+    },
+    {
+      "technique": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Related VirusTotal submissions used names and file metadata that impersonated unrelated, recognizable software"
+      ]
+    },
+    {
+      "technique": "T1027.002",
+      "name": "Software Packing",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Many of the samples we analyzed were packed with VMProtect"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware incorporates features such as self-deletion, indirect syscalls, API hashing, string encryption"
+      ]
+    },
+    {
+      "technique": "T1106",
+      "name": "Native API",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "An indirect syscall dispatcher"
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware incorporates features such as self-deletion, indirect syscalls, API hashing, string encryption"
+      ]
+    },
+    {
+      "technique": "T1614.001",
+      "name": "System Language Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it first checks the machine's default/system languages and keyboard layout"
+      ]
+    },
+    {
+      "technique": "T1497.001",
+      "name": "System Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "REVSTEALER integrates a custom sandbox scoring system using ten checks"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "REVSTEALER targets browser credentials and cookies, cryptocurrency wallets, and browser extensions."
+      ]
+    },
+    {
+      "technique": "T1539",
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "harvesting sensitive materials, authentication tokens, and session cookies from popular platforms"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Polygon dead drops as fallback"
+      ]
+    },
+    {
+      "technique": "T1008",
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "If the primary server is unavailable, REVSTEALER queries up to 5 public Polygon JSON-RPC endpoints"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Before any stealing components are launched, REVSTEALER profiles the victim machine"
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Collects all running processes"
+      ]
+    },
+    {
+      "technique": "T1518",
+      "name": "Software Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Collects all installed applications via Windows uninstall registry key path"
+      ]
+    },
+    {
+      "technique": "T1115",
+      "name": "Clipboard Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Collects the latest clipboard data using OpenClipboard / GetClipboardData"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Captures a full screenshot of the victim machine"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "along with selected documents and configuration files from user directories and non-system drives"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "REVSTEALER can receive additional executable content through C2 tasks."
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Reverse SOCKS5 proxy and backconnect access over an encrypted WebSocket protocol"
+      ]
+    },
+    {
+      "technique": "T1496.001",
+      "name": "Compute Hijacking",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "XMRig deployment, competitor suspension, and persistence"
+      ]
+    },
+    {
+      "technique": "T1056.002",
+      "name": "GUI Input Capture",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "phishing overlays, password-aware input capture"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1555.005",
+      "reason": "password manager extensions targeted",
+      "name": "Password Managers"
+    },
+    {
+      "technique": "T1555",
+      "reason": "parent of browser credentials",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "technique": "T1614",
+      "reason": "parent of system language discovery",
+      "name": "System Location Discovery"
+    },
+    {
+      "technique": "T1497",
+      "reason": "parent of system checks",
+      "name": "Virtualization/Sandbox Evasion"
+    },
+    {
+      "technique": "T1497.003",
+      "reason": "sleep/timing check in the scoring",
+      "name": "Time Based Checks"
+    },
+    {
+      "technique": "T1012",
+      "reason": "uninstall registry key read",
+      "name": "Query Registry"
+    },
+    {
+      "technique": "T1033",
+      "reason": "username collected",
+      "name": "System Owner/User Discovery"
+    },
+    {
+      "technique": "T1016",
+      "reason": "machine fingerprint",
+      "name": "System Network Configuration Discovery"
+    },
+    {
+      "technique": "T1027",
+      "reason": "string encryption",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "obfuscated configuration",
+      "name": "Encrypted/Encoded File"
+    },
+    {
+      "technique": "T1055",
+      "reason": "launches the browser under debugger control to read its memory",
+      "name": "Process Injection"
+    },
+    {
+      "technique": "T1552.001",
+      "reason": "configuration files with credentials",
+      "name": "Credentials In Files"
+    },
+    {
+      "technique": "T1585.001",
+      "reason": "AI-generated videos posted on hijacked channels",
+      "name": "Social Media Accounts"
+    },
+    {
+      "technique": "T1608.005",
+      "reason": "malicious links in video descriptions",
+      "name": "Link Target"
+    },
+    {
+      "technique": "T1071.001",
+      "reason": "C2 on port 443",
+      "name": "Web Protocols"
+    },
+    {
+      "technique": "T1573",
+      "reason": "encrypted WebSocket protocol",
+      "name": "Encrypted Channel"
+    },
+    {
+      "technique": "T1041",
+      "reason": "stolen data sent to C2",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1588.007",
+      "reason": "AI-generated lure videos",
+      "name": "Artificial Intelligence"
+    },
+    {
+      "technique": "T1036.005",
+      "reason": "files named slack.exe and qBittorrent.exe",
+      "name": "Match Legitimate Resource Name or Location"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

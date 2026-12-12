@@ -1,0 +1,357 @@
+{
+  "id": "3c52b13d64",
+  "set": "main",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware",
+  "title": "Linux cryptomining malware: Inside the SANSAR toolkit",
+  "article_date": "2026-11-12",
+  "text_from": "research/phase1/testset/articles/text/3c52b13d64.txt",
+  "actor_or_campaign": "REF3364 / SANSAR cryptomining toolkit",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Exploit Public-Facing Application (T1190)"
+      ]
+    },
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Command and Scripting Interpreter: Python (T1059.006)"
+      ]
+    },
+    {
+      "technique": "T1059.004",
+      "name": "Unix Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Command and Scripting Interpreter: Unix Shell (T1059.004)"
+      ]
+    },
+    {
+      "technique": "T1611",
+      "name": "Escape to Host",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Escape to Host (T1611)"
+      ]
+    },
+    {
+      "technique": "T1136.001",
+      "name": "Local Account",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Create Account: Local Account (T1136.001)"
+      ]
+    },
+    {
+      "technique": "T1098.004",
+      "name": "SSH Authorized Keys",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Account Manipulation: SSH Authorized Keys (T1098.004)"
+      ]
+    },
+    {
+      "technique": "T1543.002",
+      "name": "Systemd Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Create or Modify System Process: Systemd Service (T1543.002)"
+      ]
+    },
+    {
+      "technique": "T1547.006",
+      "name": "Kernel Modules and Extensions",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Boot or Logon Autostart Execution: Kernel Modules and Extensions (T1547.006)"
+      ]
+    },
+    {
+      "technique": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Valid Accounts: Local Accounts (T1078.003)"
+      ]
+    },
+    {
+      "technique": "T1021.004",
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Remote Services: SSH (T1021.004)"
+      ]
+    },
+    {
+      "technique": "T1014",
+      "name": "Rootkit",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Rootkit (T1014)"
+      ]
+    },
+    {
+      "technique": "T1622",
+      "name": "Debugger Evasion",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Debugger Evasion (T1622)"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Obfuscated Files or Information (T1027)"
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Deobfuscate/Decode Files or Information (T1140)"
+      ]
+    },
+    {
+      "technique": "T1685.006",
+      "name": "Clear Linux or Mac System Logs",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Disable or Modify Tools: Clear Linux or Mac System Logs (T1685.006)"
+      ]
+    },
+    {
+      "technique": "T1690",
+      "name": "Prevent Command History Logging",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Prevent Command History Logging (T1690)"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "System Information Discovery (T1082)"
+      ]
+    },
+    {
+      "technique": "T1016",
+      "name": "System Network Configuration Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "System Network Configuration Discovery (T1016)"
+      ]
+    },
+    {
+      "technique": "T1090.003",
+      "name": "Multi-hop Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Proxy: Multi-hop Proxy (T1090.003)"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Web Service: Dead Drop Resolver (T1102.001)"
+      ]
+    },
+    {
+      "technique": "T1095",
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Non-Application Layer Protocol (T1095)"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Ingress Tool Transfer (T1105)"
+      ]
+    },
+    {
+      "technique": "T1496.001",
+      "name": "Compute Hijacking",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Resource Hijacking: Compute Hijacking (T1496.001)"
+      ]
+    },
+    {
+      "technique": "T1498.001",
+      "name": "Direct Network Flood",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Network Denial of Service: Direct Network Flood (T1498.001)"
+      ]
+    },
+    {
+      "technique": "T1497.003",
+      "name": "Time Based Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It also records the time for a 1,000-iteration loop and exits if it takes 501 milliseconds or longer."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1564.001",
+      "reason": "rootkit hides files by prefix",
+      "name": "Hidden Files and Directories"
+    },
+    {
+      "technique": "T1574.006",
+      "reason": "NVML library replaced with a wrapper",
+      "name": "Dynamic Linker Hijacking"
+    },
+    {
+      "technique": "T1565",
+      "reason": "NVML wrapper falsifies GPU readings",
+      "name": "Data Manipulation"
+    },
+    {
+      "technique": "T1573",
+      "reason": "Tor C2",
+      "name": "Encrypted Channel"
+    },
+    {
+      "technique": "T1090",
+      "reason": "parent of multi-hop proxy",
+      "name": "Proxy"
+    },
+    {
+      "technique": "T1016.001",
+      "reason": "public IP checks against ipify and others",
+      "name": "Internet Connection Discovery"
+    },
+    {
+      "technique": "T1033",
+      "reason": "who used for session count",
+      "name": "System Owner/User Discovery"
+    },
+    {
+      "technique": "T1543",
+      "reason": "parent of systemd service",
+      "name": "Create or Modify System Process"
+    },
+    {
+      "technique": "T1542",
+      "reason": "initramfs loader for the rootkit",
+      "name": "Pre-OS Boot"
+    },
+    {
+      "technique": "T1588.002",
+      "reason": "public XMRig, SRBMiner and Lyrebird",
+      "name": "Tool"
+    },
+    {
+      "technique": "T1071.001",
+      "reason": "Ethereum RPC over HTTPS",
+      "name": "Web Protocols"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

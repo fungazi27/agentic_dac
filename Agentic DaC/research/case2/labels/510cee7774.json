@@ -1,0 +1,417 @@
+{
+  "id": "510cee7774",
+  "set": "holdout",
+  "source": "Securelist",
+  "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
+  "title": "Unsolicited audits: how AuditTeam masks ransomware",
+  "article_date": "2026-11-18",
+  "text_from": "research/phase1/holdout2/articles/text/510cee7774.txt",
+  "actor_or_campaign": "AuditTeam / OpsAgent",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1055",
+      "name": "Process Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "It injects shellcode into msiexec.exe using standard API calls: CreateProcessA, VirtualAllocEx, WriteProcessMemory, and CreateRemoteThread."
+      ]
+    },
+    {
+      "technique": "T1055.004",
+      "name": "Asynchronous Procedure Call",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It uses NtQueueApcThread instead of direct process creation for injection."
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "They are also protected by OLLVM obfuscation with control-flow flattening enabled."
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It retrieves an encrypted payload from the C2 server, decrypts it"
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It retrieves an encrypted payload from the C2 server, decrypts it"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "OpsAgent can optionally obtain its C2 address by reading a public GitHub repository"
+      ]
+    },
+    {
+      "technique": "T1003",
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | mimikatz_spawn | Launches mimikatz via named pipe |"
+      ]
+    },
+    {
+      "technique": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Command | pth_spawn | Runs shellcode with pass-the-hash technique |"
+      ]
+    },
+    {
+      "technique": "T1134.003",
+      "name": "Make and Impersonate Token",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Command | make_token | Creates token using username and password |"
+      ]
+    },
+    {
+      "technique": "T1134.001",
+      "name": "Token Impersonation/Theft",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Command | steal_token | Steals token from another process |"
+      ]
+    },
+    {
+      "technique": "T1056.001",
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The monitor command manages keylogging"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting."
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | ps | Gets a process list |"
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | ls | Lists files in current or specified directory |"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | info | Gets system information |"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | getuid | Gets current user |"
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | shell | Runs command in cmd.exe |"
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | download | Fetches a file from an infected machine |"
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Protocol frame types function as an extra command set enabling SOCKS proxy establishment"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "OpsAgent-rs initially communicates with the C2 via HTTP POST requests to retrieve commands."
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The C2 protocol runs over WebSocket with TLS"
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "OpsAgent resolves WinAPI functions dynamically by hash"
+      ]
+    },
+    {
+      "technique": "T1583.006",
+      "name": "Web Services",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Its command-and-control domains use Amazon CloudFront subdomains"
+      ]
+    },
+    {
+      "technique": "T1685",
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products"
+      ]
+    },
+    {
+      "technique": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange"
+      ]
+    },
+    {
+      "technique": "T1489",
+      "name": "Service Stop",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the module actively disrupts infrastructure by terminating database processes including SQL Server, Oracle, MySQL, PostgreSQL, MongoDB, and Redis. It also stops backup services such as Veeam."
+      ]
+    },
+    {
+      "technique": "T1490",
+      "name": "Inhibit System Recovery",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The module removes shadow copies, empties the recycle bin, and wipes temporary folders."
+      ]
+    },
+    {
+      "technique": "T1485",
+      "name": "Data Destruction",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "any file deletion overwrites content with random data before removing the entry, preventing forensic recovery"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1003.001",
+      "reason": "mimikatz implies LSASS memory",
+      "name": "LSASS Memory"
+    },
+    {
+      "technique": "T1134",
+      "reason": "parent of the token techniques; getsystem",
+      "name": "Access Token Manipulation"
+    },
+    {
+      "technique": "T1055.012",
+      "reason": "runpe runs a PE inside another process",
+      "name": "Process Hollowing"
+    },
+    {
+      "technique": "T1620",
+      "reason": "Rust loader runs the payload in its own process",
+      "name": "Reflective Code Loading"
+    },
+    {
+      "technique": "T1090.001",
+      "reason": "SOCKS and SMB-linked child agents",
+      "name": "Internal Proxy"
+    },
+    {
+      "technique": "T1021.002",
+      "reason": "agents linked over SMB",
+      "name": "SMB/Windows Admin Shares"
+    },
+    {
+      "technique": "T1068",
+      "reason": "signed driver used to kill security products",
+      "name": "Exploitation for Privilege Escalation"
+    },
+    {
+      "technique": "T1543.003",
+      "reason": "driver installed as a service",
+      "name": "Windows Service"
+    },
+    {
+      "technique": "T1036",
+      "reason": "driver disguised as Jiangmin; framework resembles a pentest tool",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1657",
+      "reason": "extortion through the ransom note",
+      "name": "Financial Theft"
+    },
+    {
+      "technique": "T1070.004",
+      "reason": "wipes temporary folders",
+      "name": "File Deletion"
+    },
+    {
+      "technique": "T1573.002",
+      "reason": "TLS and X25519",
+      "name": "Asymmetric Cryptography"
+    },
+    {
+      "technique": "T1102",
+      "reason": "C2 address read from GitHub",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1570",
+      "reason": "chunked file uploads between agents",
+      "name": "Lateral Tool Transfer"
+    },
+    {
+      "technique": "T1071",
+      "reason": "parent of web protocols",
+      "name": "Application Layer Protocol"
+    },
+    {
+      "technique": "T1120",
+      "reason": "drives command lists drives",
+      "name": "Peripheral Device Discovery"
+    },
+    {
+      "technique": "T1059",
+      "reason": "interactive shells",
+      "name": "Command and Scripting Interpreter"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

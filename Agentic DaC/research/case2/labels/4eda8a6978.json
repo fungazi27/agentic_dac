@@ -1,0 +1,336 @@
+{
+  "id": "4eda8a6978",
+  "set": "holdout",
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+  "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC‑0099-Sandworm collaboration",
+  "article_date": "2026-10-22",
+  "text_from": "research/phase1/holdout2/articles/text/4eda8a6978.txt",
+  "actor_or_campaign": "UAC-0099 handing off to Sandworm / MythicRatatoskr",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "UAC-0099 gained initial access to a grain logistics company in Ukraine via a spearphishing email with a malicious attachment"
+      ]
+    },
+    {
+      "technique": "T1053.005",
+      "name": "Scheduled Task",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a scheduled task named pdfopentask was executed on one machine in the target organization"
+      ]
+    },
+    {
+      "technique": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It executed a PowerShell payload from %temp%\\temporarydoc.txt."
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "MATCHBOIL persists MATCHWOK by adding the registry value UpdateMonitor to the registry key HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\"
+      ]
+    },
+    {
+      "technique": "T1543.003",
+      "name": "Windows Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "MythicRatatoskr is started as a Windows service with the name ieupdate."
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MATCHBOIL is a downloader that deployed, in this case, the MATCHWOK backdoor"
+      ]
+    },
+    {
+      "technique": "T1570",
+      "name": "Lateral Tool Transfer",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "additional MythicRatatoskr samples were subsequently deployed to other machines within the organization, this time using an OpenSSH SFTP server"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MythicRatatoskr sends information about the current user, hostname, and local network settings to the C&C server"
+      ]
+    },
+    {
+      "technique": "T1016",
+      "name": "System Network Configuration Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MythicRatatoskr sends information about the current user, hostname, and local network settings to the C&C server"
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the operators can use MythicRatatoskr to exfiltrate files and screenshots to the C&C server by using HTTPS routed through the Yggdrasil mesh network"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it communicates with its C&C server, which is also part of the network, via HTTPS on port 443"
+      ]
+    },
+    {
+      "technique": "T1090.003",
+      "name": "Multi-hop Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "MythicRatatoskr connects to the C&C server within the Yggdrasil mesh network."
+      ]
+    },
+    {
+      "technique": "T1678",
+      "name": "Delay Execution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Some samples also include a 10-minute startup delay"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The backdoor-specific configuration stored on disk is a JSON file encrypted via AES‑256‑CFB using a hardcoded key embedded in the binary"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Take screenshots of all active displays."
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "List the contents of the current working directory."
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Execute a shell command via cmd.exe."
+      ]
+    },
+    {
+      "technique": "T1090.001",
+      "name": "Internal Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The operators deployed the SOCKS5 server to proxy connections in the target network."
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The communication between peers within the Yggdrasil network is end-to-end protected."
+      ]
+    },
+    {
+      "technique": "T1132.001",
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "result – return command output, base64-encoded when present"
+      ]
+    },
+    {
+      "technique": "T1485",
+      "name": "Data Destruction",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The data-wiping attack was executed by deploying the SDelete utility via Active Directory Group Policy"
+      ]
+    },
+    {
+      "technique": "T1484.001",
+      "name": "Group Policy Modification",
+      "tactics": [
+        "defense-impairment",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "deploying the SDelete utility via Active Directory Group Policy"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1005",
+      "reason": "the article's table maps file collection to this",
+      "name": "Data from Local System"
+    },
+    {
+      "technique": "T1204.002",
+      "reason": "victim opens the attachment",
+      "name": "Malicious File"
+    },
+    {
+      "technique": "T1021.004",
+      "reason": "OpenSSH SFTP used to spread",
+      "name": "SSH"
+    },
+    {
+      "technique": "T1572",
+      "reason": "expose command forwards ports over the mesh",
+      "name": "Protocol Tunneling"
+    },
+    {
+      "technique": "T1090",
+      "reason": "parent of the proxy techniques",
+      "name": "Proxy"
+    },
+    {
+      "technique": "T1090.002",
+      "reason": "reverse SOCKS5 to an external host",
+      "name": "External Proxy"
+    },
+    {
+      "technique": "T1036.005",
+      "reason": "names like windowsdefendersvc.exe and OneDriveLiveUpdater.exe",
+      "name": "Match Legitimate Resource Name or Location"
+    },
+    {
+      "technique": "T1036.004",
+      "reason": "service named ieupdate",
+      "name": "Masquerade Task or Service"
+    },
+    {
+      "technique": "T1082",
+      "reason": "hostname sent at check-in",
+      "name": "System Information Discovery"
+    },
+    {
+      "technique": "T1497.003",
+      "reason": "startup delay could be read as time-based evasion",
+      "name": "Time Based Checks"
+    },
+    {
+      "technique": "T1573.002",
+      "reason": "Ed25519 keys and TLS",
+      "name": "Asymmetric Cryptography"
+    },
+    {
+      "technique": "T1027",
+      "reason": "embedded base64 peer list",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1560.001",
+      "reason": "SOCKS5 server extracted from an archive with WinRAR",
+      "name": "Archive via Utility"
+    },
+    {
+      "technique": "T1072",
+      "reason": "Group Policy used to push the wiper",
+      "name": "Software Deployment Tools"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

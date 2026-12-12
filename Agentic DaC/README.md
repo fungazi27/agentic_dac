@@ -72,8 +72,8 @@ Open http://localhost:5173. Requirements: Python 3.12+, Node.js 20.19+.
 
 | Release | Case | Milestone | Status |
 | --- | --- | --- | --- |
-| 1. Foundations | 1 | Collection and IoC extraction | First version done; held-out scoring next |
-| | 2 | TTP extraction and ATT&CK mapping | Not started |
+| 1. Foundations | 1 | Collection and IoC extraction | Done (rules scored on two held-out sets; optional model step built, not yet scored) |
+| | 2 | TTP extraction and ATT&CK mapping | Scope agreed; labeled test sets done (research/case2) |
 | | 3 | Deduplication, source trust, evidence store | Not started |
 | 2. Research agent | 4 | Agent loop: actor name to sourced profile | Not started |
 | | 5 | Guardrails and evaluation | Not started |

@@ -1,0 +1,220 @@
+{
+  "id": "4edbbf511c",
+  "set": "holdout",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "title": "PHANTOMPULSE: inside the updated blockchain C2 resolve",
+  "article_date": "2026-12-10",
+  "text_from": "research/phase1/holdout/articles/text/4edbbf511c.txt",
+  "actor_or_campaign": "PHANTOMPULSE",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "PHANTOMPULSE retrieves transactions for its configured wallet through Blockscout's APIs and decodes a C2 URL from the transaction input."
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The implant uses this URL for command traffic, with an embedded URL as a fallback."
+      ]
+    },
+    {
+      "technique": "T1008",
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The implant uses this URL for command traffic, with an embedded URL as a fallback."
+      ]
+    },
+    {
+      "technique": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Three new commands provide a persistent PowerShell runspace inside the hosting process"
+      ]
+    },
+    {
+      "technique": "T1622",
+      "name": "Debugger Evasion",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the loader checks for an attached debugger"
+      ]
+    },
+    {
+      "technique": "T1497.001",
+      "name": "System Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Several additional checks look for virtualization and analysis tools."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The loader decodes the resource using a custom Base64 alphabet. It applies repeating XOR with a 32-byte key, and decrypts the result with AES-256-CBC to recover the PHANTOMPULSE payload"
+      ]
+    },
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It then overwrites it with the implant's PE headers and sections."
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The analyzed sample adds an XOR-decoding step before API lookup and command-hash comparisons."
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Screenshot / file upload | /1542a992e/f8662a5/ |"
+      ]
+    },
+    {
+      "technique": "T1056.001",
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Keylog upload | /9f74664/cf60243e/<machine_id> |"
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The native host reads psb_<hex>.out and posts up to 240 KiB through the command-result endpoint."
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "PHANTOMPULSE attempts to delete each output file after reading it"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1102",
+      "reason": "parent of dead drop resolver",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1055",
+      "reason": "mapping the implant into a legitimate DLL's memory",
+      "name": "Process Injection"
+    },
+    {
+      "technique": "T1027",
+      "reason": "encrypted payload and obfuscated configuration",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1027.009",
+      "reason": "payload embedded in a PE resource",
+      "name": "Embedded Payloads"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "encrypted/encoded payload",
+      "name": "Encrypted/Encoded File"
+    },
+    {
+      "technique": "T1129",
+      "reason": "helper DLL loaded through the CLR",
+      "name": "Shared Modules"
+    },
+    {
+      "technique": "T1082",
+      "reason": "system report / heartbeat",
+      "name": "System Information Discovery"
+    },
+    {
+      "technique": "T1497",
+      "reason": "parent of system checks",
+      "name": "Virtualization/Sandbox Evasion"
+    },
+    {
+      "technique": "T1071",
+      "reason": "parent of web protocols",
+      "name": "Application Layer Protocol"
+    },
+    {
+      "technique": "T1105",
+      "reason": "native implant writes the helper DLL to disk",
+      "name": "Ingress Tool Transfer"
+    },
+    {
+      "technique": "T1204.002",
+      "reason": "delivery through abused Obsidian plugins (earlier research)",
+      "name": "Malicious File"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

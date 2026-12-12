@@ -1,0 +1,17 @@
+{
+  "id": "c3c6570192",
+  "set": "main",
+  "source": "Talos Intelligence",
+  "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/",
+  "title": "Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities",
+  "article_date": "2026-11-11",
+  "text_from": "research/phase1/testset/articles/text/c3c6570192.txt",
+  "actor_or_campaign": null,
+  "has_behaviors": false,
+  "behaviors": [],
+  "acceptable": [],
+  "notes": "Patch Tuesday summary. One CVE is noted as exploited in the wild, but no attacker behavior is described.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

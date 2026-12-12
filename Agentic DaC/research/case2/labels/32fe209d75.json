@@ -1,0 +1,70 @@
+{
+  "id": "32fe209d75",
+  "set": "holdout",
+  "source": "Sekoia",
+  "url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited",
+  "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
+  "article_date": "2026-11-10",
+  "text_from": "research/phase1/holdout/articles/text/32fe209d75.txt",
+  "actor_or_campaign": "Danfoss refrigeration controller attacks (attributed to IRGC-CEC)",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1595",
+      "name": "Active Scanning",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the threat actor began conducting reconnaissance more than a week before launching the attack campaign against French targets"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1565",
+      "reason": "temperature and alarm settings changed; the real fit is ATT&CK for ICS, out of scope",
+      "name": "Data Manipulation"
+    },
+    {
+      "technique": "T1565.001",
+      "reason": "stored controller parameters changed",
+      "name": "Stored Data Manipulation"
+    },
+    {
+      "technique": "T1190",
+      "reason": "exposed, unpatched controllers; exploitation only suspected",
+      "name": "Exploit Public-Facing Application"
+    },
+    {
+      "technique": "T1110.003",
+      "reason": "password spraying seen on honeypots, not tied to the actor",
+      "name": "Password Spraying"
+    },
+    {
+      "technique": "T1098",
+      "reason": "honeypot request renaming an admin account, possibly linked",
+      "name": "Account Manipulation"
+    },
+    {
+      "technique": "T1078.001",
+      "reason": "default-credential precedent from the same group",
+      "name": "Default Accounts"
+    },
+    {
+      "technique": "T1595.002",
+      "reason": "probing exposed Danfoss interfaces",
+      "name": "Vulnerability Scanning"
+    },
+    {
+      "technique": "T1590",
+      "reason": "read_units reveals the store's identity and location",
+      "name": "Gather Victim Network Information"
+    }
+  ],
+  "notes": "Most of the impact is ICS (Modify Parameter, Manipulation of Control). ICS is out of scope, so only enterprise behaviors are labeled.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

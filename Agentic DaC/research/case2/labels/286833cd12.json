@@ -1,0 +1,229 @@
+{
+  "id": "286833cd12",
+  "set": "main",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+  "title": "Shai-Hulud strikes again: CHAINDROP worm hits 400+ npm packages",
+  "article_date": "2026-08-06",
+  "text_from": "research/phase1/testset/articles/text/286833cd12.txt",
+  "actor_or_campaign": "Shai-Hulud / CHAINDROP worm",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The attackers trojanized the monorepo and embedded a self-propagating worm called CHAINDROP"
+      ]
+    },
+    {
+      "technique": "T1059.007",
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Execution is triggered via a preinstall hook in package.json."
+      ]
+    },
+    {
+      "technique": "T1546",
+      "name": "Event Triggered Execution",
+      "tactics": [
+        "privilege-escalation",
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The threat actor has placed a SessionStart hook in settings.json under the Claude directory that will run node .claude/setup.mjs if a new Claude session is started."
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the dropper will detect the platform/architecture of the machine"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "download bun v1.3.13 directly from the official release page"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "After execution, the bun temporary directory is deleted to cover its tracks."
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The payload is heavily obfuscated at 711 kilobytes, employing control-flow flattening with a string encoding scheme using Base91."
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "functions as a credential harvester, scanning over 300 unique patterns across many credential stores found on a developer machine"
+      ]
+    },
+    {
+      "technique": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "SSH private keys"
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "they are gzip-compressed and then encrypted with a randomly generated AES-256-GCM key"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it queries an Ethereum smart contract at address 0xE1f2395ee43e45A1556EC6438a88c31B83493103 to retrieve the current exfiltration endpoint at runtime"
+      ]
+    },
+    {
+      "technique": "T1008",
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "If the contract discovery fails, CHAINDROP searches GitHub commit history for a cryptographically signed marker"
+      ]
+    },
+    {
+      "technique": "T1567.001",
+      "name": "Exfiltration to Code Repository",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CHAINDROP will exfiltrate the data via a public GitHub repository based on Dune names using the compromised victim’s account"
+      ]
+    },
+    {
+      "technique": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "uses stolen npm credentials to automatically backdoor every other package the maintainer had publish rights to"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1195.001",
+      "reason": "compromised packages are developer dependencies",
+      "name": "Compromise Software Dependencies and Development Tools"
+    },
+    {
+      "technique": "T1586",
+      "reason": "maintainer account compromised",
+      "name": "Compromise Accounts"
+    },
+    {
+      "technique": "T1078",
+      "reason": "stolen npm and GitHub tokens used to publish",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1080",
+      "reason": "malicious hooks committed to up to 50 branches per repository",
+      "name": "Taint Shared Content"
+    },
+    {
+      "technique": "T1552.005",
+      "reason": "IMDS requests flagged by detections",
+      "name": "Cloud Instance Metadata API"
+    },
+    {
+      "technique": "T1552",
+      "reason": "parent of credentials in files",
+      "name": "Unsecured Credentials"
+    },
+    {
+      "technique": "T1560.003",
+      "reason": "custom gzip plus AES/RSA",
+      "name": "Archive via Custom Method"
+    },
+    {
+      "technique": "T1048",
+      "reason": "exfiltration endpoint from the contract",
+      "name": "Exfiltration Over Alternative Protocol"
+    },
+    {
+      "technique": "T1041",
+      "reason": "exfiltration to the C2 endpoint",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1036",
+      "reason": "commits authored as claude with chore: update config",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1059",
+      "reason": "node and bun run the payload",
+      "name": "Command and Scripting Interpreter"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

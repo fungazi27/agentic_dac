@@ -1,0 +1,17 @@
+{
+  "id": "5a7ed17ece",
+  "set": "holdout",
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+  "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+  "article_date": "2026-11-24",
+  "text_from": "research/phase1/holdout/articles/text/5a7ed17ece.txt",
+  "actor_or_campaign": null,
+  "has_behaviors": false,
+  "behaviors": [],
+  "acceptable": [],
+  "notes": "Vulnerability advisory. No attacker activity is described.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

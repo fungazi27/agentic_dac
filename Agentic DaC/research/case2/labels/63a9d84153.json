@@ -1,0 +1,363 @@
+{
+  "id": "63a9d84153",
+  "set": "main",
+  "source": "Microsoft Security",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+  "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+  "article_date": "2026-12-02",
+  "text_from": "research/phase1/testset/articles/text/63a9d84153.txt",
+  "actor_or_campaign": "SoftwareOK supply chain compromise / DeviceSync (VmBaseTool) RAT",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1195.002 – Compromise Software Supply Chain: tampered utilities reached devices through normal distribution and update paths."
+      ]
+    },
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1059.006 / .001 / .003 – Python, PowerShell, and Windows Command Shell"
+      ]
+    },
+    {
+      "technique": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1059.006 / .001 / .003 – Python, PowerShell, and Windows Command Shell"
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The terminal.exec handler passes a server-supplied command to cmd.exe"
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1547.001 / T1053.005 – Registry Run Keys and Scheduled Task: two observed ways to relaunch the client."
+      ]
+    },
+    {
+      "technique": "T1053.005",
+      "name": "Scheduled Task",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1547.001 / T1053.005 – Registry Run Keys and Scheduled Task: two observed ways to relaunch the client."
+      ]
+    },
+    {
+      "technique": "T1518",
+      "name": "Software Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1518 / T1057 – Software Discovery and Process Discovery: AI/ML package inventory and the ToDesk process check."
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1518 / T1057 – Software Discovery and Process Discovery: AI/ML package inventory and the ToDesk process check."
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1071.001 / T1105 – Web Protocols and Ingress Tool Transfer: the agent’s command channel and the downloaded components."
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1071.001 / T1105 – Web Protocols and Ingress Tool Transfer: the agent’s command channel and the downloaded components."
+      ]
+    },
+    {
+      "technique": "T1559",
+      "name": "Inter-Process Communication",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "T1559 – Inter-Process Communication: native KKKD controllers and named-pipe workers."
+      ]
+    },
+    {
+      "technique": "T1564.003",
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the later dsv2 package used pythonw.exe to start py_client_dsv2.py without a console window"
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Files use system-like names or appear in a Run key."
+      ]
+    },
+    {
+      "technique": "T1573.001",
+      "name": "Symmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The recovered code applied Advanced Encryption Standard in Galois/Counter Mode (AES-GCM) to application messages"
+      ]
+    },
+    {
+      "technique": "T1132.001",
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "File contents and images are base64-encoded for transport inside the encrypted messages"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "For screenshots, the client copies desktop pixels through Windows graphics APIs, encodes the image as JPEG, and returns it in a command reply."
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "File handlers browse directories, read selected files, write supplied content, and delete files or folders."
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The relay handler connects to a host and TCP or User Datagram Protocol (UDP) port specified by the operator."
+      ]
+    },
+    {
+      "technique": "T1518.001",
+      "name": "Security Software Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "A separate security-product discovery handler matches running process names against an embedded list"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "commands that queried the Windows version, user and group context, desktop location, and network configuration"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "whoami /groups"
+      ]
+    },
+    {
+      "technique": "T1016",
+      "name": "System Network Configuration Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "ipconfig /all"
+      ]
+    },
+    {
+      "technique": "T1016.001",
+      "name": "Internet Connection Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "ran curl.exe and nslookup.exe to determine the device’s public IPv4 address"
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "resolve Windows APIs at runtime, copy an embedded buffer into allocated memory, and mark that memory executable"
+      ]
+    },
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The child loads the supplied module into its own memory and returns the result to the parent."
+      ]
+    },
+    {
+      "technique": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Each launcher then runs the embedded payload in a thread within its own process."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1059",
+      "reason": "parent of the interpreters",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1036",
+      "reason": "legitimate application launched as cover",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1069.001",
+      "reason": "whoami /groups shows group context",
+      "name": "Local Groups"
+    },
+    {
+      "technique": "T1567.002",
+      "reason": "MinIO object-storage transfers",
+      "name": "Exfiltration to Cloud Storage"
+    },
+    {
+      "technique": "T1041",
+      "reason": "file retrieval over the command channel",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1070.004",
+      "reason": "file deletion handler",
+      "name": "File Deletion"
+    },
+    {
+      "technique": "T1008",
+      "reason": "domain-based download fallback",
+      "name": "Fallback Channels"
+    },
+    {
+      "technique": "T1571",
+      "reason": "C2 on TCP 9876, 7006, 7007",
+      "name": "Non-Standard Port"
+    },
+    {
+      "technique": "T1095",
+      "reason": "native backdoor raw TCP connections",
+      "name": "Non-Application Layer Protocol"
+    },
+    {
+      "technique": "T1055",
+      "reason": "embedded payload run in allocated executable memory",
+      "name": "Process Injection"
+    },
+    {
+      "technique": "T1106",
+      "reason": "Windows graphics APIs",
+      "name": "Native API"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}
