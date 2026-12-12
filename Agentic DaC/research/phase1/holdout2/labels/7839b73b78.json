@@ -1,0 +1,13 @@
+{
+ "id": "7839b73b78",
+ "source": "Elastic Security Labs",
+ "url": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+ "title": "GitHub threat detection: 50 rules for identity and CI/CD",
+ "article_date": "2026-12-07",
+ "has_iocs": false,
+ "actor_or_campaign": "",
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

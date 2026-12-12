@@ -1,0 +1,13 @@
+{
+ "id": "ab680f5417",
+ "source": "Check Point Research",
+ "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+ "title": "The State of Ransomware Q3 2026",
+ "article_date": "2026-11-17",
+ "has_iocs": false,
+ "actor_or_campaign": "",
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

@@ -1,0 +1,305 @@
+{
+ "id": "4eda8a6978",
+ "source": "ESET WeLiveSecurity",
+ "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+ "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC‑0099-Sandworm collaboration",
+ "article_date": "2026-10-22",
+ "has_iocs": true,
+ "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)",
+ "iocs": [
+  {
+   "value": "01855153ca7a33ad5ff36451de5612dfba0dd2ca",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "028ca11f3f0d8396043af7bf756231fc2f50f829",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "09c816697c0c2aff9b4ff58681558ca30d04c9cd",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "131a371a1e4ee78ec3b2863607c99290ec3b58a6",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "4e3e6577866e4ce2ed73ca089700ae04230e768f",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "69969eeb7e0a3d84c4e70193636fcf934c6aa388",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "8ceb5f8bcdf4995b7164996f1429d682613bb17b",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "9085896989947c0919a660352f75f6b233fc645b",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "b69ef0e45b401440c0fde22046775d0c57e87415",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "d5f9288daebf87ae4579945f8dc6cf235b093cfd",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "d7e6a5a46c6ed3510997e91b11e51be0250fd2a2",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "e29af83a07fb32eb47c28733a9382e766d53f704",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MythicRatatoskr or SOCKS5 tool",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "uztickets.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "MATCHWOK C&C",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  },
+  {
+   "value": "egyptanimals.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "article_date": "2026-10-22",
+   "role": "hosted the downloader payload",
+   "actor_or_campaign": "MythicRatatoskr (UAC-0099 / Sandworm)"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "109.176.250.101",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "193.93.119.42",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "23.137.249.65",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "37.205.14.171",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "51.15.204.214",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "51.255.223.60",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "62.210.85.80",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "65.21.57.122",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "78.27.153.163",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "95.217.35.92",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "0.ygg.l1qu1d.net",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "b.ygg.yt",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "bode.theender.net",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "g.ygg.yt",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "helium.avevad.com",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "ip6.fvm.mywire.org",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "london.sabretruth.org",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "mlupo.duckdns.org",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "n.ygg.yt",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "s2.i2pd.xyz",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "spain.magicum.net",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "srl.newsdeef.eu",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "sto01.yggdrasil.hosted-by.skhron.eu",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "sysop.link",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "vpn.ltha.de",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "y.zbin.eu",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "ygg-nl.incognet.io",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "ygg.ace.ctrl-c.liu.se",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "ygg1.grin.hu",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "yggdrasil.neilalexander.dev",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "yggdrasil.sunsung.fun",
+   "reason": "public Yggdrasil peer"
+  },
+  {
+   "value": "000000000143db657d1d6f80b5066dd109a4cb31f7dc6cb5d56050fffb014217",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "0000000998b5ff8c0f1115ce9212f772d0427151f50fe858e6de1d22600f1680",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "0000006149970f245e6cec43664bce203f2514b60a153e194f31e2b229a1339d",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "5636b3af4738c3998284c4805d91209cab38921159c66a6f359f3f692af1c908",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "ecbbcb3298e7d3b4196103333c3e839cfe47a6ca47602b94a6d596683f6bb358",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "f91b909f43829f8b20732b3bcf80cbc4bb078dd47b41638379a078e35984c9a4",
+   "reason": "Yggdrasil peer public key"
+  },
+  {
+   "value": "51.15.204.214",
+   "reason": "public Yggdrasil map site"
+  },
+  {
+   "value": "127.0.0.1",
+   "reason": "loopback"
+  },
+  {
+   "value": "microsoft.net",
+   "reason": "path segment"
+  },
+  {
+   "value": "adomd.net",
+   "reason": "path segment"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

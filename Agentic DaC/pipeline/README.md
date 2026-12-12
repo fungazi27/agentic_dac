@@ -4,14 +4,15 @@ Code for the agent's stages. Each case has its own folder.
 
 ## Case 1: IoC extraction (`case1/`)
 
-Reads article links from the feed app, fetches each page, and extracts hashes (MD5, SHA-1, SHA-256), IPv4 addresses and domains into a SQLite ledger. Rules only, no model.
+Reads article links from the feed app, uses the full text the feed carries (or fetches the page when it doesn't), and extracts hashes (MD5, SHA-1, SHA-256), IPv4 addresses and domains into a SQLite ledger. Rules find and filter candidates; an optional model step (`--model`) reviews the calls that depend on the sentence.
 
 | File | What it does |
 | --- | --- |
-| `collect.py` | Reads `latest_cyber_news.json` from the feed app, fetches new links (3 seconds between requests to the same site), decodes values hidden by Cloudflare email protection, extracts text with trafilatura, runs the extractor and writes the ledger. Raw HTML is never saved. |
+| `collect.py` | Reads `latest_cyber_news.json` from the feed app. For each new link it uses the feed's full text from `backend/output/latest_article_content.json` when that text has at least 150 words and isn't a teaser; otherwise it fetches the page (3 seconds between requests to the same site). It records which source was used (`text_source`), decodes values hidden by Cloudflare email protection, extracts text with trafilatura, runs the extractor and writes the ledger. Raw HTML is never saved. |
 | `extract.py` | The extractor: undoes defanging, finds candidates with patterns, then filters them (see the module docstring for the rules). |
+| `review.py` | Optional model review. Sends the article and every candidate (values the rules kept, plus near misses: values the article defanged, or hashes on a line naming a hash type, that the rules rejected) to Claude (`claude-opus-5-5`), which keeps or drops each one under the labeling rule. Decisions are cached in `data/review_cache/` (local only), so re-runs don't call the API again. |
 | `ledger.py` | SQLite ledger (`data/case1.db`): one row per article (normalized URL, source, dates, fetch status, content hash, text path, empty story ID) and one row per IoC. Used to skip links already processed. |
-| `score.py` | Scores the extractor on a labeled set: the main test set in `research/phase1/testset/` (used to tune the rules) or, with `--testset`, the held-out set in `research/phase1/holdout/` (not used to write the rules). |
+| `score.py` | Scores the extractor on a labeled set: the main test set in `research/phase1/testset/` (used to tune the rules) or, with `--testset`, a held-out set: `research/phase1/holdout/` (v1, influenced the rules once) or `research/phase1/holdout2/` (v2, not used to change any rule). |
 | `report.py` | Writes a Markdown report of a live run from the ledger. |
 | `lists.py` | Downloads the reference lists into `data/`. |
 | `data/` | `tlds.txt` (IANA top-level domains), `allowlist_domains.txt` (legitimate services), `shared_services.txt` (tunnels and hosting where a subdomain belongs to one user), `allowlist_ips.txt` (Cloudflare, GitHub and public DNS resolver ranges). Local only: `public_suffix_private.txt` (shared hosting and dynamic DNS from the Public Suffix List), `popular_domains.txt` (Tranco top 200,000), `case1.db`, `text/`. |
@@ -38,7 +39,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ```bash
 .venv/bin/python -m case1.score --testset ../research/phase1/holdout --errors
+.venv/bin/python -m case1.score --testset ../research/phase1/holdout2 --errors
 ```
+
+Add `--model` to `case1.score` or `case1.collect` to run the model review step. It needs Anthropic API credentials: `ant auth login`, or set `ANTHROPIC_API_KEY`. `case1.score --model --dry-run` prints the prompts without calling the API.
 
 To save results as Markdown in `case1/results/` (local only, not in git):
 
@@ -55,7 +59,7 @@ To save results as Markdown in `case1/results/` (local only, not in git):
 ### Known limits
 
 - Plain (not defanged) domains are kept only when words like "domain", "C2", "exfiltration", "malicious" or "block" come shortly before them. Domains named in a plain list without such words are missed.
-- Whether a value belongs to the attacker sometimes depends on the sentence ("a known VPN endpoint", "the Host header"). Rules catch common patterns only; this is where a model would help.
+- Whether a value belongs to the attacker sometimes depends on the sentence ("a known VPN endpoint", "public peers", "renamed legitimate binary"). Rules alone catch common patterns only; the `--model` step is for these cases. It reviews only values the rules found or nearly found, so a plain value the rules never matched is still missed.
 - Hash filtering relies on table headers, the words just before a value, and the label above a bare value (commit, key, revision, digest, import hash). Keys described only in a sentence ("uses different keys to encrypt ...: <value>") still slip through.
 - A plain IP in an article that defangs its other IPs is dropped, even when the sentence calls it the attack source.
 - Telling a legitimate but abused service, or a placeholder, from attacker infrastructure when both are defanged ("a consumer bot-building service", "placeholder domain") needs the sentence.

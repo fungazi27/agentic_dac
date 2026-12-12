@@ -1,0 +1,18 @@
+Unit 42|https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+Unit 42|https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/
+Securelist|https://securelist.com/auditteam-opsagent-forced-audit/122031/
+Securelist|https://securelist.com/operation-shadowcloud-graphdoor/122005/
+ESET WeLiveSecurity|https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/
+ESET WeLiveSecurity|https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/
+ESET WeLiveSecurity|https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/
+Sekoia|https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits
+Check Point Research|https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/
+Check Point Research|https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/
+Aikido|https://www.aikido.dev/blog/tensorlake-npm-package-compromised
+Step Security|https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised
+ISC SANS|https://isc.sans.edu/diary/rss/33600
+Elastic Security Labs|https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis
+Check Point Research|https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/
+SentinelOne Labs|https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/
+Socket|https://socket.dev/blog/npm-batch-approval
+Elastic Security Labs|https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd

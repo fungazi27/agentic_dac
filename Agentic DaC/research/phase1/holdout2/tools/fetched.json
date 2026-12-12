@@ -1,0 +1,195 @@
+[
+ {
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+  "key": "6da5018ecf",
+  "status": 200,
+  "final_url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+  "hidden_emails": 0,
+  "words": 3266,
+  "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+  "date": "2026-11-30"
+ },
+ {
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
+  "key": "918174e484",
+  "status": 200,
+  "final_url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
+  "hidden_emails": 0,
+  "words": 787,
+  "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
+  "date": "2026-11-17"
+ },
+ {
+  "source": "Securelist",
+  "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
+  "key": "510cee7774",
+  "status": 200,
+  "final_url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
+  "hidden_emails": 0,
+  "words": 2783,
+  "title": "Unsolicited audits: how AuditTeam masks ransomware",
+  "date": "2026-11-18"
+ },
+ {
+  "source": "Securelist",
+  "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+  "key": "e8de38078d",
+  "status": 200,
+  "final_url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+  "hidden_emails": 0,
+  "words": 4119,
+  "title": "Operation ShadowCloud: GraphDoor backdoor, plug-ins and attribution",
+  "date": "2026-11-17"
+ },
+ {
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+  "key": "a731319ae3",
+  "status": 200,
+  "final_url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+  "hidden_emails": 0,
+  "words": 2681,
+  "title": "Exchange for breakfast: Turla\u2019s Cereal tricks are not for kids",
+  "date": "2026-11-10"
+ },
+ {
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+  "key": "a9c6a0863b",
+  "status": 200,
+  "final_url": "https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+  "hidden_emails": 0,
+  "words": 3642,
+  "title": "SlippyNunchucks hijacks Sogou Input Method\u2019s brand promotion mechanism to distribute malware",
+  "date": "2026-11-04"
+ },
+ {
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+  "key": "4eda8a6978",
+  "status": 200,
+  "final_url": "https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+  "hidden_emails": 0,
+  "words": 4201,
+  "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC\u20110099-Sandworm collaboration",
+  "date": "2026-10-22"
+ },
+ {
+  "source": "Sekoia",
+  "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+  "key": "0a281e08dc",
+  "status": 200,
+  "final_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+  "hidden_emails": 0,
+  "words": 3715,
+  "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+  "date": "2026-11-04"
+ },
+ {
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+  "key": "5d09561e72",
+  "status": 200,
+  "final_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+  "hidden_emails": 0,
+  "words": 5606,
+  "title": "Volant Manticore: Flying Under the Radar",
+  "date": "2026-11-24"
+ },
+ {
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+  "key": "8cf8fd9870",
+  "status": 200,
+  "final_url": "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+  "hidden_emails": 0,
+  "words": 5367,
+  "title": "Not All That Glitters Is Gold: Tracking CopperDragon\u2019s Sparrow Framework Around the Globe",
+  "date": "2026-11-10"
+ },
+ {
+  "source": "Aikido",
+  "url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+  "key": "75f5e32348",
+  "status": 200,
+  "final_url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+  "hidden_emails": 0,
+  "words": 875,
+  "title": "tensorlake NPM package compromised with Shai Hulud worm",
+  "date": "2026-11-24"
+ },
+ {
+  "source": "Step Security",
+  "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
+  "key": "7f728080b0",
+  "status": 200,
+  "final_url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
+  "hidden_emails": 0,
+  "words": 1871,
+  "title": "Microsoft agent-framework PyPI Package Compromised",
+  "date": "2026-11-18"
+ },
+ {
+  "source": "ISC SANS",
+  "url": "https://isc.sans.edu/diary/rss/33600",
+  "key": "b63fc48dd6",
+  "status": 200,
+  "final_url": "https://isc.sans.edu/diary/rss/33600",
+  "hidden_emails": 0,
+  "words": 497,
+  "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748)",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+  "key": "dd636aac1d",
+  "status": 200,
+  "final_url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+  "hidden_emails": 0,
+  "words": 4620,
+  "title": "NemesIIS (CVE-2026-142748): Hunts, IOCs, and remediation",
+  "date": "2026-12-10"
+ },
+ {
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+  "key": "ab680f5417",
+  "status": 200,
+  "final_url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+  "hidden_emails": 0,
+  "words": 450,
+  "title": "The State of Ransomware Q3 2026",
+  "date": "2026-11-17"
+ },
+ {
+  "source": "SentinelOne Labs",
+  "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+  "key": "f84a511b8e",
+  "status": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "source": "Socket",
+  "url": "https://socket.dev/blog/npm-batch-approval",
+  "key": "6514646cf0",
+  "status": 200,
+  "final_url": "https://socket.dev/blog/npm-batch-approval",
+  "hidden_emails": 0,
+  "words": 797,
+  "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+  "date": "2026-12-09"
+ },
+ {
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+  "key": "7839b73b78",
+  "status": 200,
+  "final_url": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+  "hidden_emails": 0,
+  "words": 2340,
+  "title": "GitHub threat detection: 50 rules for identity and CI/CD",
+  "date": "2026-12-07"
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "id": "0a281e08dc",
+ "source": "Sekoia",
+ "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+ "title": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+ "article_date": "2026-11-04",
+ "has_iocs": true,
+ "actor_or_campaign": "APT29 watering holes",
+ "iocs": [
+  {
+   "value": "109.104.106.107",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "hosts the fingerprinting script",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "a.plerdy.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "ad.starx-net.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "ads-it-assets.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "america250.holiday",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "assets-int.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "cdn.adv-static.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "edge-ord.clouds-stacks.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "static.flux-telemetry.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "theowo.club",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  },
+  {
+   "value": "wpvortex-mod.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits",
+   "article_date": "2026-11-04",
+   "role": "attacker or compromised delivery infrastructure",
+   "actor_or_campaign": "APT29 watering holes"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "america250.org",
+   "reason": "legitimate site proxied by the attacker"
+  },
+  {
+   "value": "139.0.0.0",
+   "reason": "Chrome version"
+  },
+  {
+   "value": "libexploit.so",
+   "reason": "file name"
+  },
+  {
+   "value": "com.android.chrome",
+   "reason": "package name"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

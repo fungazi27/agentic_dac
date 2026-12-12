@@ -1,0 +1,22 @@
+{
+ "id": "b63fc48dd6",
+ "source": "ISC SANS",
+ "url": "https://isc.sans.edu/diary/rss/33600",
+ "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748)",
+ "article_date": "2026-12-10",
+ "has_iocs": false,
+ "actor_or_campaign": "NemesIIS honeypot update",
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "asp.net",
+   "reason": "technology name"
+  },
+  {
+   "value": "sans.edu",
+   "reason": "author's affiliation"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

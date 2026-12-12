@@ -22,6 +22,7 @@ from collections import defaultdict
 from datetime import date
 
 from .extract import extract
+from .review import review
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TESTSET = os.path.normpath(os.path.join(HERE, "..", "..", "research", "phase1", "testset"))
@@ -47,7 +48,10 @@ def main() -> None:
     ap.add_argument("--errors", action="store_true", help="list misses and wrong values")
     ap.add_argument("--report", metavar="PATH", help="also write the results as a Markdown file")
     ap.add_argument("--testset", default=TESTSET, help="labeled set folder (default: research/phase1/testset)")
+    ap.add_argument("--model", action="store_true", help="rules + model review (review.py); calls the API unless cached")
+    ap.add_argument("--dry-run", action="store_true", help="with --model: print prompts, call nothing")
     args = ap.parse_args()
+    run = (lambda t: review(t, dry_run=args.dry_run)) if args.model else extract
 
     tp = defaultdict(int); fn = defaultdict(int); fp = defaultdict(int)
     by_source = defaultdict(lambda: [0, 0, 0])  # tp, fn, fp
@@ -57,7 +61,7 @@ def main() -> None:
         neutral = {i["value"].lower() for i in label["iocs"] if not i["in_focus"] and "looks_like" not in i}
         excluded = {x["value"].lower() for x in label["excluded_lookalikes"]}
         cidrs = [ipaddress.ip_network(i["value"], strict=False) for i in label["iocs"] if i["type"] == "cidr"]
-        got = {(r["type"], r["value"]): r for r in extract(text)}
+        got = {(r["type"], r["value"]): r for r in run(text)}
         # A host inside a labeled attacker range is part of that IoC: neutral, unless excluded.
         for typ, value in got:
             if typ == "ipv4" and value not in excluded and any(ipaddress.ip_address(value) in n for n in cidrs):
@@ -102,7 +106,7 @@ def main() -> None:
         head = "| | Found | Missed | Wrong | Precision | Recall | Target met |\n| --- | --- | --- | --- | --- | --- | --- |"
         lines = [
             f"# Case 1 test-set score ({date.today().isoformat()})", "",
-            f"Extractor `case1/extract.py` on the labeled set in `{os.path.relpath(args.testset, os.path.join(HERE, '..', '..'))}` "
+            f"{'Rules + model review (`case1/review.py`)' if args.model else 'Extractor `case1/extract.py`'} on the labeled set in `{os.path.relpath(args.testset, os.path.join(HERE, '..', '..'))}` "
             f"({len({e for e in by_source})} sources, {sum(sum(v[:2]) for v in by_source.values())} expected IoCs). "
             f"Target: {TARGET:.0%} precision and {TARGET:.0%} recall. Made by `python -m case1.score --report`.", "",
             *(["**Caveat:** the rules were tuned on this same test set, so these numbers are optimistic.", ""]

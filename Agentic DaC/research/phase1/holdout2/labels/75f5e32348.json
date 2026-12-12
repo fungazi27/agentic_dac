@@ -1,0 +1,62 @@
+{
+ "id": "75f5e32348",
+ "source": "Aikido",
+ "url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+ "title": "tensorlake NPM package compromised with Shai Hulud worm",
+ "article_date": "2026-11-24",
+ "has_iocs": true,
+ "actor_or_campaign": "tensorlake npm compromise (Shai Hulud)",
+ "iocs": [
+  {
+   "value": "25a0735d0db7dc40e5d45ce42d9c106067e6a66e184d967cfecfab17c3bcb5ef",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+   "article_date": "2026-11-24",
+   "role": "setup.mjs",
+   "actor_or_campaign": "tensorlake npm compromise (Shai Hulud)"
+  },
+  {
+   "value": "b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec",
+   "type": "sha256",
+   "in_focus": true,
+   "source_url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+   "article_date": "2026-11-24",
+   "role": "Math_Symbol.js",
+   "actor_or_campaign": "tensorlake npm compromise (Shai Hulud)"
+  },
+  {
+   "value": "iseekaigogo.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+   "article_date": "2026-11-24",
+   "role": "C2",
+   "actor_or_campaign": "tensorlake npm compromise (Shai Hulud)"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "b614155fd88114d40549b259457bcf921df091b9",
+   "reason": "Ethereum contract address"
+  },
+  {
+   "value": "779f83ae56309682bedb04816c19d358c4b21040",
+   "reason": "Ethereum wallet address"
+  },
+  {
+   "value": "eth.llamarpc.com",
+   "reason": "public RPC service"
+  },
+  {
+   "value": "rpc.ankr.com",
+   "reason": "public RPC service"
+  },
+  {
+   "value": "ethereum.publicnode.com",
+   "reason": "public RPC service"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

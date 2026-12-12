@@ -1,0 +1,34 @@
+{
+ "id": "7f728080b0",
+ "source": "Step Security",
+ "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
+ "title": "Microsoft agent-framework PyPI Package Compromised",
+ "article_date": "2026-11-18",
+ "has_iocs": false,
+ "actor_or_campaign": "Microsoft agent-framework PyPI compromise",
+ "iocs": [],
+ "excluded_lookalikes": [
+  {
+   "value": "webhook.site",
+   "reason": "legitimate service used for exfiltration"
+  },
+  {
+   "value": "169.254.169.254",
+   "reason": "cloud metadata endpoint"
+  },
+  {
+   "value": "106.13.0.0",
+   "reason": "version number"
+  },
+  {
+   "value": "management.azure.com",
+   "reason": "legitimate service"
+  },
+  {
+   "value": "vault.azure.net",
+   "reason": "legitimate service"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}
