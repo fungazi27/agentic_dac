@@ -105,6 +105,19 @@ These five were picked to cover the hardest judgment calls:
 | `0bc0d6cc25` PolinRider | main | Supply chain through pull requests; later stages come from victim reports |
 | `29de21c8d6` AI-assisted Linux intrusions | main | 26 stated IDs across eight intrusions |
 
+To review them:
+
+1. Make one page per article, with its labels, quotes and acceptable entries:
+
+   ```bash
+   cd "Agentic DaC/research/case2" && python3 tools/spotcheck.py
+   ```
+
+   This writes `research/case2/spotcheck/<id>.md` (local only, not in git).
+2. Open each page. It links the saved article text, under
+   `research/phase1/{testset,holdout}/articles/text/<id>.txt`, and the original URL.
+3. Record any change in `tools/specs.py`, then rerun `python3 tools/build.py`.
+
 For each one, check:
 
 - whether anything labeled shouldn't be;
