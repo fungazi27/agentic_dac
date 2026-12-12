@@ -64,3 +64,23 @@ To save results as Markdown in `case1/results/` (local only, not in git):
 - A plain IP in an article that defangs its other IPs is dropped, even when the sentence calls it the attack source.
 - Telling a legitimate but abused service, or a placeholder, from attacker infrastructure when both are defanged ("a consumer bot-building service", "placeholder domain") needs the sentence.
 - The allowlist and popular-domain list drop abused legitimate services by design (Decision Log, 2026-12-08: keep only values the attacker controls or created). A compromised popular site is dropped too.
+
+## Case 2: ATT&CK mapping (`case2/`)
+
+Case 2 reads an article and returns the ATT&CK Enterprise v20.1 techniques that the attacker it describes used. Each technique comes with a verbatim evidence quote. The labeled sets and the labeling rules are in [`research/case2/`](../research/case2/README.md).
+
+| File | What it does |
+| --- | --- |
+| `case2/attack.py` | Loads the v20.1 technique table and the revoked-ID map from `research/case2/attack/` |
+| `case2/extract.py` | The code-only part of the method. It reads technique IDs that the article writes itself (tables, lists, the shorthand `T1059.006 / .001`, and YARA tags like `T1071_001`). It maps revoked IDs to their replacements, drops IDs that don't exist, and keeps the line each ID is on as the quote |
+| `case2/score.py` | Scores against the labels. Technique level is the target (90% precision, 80% recall). Exact-ID accuracy is reported separately, and recall is split into "stated in text" and "prose only". A returned technique whose quote isn't in the article counts as wrong |
+
+Behaviors described only in prose need the model step, which isn't built yet. It needs API billing.
+
+```bash
+.venv/bin/python -m case2.score --errors
+.venv/bin/python -m case2.score --set holdout
+.venv/bin/python -m case2.score --report case2/results/$(date +%F)_main_score.md
+```
+
+Score the held-out set once per method, and don't tune against it. Reports go to `case2/results/` (local only, not in git). The scorer needs the phase 1 articles saved locally under `research/phase1/*/articles/text/`.
