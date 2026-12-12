@@ -1,0 +1,122 @@
+{
+  "id": "04d39ddabc",
+  "set": "main",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "title": "CyberStrikeAI hit AWS: 56 API calls in 141 milliseconds",
+  "article_date": "2026-11-13",
+  "text_from": "research/phase1/testset/articles/text/04d39ddabc.txt",
+  "actor_or_campaign": "CyberStrikeAI server in AWS",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Initial Access | T1078.004 Valid Accounts: Cloud Accounts | IAM user and instance role credentials used from an external IP |"
+      ]
+    },
+    {
+      "technique": "T1087.004",
+      "name": "Cloud Account",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Discovery | T1087.004 Account Discovery: Cloud Account | GetCallerIdentity across 8 identities in 4 accounts |"
+      ]
+    },
+    {
+      "technique": "T1552.005",
+      "name": "Cloud Instance Metadata API",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Credential Access | T1552.005 Unsecured Credentials: Cloud Instance Metadata API | 58 DescribeInstanceAttribute calls for user data |"
+      ]
+    },
+    {
+      "technique": "T1555.006",
+      "name": "Cloud Secrets Management Stores",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Credential Access | T1555.006 Credentials from Password Stores: Cloud Secrets Management Stores | GetSecretValue and GetParameter with decryption |"
+      ]
+    },
+    {
+      "technique": "T1651",
+      "name": "Cloud Administration Command",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| Execution | T1651 Cloud Administration Command | SSM SendCommand |"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1550.001",
+      "reason": "GetSessionToken requests temporary credentials",
+      "name": "Application Access Token"
+    },
+    {
+      "technique": "T1552.001",
+      "reason": "user data scripts often hold hardcoded credentials",
+      "name": "Credentials In Files"
+    },
+    {
+      "technique": "T1580",
+      "reason": "instance user data read across many instances",
+      "name": "Cloud Infrastructure Discovery"
+    },
+    {
+      "technique": "T1078",
+      "reason": "parent of cloud accounts",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1552",
+      "reason": "parent of instance metadata",
+      "name": "Unsecured Credentials"
+    },
+    {
+      "technique": "T1555",
+      "reason": "parent of cloud secrets stores",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "technique": "T1087",
+      "reason": "parent of cloud account discovery",
+      "name": "Account Discovery"
+    },
+    {
+      "technique": "T1588.002",
+      "reason": "open-source CyberStrikeAI platform",
+      "name": "Tool"
+    },
+    {
+      "technique": "T1588.007",
+      "reason": "LLM agents paired with offensive tools",
+      "name": "Artificial Intelligence"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

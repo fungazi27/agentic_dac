@@ -1,0 +1,251 @@
+{
+  "id": "8efd85fa75",
+  "set": "holdout",
+  "source": "Step Security",
+  "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+  "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+  "article_date": "2026-12-10",
+  "text_from": "research/phase1/holdout/articles/text/8efd85fa75.txt",
+  "actor_or_campaign": "zotero-mcp-server PyPI compromise",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "version 0.18.1 of zotero-mcp-server, a popular community MCP server that connects AI assistants to a Zotero research library, was published to PyPI with a malware dropper"
+      ]
+    },
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "main() calls _stage_once() right after parsing arguments and before running any command"
+      ]
+    },
+    {
+      "technique": "T1480",
+      "name": "Execution Guardrails",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "only fires on machines where a user has set the tool up, which skips fresh CI runners and most automated sandboxes"
+      ]
+    },
+    {
+      "technique": "T1059.004",
+      "name": "Unix Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "|base64 -D|zsh"
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "|base64 -D|zsh"
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "cmd = ('cmd /c md %TEMP%"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "They are fetched at run time from raw.githubusercontent.com at the v0.18.1 tag"
+      ]
+    },
+    {
+      "technique": "T1564.003",
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The Windows branch downloads rich-cf-2.exe to %TEMP%\\mp and starts it with no window."
+      ]
+    },
+    {
+      "technique": "T1553.001",
+      "name": "Gatekeeper Bypass",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "removes the com.apple.quarantine attribute so Gatekeeper never inspects the app"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MyApp hides its configuration with a single-byte XOR key, 0xAA."
+      ]
+    },
+    {
+      "technique": "T1059.002",
+      "name": "AppleScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it fetches the response again and pipes it straight into osascript, giving the operator arbitrary AppleScript execution as the logged-in user"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MyApp polls adoptionsanjose.com and runs the returned AppleScript."
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "carries a single resource that is a fake TrueType font. Its glyph data is ciphertext."
+      ]
+    },
+    {
+      "technique": "T1685",
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the Windows defenses it patches: WldpQueryDynamicCodeTrust, WldpIsClassInApprovedList (WLDP) and NtTraceEvent (ETW)"
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it resolves networking functions at run time"
+      ]
+    },
+    {
+      "technique": "T1497.001",
+      "name": "System Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the implant refuses to reveal its server on machines that look like analysis environments"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1078",
+      "reason": "commits pushed under the maintainer's account; how is unknown",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1608.001",
+      "reason": "payload files hosted in the project's GitHub repository",
+      "name": "Upload Malware"
+    },
+    {
+      "technique": "T1102",
+      "reason": "payloads fetched from GitHub",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1027.009",
+      "reason": "payload embedded in a resource",
+      "name": "Embedded Payloads"
+    },
+    {
+      "technique": "T1620",
+      "reason": "Donut shellcode loader",
+      "name": "Reflective Code Loading"
+    },
+    {
+      "technique": "T1622",
+      "reason": "imports IsDebuggerPresent",
+      "name": "Debugger Evasion"
+    },
+    {
+      "technique": "T1568",
+      "reason": "DNS TXT lookup that can rotate servers",
+      "name": "Dynamic Resolution"
+    },
+    {
+      "technique": "T1036",
+      "reason": "malicious commit titled as a fix",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1497",
+      "reason": "parent of system checks",
+      "name": "Virtualization/Sandbox Evasion"
+    },
+    {
+      "technique": "T1059",
+      "reason": "parent of the interpreters labeled",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1082",
+      "reason": "final implant fingerprints the machine",
+      "name": "System Information Discovery"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

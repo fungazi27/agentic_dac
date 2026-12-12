@@ -1,0 +1,211 @@
+{
+  "id": "5be14df72c",
+  "set": "main",
+  "source": "Talos Intelligence",
+  "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+  "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
+  "article_date": "2026-10-31",
+  "text_from": "research/phase1/testset/articles/text/5be14df72c.txt",
+  "actor_or_campaign": "VOLTA infostealer",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the stealer can extract browser credentials, cookies, and saved payment cards across Chromium-based browsers"
+      ]
+    },
+    {
+      "technique": "T1539",
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Discord, Telegram, Steam, and Roblox sessions"
+      ]
+    },
+    {
+      "technique": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Microsoft OAuth tokens"
+      ]
+    },
+    {
+      "technique": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "SSH and cloud-provider keys"
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "SSH and cloud-provider config files (gcloud, OpenVPN, Hide.me)"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Wi-Fi profiles; and screenshots"
+      ]
+    },
+    {
+      "technique": "T1555",
+      "name": "Credentials from Password Stores",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Every saved Wi-Fi password on the machine is pulled via a direct call to WlanGetProfileList and dumped to plaintext."
+      ]
+    },
+    {
+      "technique": "T1550.001",
+      "name": "Application Access Token",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "using the victim's own authenticated Gmail tokens, it queries their inbox for receipts"
+      ]
+    },
+    {
+      "technique": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it queries their inbox for receipts from Amazon, DoorDash, Uber Eats, Grubhub, Walmart, and PayPal"
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Both files exfil together in “volta_dox.zip”."
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "a self-deleting Windows infostealer"
+      ]
+    },
+    {
+      "technique": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "ranked target assessments in their Telegram inbox"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1588.007",
+      "reason": "LLM used to rank victim assets",
+      "name": "Artificial Intelligence"
+    },
+    {
+      "technique": "T1102",
+      "reason": "OpenRouter used for analysis",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1074.001",
+      "reason": "Identity_Report.txt assembled locally",
+      "name": "Local Data Staging"
+    },
+    {
+      "technique": "T1005",
+      "reason": "document authorship metadata",
+      "name": "Data from Local System"
+    },
+    {
+      "technique": "T1614",
+      "reason": "geolocation of the victim",
+      "name": "System Location Discovery"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "API keys in the build slots are encrypted",
+      "name": "Encrypted/Encoded File"
+    },
+    {
+      "technique": "T1110",
+      "reason": "embedded cracker against wallet vaults",
+      "name": "Brute Force"
+    },
+    {
+      "technique": "T1213",
+      "reason": "Slack workspaces",
+      "name": "Data from Information Repositories"
+    },
+    {
+      "technique": "T1555.004",
+      "reason": "Outlook profiles",
+      "name": "Windows Credential Manager"
+    },
+    {
+      "technique": "T1071.001",
+      "reason": "HTTPS POST to third-party services",
+      "name": "Web Protocols"
+    },
+    {
+      "technique": "T1119",
+      "reason": "single-pass automated collection",
+      "name": "Automated Collection"
+    },
+    {
+      "technique": "T1185",
+      "reason": "headless Chrome to bypass App-Bound Encryption",
+      "name": "Browser Session Hijacking"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

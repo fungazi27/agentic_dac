@@ -1,0 +1,17 @@
+{
+  "id": "6514646cf0",
+  "set": "holdout",
+  "source": "Socket",
+  "url": "https://socket.dev/blog/npm-batch-approval",
+  "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+  "article_date": "2026-12-09",
+  "text_from": "research/phase1/holdout2/articles/text/6514646cf0.txt",
+  "actor_or_campaign": null,
+  "has_behaviors": false,
+  "behaviors": [],
+  "acceptable": [],
+  "notes": "Product news about npm publishing. No attacker.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

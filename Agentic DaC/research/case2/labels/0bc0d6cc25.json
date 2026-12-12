@@ -1,0 +1,245 @@
+{
+  "id": "0bc0d6cc25",
+  "set": "main",
+  "source": "Step Security",
+  "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+  "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+  "article_date": "2026-11-26",
+  "text_from": "research/phase1/testset/articles/text/0bc0d6cc25.txt",
+  "actor_or_campaign": "PolinRider (Eternity0207 account; HuntRole / AccuraSoftHire operator)",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.001",
+      "name": "Compromise Software Dependencies and Development Tools",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "rewritten commits carrying a hidden malware loader were force-pushed from the Eternity0207 account into open pull requests"
+      ]
+    },
+    {
+      "technique": "T1677",
+      "name": "Poisoned Pipeline Execution",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CircuitVerse's pull request workflows, including the desktop release build, run on the poisoned commits without approval."
+      ]
+    },
+    {
+      "technique": "T1059.007",
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "PolinRider is a malware family that hides JavaScript in build configuration files and fake font files"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "315 tab characters, then the obfuscated loader"
+      ]
+    },
+    {
+      "technique": "T1036.008",
+      "name": "Masquerade File Type",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "public/fonts/fa-solid.lkf, a text file of obfuscated JavaScript named like a font"
+      ]
+    },
+    {
+      "technique": "T1564.003",
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a hidden task labelled eslint-check that runs node ./public/fonts/fa-solid.lkf when the folder is opened, with its terminal panel hidden"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "This loader reads its server address from Ethereum wallet 0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Downloads the next stage."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "decodes the response with a fixed XOR key"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It requests http://<ip>:443/0x/cls, plain HTTP on the HTTPS port"
+      ]
+    },
+    {
+      "technique": "T1571",
+      "name": "Non-Standard Port",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "plain HTTP on the HTTPS port"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the later stages read saved passwords and keys from browsers and the macOS keychain"
+      ]
+    },
+    {
+      "technique": "T1555.001",
+      "name": "Keychain",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the later stages read saved passwords and keys from browsers and the macOS keychain"
+      ]
+    },
+    {
+      "technique": "T1554",
+      "name": "Compromise Host Software Binary",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "modify editor app bundles so the loader restarts"
+      ]
+    },
+    {
+      "technique": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a GitHub token stolen from VS Code's sign-in was used to clone every repository the victim could reach"
+      ]
+    },
+    {
+      "technique": "T1564",
+      "name": "Hide Artifacts",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        ".gitignore lines that hide temp_auto_push.bat and branch_structure.json"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1195.002",
+      "reason": "poisoned desktop installers published by CircuitVerse's CI",
+      "name": "Compromise Software Supply Chain"
+    },
+    {
+      "technique": "T1036",
+      "reason": "malicious commits reuse the message and date of clean commits",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1070.006",
+      "reason": "original dates kept on rewritten commits",
+      "name": "Timestomp"
+    },
+    {
+      "technique": "T1546",
+      "reason": "folder-open task runs the loader",
+      "name": "Event Triggered Execution"
+    },
+    {
+      "technique": "T1059",
+      "reason": "node used to run the loader",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1566",
+      "reason": "fake recruiter interviews by the same operator",
+      "name": "Phishing"
+    },
+    {
+      "technique": "T1078",
+      "reason": "developer's GitHub access used to push to more repositories",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1080",
+      "reason": "loader pushed into shared repositories",
+      "name": "Taint Shared Content"
+    },
+    {
+      "technique": "T1620",
+      "reason": "next stage run inside the current process",
+      "name": "Reflective Code Loading"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "fake font holds obfuscated JavaScript",
+      "name": "Encrypted/Encoded File"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

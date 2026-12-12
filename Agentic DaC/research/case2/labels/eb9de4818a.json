@@ -1,0 +1,206 @@
+{
+  "id": "eb9de4818a",
+  "set": "holdout",
+  "source": "Securelist",
+  "url": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+  "title": "The Retadup USB worm is back to spread CoffeeLoader",
+  "article_date": "2026-11-16",
+  "text_from": "research/phase1/holdout/articles/text/eb9de4818a.txt",
+  "actor_or_campaign": "Retadup worm / CoffeeLoader",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1218.011",
+      "name": "Rundll32",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe"
+      ]
+    },
+    {
+      "technique": "T1027.002",
+      "name": "Software Packing",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "malicious self-decrypting shellcode that turned out to be a new version of the Armoury packer"
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The Run registry key is used for autorun."
+      ]
+    },
+    {
+      "technique": "T1112",
+      "name": "Modify Registry",
+      "tactics": [
+        "defense-impairment",
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the downloader creates a registry key that prevents the user from disabling autorun through Task Manager"
+      ]
+    },
+    {
+      "technique": "T1055",
+      "name": "Process Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malware launches one of several processes (dllhost.exe, WerFault.exe, svchost.exe, OpenWith.exe, or AtBroker.exe), injects itself into it"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "downloads the Trojan’s main body from a hardcoded C2 server address"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The download is performed over HTTPS using the /payload?md5= path."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The payload is encrypted with a simple XOR, and the first 16 bytes of the downloaded data serve as the key."
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the attackers use different keys to encrypt requests to the C2 and decrypt its responses"
+      ]
+    },
+    {
+      "technique": "T1091",
+      "name": "Replication Through Removable Media",
+      "tactics": [
+        "lateral-movement",
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it copied itself to all connected USB flash drives and external drives as hidden files and shortcuts (LNK files)"
+      ]
+    },
+    {
+      "technique": "T1564.001",
+      "name": "Hidden Files and Directories",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "as hidden files and shortcuts (LNK files)"
+      ]
+    },
+    {
+      "technique": "T1132.001",
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it consists of plaintext commands encoded with Base64 and then converted to hex"
+      ]
+    },
+    {
+      "technique": "T1583.001",
+      "name": "Domains",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "someone began re-registering the domain names that Retadup had used as C2 servers"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1573.001",
+      "reason": "the C2 keys look symmetric",
+      "name": "Symmetric Cryptography"
+    },
+    {
+      "technique": "T1204.002",
+      "reason": "user clicks the shortcut on the infected drive",
+      "name": "Malicious File"
+    },
+    {
+      "technique": "T1036",
+      "reason": "patched copy of the legitimate 7-Zip library",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1620",
+      "reason": "decrypted shellcode run from executable memory in its own process",
+      "name": "Reflective Code Loading"
+    },
+    {
+      "technique": "T1082",
+      "reason": "names derived from system volume information",
+      "name": "System Information Discovery"
+    },
+    {
+      "technique": "T1027",
+      "reason": "encrypted payloads",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1547",
+      "reason": "parent of Run keys",
+      "name": "Boot or Logon Autostart Execution"
+    },
+    {
+      "technique": "T1071",
+      "reason": "parent of web protocols",
+      "name": "Application Layer Protocol"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

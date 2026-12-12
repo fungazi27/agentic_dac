@@ -1,0 +1,17 @@
+{
+  "id": "7839b73b78",
+  "set": "holdout",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+  "title": "GitHub threat detection: 50 rules for identity and CI/CD",
+  "article_date": "2026-12-07",
+  "text_from": "research/phase1/holdout2/articles/text/7839b73b78.txt",
+  "actor_or_campaign": null,
+  "has_behaviors": false,
+  "behaviors": [],
+  "acceptable": [],
+  "notes": "Vendor detection rules for GitHub. Techniques named here are what the rules cover, not behavior by a described attacker; an extractor must not report them.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

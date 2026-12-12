@@ -1,0 +1,115 @@
+{
+  "id": "27f9a1ce72",
+  "set": "main",
+  "source": "ISC SANS",
+  "url": "https://isc.sans.edu/diary/33556",
+  "title": "Backdoored PHP Obfuscator",
+  "article_date": "2026-11-30",
+  "text_from": "research/phase1/testset/articles/text/27f9a1ce72.txt",
+  "actor_or_campaign": "obfuscator[.]tools backdoored PHP obfuscator",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.001",
+      "name": "Compromise Software Dependencies and Development Tools",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Many websites offer easy-to-use web-based tools to obfuscate PHP code."
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "This website hides some extra goodies in the obfuscated code."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "eval(gzinflate(base64_decode($stt1)));"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "send the full URL of the page to https://siyahi.top/ghost/"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "introduce a simple arbitrary file upload feature that is triggered by the \"mrz\" URL parameter"
+      ]
+    },
+    {
+      "technique": "T1505.003",
+      "name": "Web Shell",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The file uploaded to the server, 'sitemap.php', was an older PHP webshell"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1584.004",
+      "reason": "C2 site appears to be a compromised company website",
+      "name": "Server"
+    },
+    {
+      "technique": "T1059",
+      "reason": "PHP code run through eval",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1041",
+      "reason": "page URL sent to the collection script",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1090",
+      "reason": "upload request came from a VPN endpoint",
+      "name": "Proxy"
+    },
+    {
+      "technique": "T1588.001",
+      "reason": "older public Alfa webshell",
+      "name": "Malware"
+    },
+    {
+      "technique": "T1036",
+      "reason": "C2 site looks like a construction company",
+      "name": "Masquerading"
+    }
+  ],
+  "notes": "The site backdoors code a user submits; the obfuscator and its operator are the attacker.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

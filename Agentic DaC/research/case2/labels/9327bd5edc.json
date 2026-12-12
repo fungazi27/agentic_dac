@@ -1,0 +1,357 @@
+{
+  "id": "9327bd5edc",
+  "set": "holdout",
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+  "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+  "article_date": "2026-11-03",
+  "text_from": "research/phase1/holdout/articles/text/9327bd5edc.txt",
+  "actor_or_campaign": "Gorbag",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1583",
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1583 | Acquire Infrastructure | Gorbag acquires servers for Prime ReverseShell and BeautyStealer. |"
+      ]
+    },
+    {
+      "technique": "T1586.002",
+      "name": "Email Accounts",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the operators sent spearphishing emails from a compromised email account belonging to a local government in Ukraine"
+      ]
+    },
+    {
+      "technique": "T1587.001",
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1587.001 | Develop Capabilities: Malware | Gorbag develops BeautyStealer. |"
+      ]
+    },
+    {
+      "technique": "T1588.001",
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1588.001 | Obtain Capabilities: Malware | Gorbag acquired Prime ReverseShell. |"
+      ]
+    },
+    {
+      "technique": "T1588.005",
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1588.005 | Obtain Capabilities: Exploits |"
+      ]
+    },
+    {
+      "technique": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Gorbag relied on spearphishing emails containing a malicious attachment"
+      ]
+    },
+    {
+      "technique": "T1199",
+      "name": "Trusted Relationship",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1199 | Trusted Relationship | Gorbag used previously compromised email addresses to compromise new targets. |"
+      ]
+    },
+    {
+      "technique": "T1059.001",
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "a PowerShell reverse shell embedded in a .NET binary via the PS2EXE tool"
+      ]
+    },
+    {
+      "technique": "T1059.005",
+      "name": "Visual Basic",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a short and not very elaborate VBA routine decodes a base64-encoded payload embedded in the spreadsheet cells, drops it into %ProgramData%, and executes it"
+      ]
+    },
+    {
+      "technique": "T1203",
+      "name": "Exploitation for Client Execution",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Gorbag began delivering weaponized RAR archives that exploit CVE-2025-8088"
+      ]
+    },
+    {
+      "technique": "T1204.002",
+      "name": "Malicious File",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "If the victim enables macros"
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "dropping a LNK file into the Windows Startup folder"
+      ]
+    },
+    {
+      "technique": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1027.009 | Obfuscated Files or Information: Embedded Payloads |"
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "decodes a base64-encoded payload embedded in the spreadsheet cells"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "cookies, stored passwords, and local state from the Chrome, Edge, Opera, and Firefox browsers"
+      ]
+    },
+    {
+      "technique": "T1539",
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1539 | Steal Web Session Cookie | BeautyStealer steals cookies from multiple browsers. |"
+      ]
+    },
+    {
+      "technique": "T1217",
+      "name": "Browser Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1217 | Browser Information Discovery | BeautyStealer collects history from browsers. |"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "located in the victim’s Desktop, Documents, and Downloads folders"
+      ]
+    },
+    {
+      "technique": "T1025",
+      "name": "Data from Removable Media",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "as well as on removable media and mapped network drives"
+      ]
+    },
+    {
+      "technique": "T1039",
+      "name": "Data from Network Shared Drive",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "as well as on removable media and mapped network drives"
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "credentials, which may also be accessed if stored in cleartext"
+      ]
+    },
+    {
+      "technique": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "files with one of several extensions are targeted specifically for credentials and private keys"
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Stolen data is compressed into an archive"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1071.001 | Application Layer Protocol: Web Protocols | Prime ReverseShell uses HTTPS to communicate with its C&C server. |"
+      ]
+    },
+    {
+      "technique": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "exfiltrated either to an attacker-controlled Telegram chat via the Telegram sendDocument API"
+      ]
+    },
+    {
+      "technique": "T1048.001",
+      "name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1048.001 | Exfiltration Over Alternative Protocol: Exfiltration Over Symmetric Encrypted Non-C2 Protocol |"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "BeautyStealer removes itself after exfiltration"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1059",
+      "reason": "parent the article states",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1560.001",
+      "reason": "the article's table names 'Archive via Utility'",
+      "name": "Archive via Utility"
+    },
+    {
+      "technique": "T1041",
+      "reason": "exfiltration to a custom C&C server",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "encrypted payload in ProgramData",
+      "name": "Encrypted/Encoded File"
+    },
+    {
+      "technique": "T1027",
+      "reason": "XOR and RC4 string encryption",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1573.001",
+      "reason": "RC4 encryption of exfiltrated data",
+      "name": "Symmetric Cryptography"
+    },
+    {
+      "technique": "T1036",
+      "reason": "decoy PDF shown while dropping the payload",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1083",
+      "reason": "searching folders for files by extension",
+      "name": "File and Directory Discovery"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

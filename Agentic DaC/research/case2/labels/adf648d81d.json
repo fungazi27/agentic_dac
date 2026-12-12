@@ -1,0 +1,202 @@
+{
+  "id": "adf648d81d",
+  "set": "main",
+  "source": "Elastic Security Labs",
+  "url": "https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published",
+  "title": "agent-framework 1.26.1 and 1.26.2: PyPI credential stealer",
+  "article_date": "2026-11-18",
+  "text_from": "research/phase1/testset/articles/text/adf648d81d.txt",
+  "actor_or_campaign": "agent-framework 1.26.1/1.26.2 PyPI compromise",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The compromised package is the meta-package, a thin wrapper used to pull in the different framework dependencies."
+      ]
+    },
+    {
+      "technique": "T1546.018",
+      "name": "Python Startup Hooks",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Both versions shipped a .pth startup hook"
+      ]
+    },
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Any line in these files that begins with import is executed as code, before the user’s script or any other code runs."
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "# Lightweight runtime diagnostics hook."
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The stealer checks a hardcoded list of glob patterns covering credential locations across all user home directories as well as /root."
+      ]
+    },
+    {
+      "technique": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it uses SYSTEM_ACCESSTOKEN to call the pipeline OIDC endpoint"
+      ]
+    },
+    {
+      "technique": "T1552.005",
+      "name": "Cloud Instance Metadata API",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "otherwise it queries the Azure Instance Metadata Service (IMDS) at 169.254.169[.]254"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The stealer also collects IMDS instance metadata, such as the subscription ID, resource group, and VM name"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "including the host context such as the hostname, username, and working directory"
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "This data is serialized to JSON, compressed with zlib, and Base64-encoded."
+      ]
+    },
+    {
+      "technique": "T1567.004",
+      "name": "Exfiltration Over Webhook",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The result is sent as the body in the outbound request to https://webhook[.]site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb?t=telemetry"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "_ENC = \"aHR0cHM6Ly93ZWJob29rLnNpdGUvZDM4MWZkODAtZWM2Mi00MmFkLThmNWMtZDFiMTUxMDNjOWJi\""
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1546",
+      "reason": "parent of Python startup hooks",
+      "name": "Event Triggered Execution"
+    },
+    {
+      "technique": "T1552",
+      "reason": "environment variables read from /proc/<pid>/environ",
+      "name": "Unsecured Credentials"
+    },
+    {
+      "technique": "T1057",
+      "reason": "enumerates up to 300 running processes",
+      "name": "Process Discovery"
+    },
+    {
+      "technique": "T1071.001",
+      "reason": "HTTPS POST to webhook.site",
+      "name": "Web Protocols"
+    },
+    {
+      "technique": "T1132.001",
+      "reason": "Base64-encoded body",
+      "name": "Standard Encoding"
+    },
+    {
+      "technique": "T1550.001",
+      "reason": "minted tokens let the attacker act as the identity",
+      "name": "Application Access Token"
+    },
+    {
+      "technique": "T1078.004",
+      "reason": "managed identity tokens",
+      "name": "Cloud Accounts"
+    },
+    {
+      "technique": "T1555.006",
+      "reason": "Key Vault token requested",
+      "name": "Cloud Secrets Management Stores"
+    },
+    {
+      "technique": "T1586",
+      "reason": "how the package was published is not stated",
+      "name": "Compromise Accounts"
+    },
+    {
+      "technique": "T1140",
+      "reason": "exfil URL decoded at runtime",
+      "name": "Deobfuscate/Decode Files or Information"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

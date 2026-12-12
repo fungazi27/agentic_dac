@@ -1,0 +1,168 @@
+{
+  "id": "75f5e32348",
+  "set": "holdout",
+  "source": "Aikido",
+  "url": "https://www.aikido.dev/blog/tensorlake-npm-package-compromised",
+  "title": "tensorlake NPM package compromised with Shai Hulud worm",
+  "article_date": "2026-11-24",
+  "text_from": "research/phase1/holdout2/articles/text/75f5e32348.txt",
+  "actor_or_campaign": "tensorlake npm compromise (Shai-Hulud variant)",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a threat actor published a compromised version of tensorlake to npm"
+      ]
+    },
+    {
+      "technique": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the threat actor made verified commits under the identity of a maintainer"
+      ]
+    },
+    {
+      "technique": "T1059.007",
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware is triggered via a preinstall script, which invokes node lib/setup.mjs."
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "is an obfuscated script that serves to drop Bun to an infected host"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "serves to drop Bun to an infected host",
+        "The malware also sources a remote HackBrowserData binary appropriate for the infected system from the C2 address"
+      ]
+    },
+    {
+      "technique": "T1485",
+      "name": "Data Destruction",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a dead-man's switch that wipes infected machines if an embedded GitHub token is revoked"
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malware attempts to read and exfiltrate sensitive environment variables and local secrets"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "also contains a blockchain dead-drop mechanism to resolve an alternate C2"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "invokes it to attempt to obtain additional credentials from browser stores"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware attempts to exfiltrate extension IndexedDB and LevelDB files."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1008",
+      "reason": "alternate C2 resolved from the blockchain",
+      "name": "Fallback Channels"
+    },
+    {
+      "technique": "T1041",
+      "reason": "secrets exfiltrated, channel not stated",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1552",
+      "reason": "parent of credentials in files",
+      "name": "Unsecured Credentials"
+    },
+    {
+      "technique": "T1140",
+      "reason": "decrypts persistence and proliferation payloads",
+      "name": "Deobfuscate/Decode Files or Information"
+    },
+    {
+      "technique": "T1586",
+      "reason": "maintainer identity misused",
+      "name": "Compromise Accounts"
+    },
+    {
+      "technique": "T1102",
+      "reason": "parent of dead drop resolver",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1555",
+      "reason": "parent of credentials from web browsers",
+      "name": "Credentials from Password Stores"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

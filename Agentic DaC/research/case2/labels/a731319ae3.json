@@ -1,0 +1,340 @@
+{
+  "id": "a731319ae3",
+  "set": "holdout",
+  "source": "ESET WeLiveSecurity",
+  "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+  "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+  "article_date": "2026-11-10",
+  "text_from": "research/phase1/holdout2/articles/text/a731319ae3.txt",
+  "actor_or_campaign": "Turla / Cereal toolset",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1505",
+      "name": "Server Software Component",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CerealNeuron runs on the compromised Exchange server and passively listens for incoming web requests on paths that look like ordinary Exchange traffic."
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "passively listens for incoming web requests on paths that look like ordinary Exchange traffic"
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "If a request for a resource on one of these paths is properly encrypted and passes several integrity checks, CerealNeuron decrypts it, treats the contents as a command, and runs it."
+      ]
+    },
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "When it executes, it unpacks its payloads, runs them in memory"
+      ]
+    },
+    {
+      "technique": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It carries other encrypted .NET programs inside itself"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CerealLoader, which loads and runs a .NET assembly from an encrypted file on disk."
+      ]
+    },
+    {
+      "technique": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Retrieving mailboxes or specific messages via Exchange Web Services."
+      ]
+    },
+    {
+      "technique": "T1087.002",
+      "name": "Domain Account",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Querying Active Directory for computers, users, groups, and DNS records."
+      ]
+    },
+    {
+      "technique": "T1069.002",
+      "name": "Domain Groups",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Querying Active Directory for computers, users, groups, and DNS records."
+      ]
+    },
+    {
+      "technique": "T1018",
+      "name": "Remote System Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Querying Active Directory for computers, users, groups, and DNS records."
+      ]
+    },
+    {
+      "technique": "T1047",
+      "name": "Windows Management Instrumentation",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Running WMI queries – for example, to list processes or active TCP connections."
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Running WMI queries – for example, to list processes or active TCP connections."
+      ]
+    },
+    {
+      "technique": "T1049",
+      "name": "System Network Connections Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Running WMI queries – for example, to list processes or active TCP connections."
+      ]
+    },
+    {
+      "technique": "T1003.004",
+      "name": "LSA Secrets",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Extracting LSA Secrets (credentials that Windows stores locally)."
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Listing, reading, and deleting files"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Operators later use ordinary CerealNeuron commands to exfiltrate and delete these files."
+      ]
+    },
+    {
+      "technique": "T1574.001",
+      "name": "DLL",
+      "tactics": [
+        "stealth",
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "CerealLoader was placed as ncobjapi.dll inside C:\\Windows\\System32\\wbem\\, where the Windows Management Instrumentation service loaded it automatically"
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "In another, it impersonated wbemcomn.dll in the same folder."
+      ]
+    },
+    {
+      "technique": "T1055",
+      "name": "Process Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it is injected directly into EdgeTransport.exe, the Exchange process that handles email flow"
+      ]
+    },
+    {
+      "technique": "T1505.002",
+      "name": "Transport Agent",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CerealBox accesses Exchange’s internal structures, finds the existing transport agents, and wraps their handlers with malicious code"
+      ]
+    },
+    {
+      "technique": "T1114",
+      "name": "Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CerealBox, which processes, filters, and collects interesting email messages by being injected into Microsoft Exchange’s transport service."
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Interesting messages are compressed, encrypted, and staged in files on disk."
+      ]
+    },
+    {
+      "technique": "T1074.001",
+      "name": "Local Data Staging",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Interesting messages are compressed, encrypted, and staged in files on disk."
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Operators later use ordinary CerealNeuron commands to exfiltrate and delete these files."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1114.001",
+      "reason": "email collected on the Exchange server itself",
+      "name": "Local Email Collection"
+    },
+    {
+      "technique": "T1560.003",
+      "reason": "custom compression and encryption",
+      "name": "Archive via Custom Method"
+    },
+    {
+      "technique": "T1574",
+      "reason": "native image cache abuse is a hijack of the load order",
+      "name": "Hijack Execution Flow"
+    },
+    {
+      "technique": "T1036",
+      "reason": "malicious files named like Exchange native images",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1027",
+      "reason": "Vtable Fixups hide the native entry point",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1480",
+      "reason": "activates only when the parent process is Exchange's search service",
+      "name": "Execution Guardrails"
+    },
+    {
+      "technique": "T1205",
+      "reason": "commands only accepted when the request passes integrity checks",
+      "name": "Traffic Signaling"
+    },
+    {
+      "technique": "T1082",
+      "reason": "listing volume snapshots",
+      "name": "System Information Discovery"
+    },
+    {
+      "technique": "T1003",
+      "reason": "parent of LSA secrets",
+      "name": "OS Credential Dumping"
+    },
+    {
+      "technique": "T1059",
+      "reason": "commands delivered as compiled .NET programs",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1055.001",
+      "reason": "assembly injection into EdgeTransport.exe",
+      "name": "Dynamic-link Library Injection"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

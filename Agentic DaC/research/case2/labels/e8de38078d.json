@@ -1,0 +1,324 @@
+{
+  "id": "e8de38078d",
+  "set": "holdout",
+  "source": "Securelist",
+  "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+  "title": "Operation ShadowCloud: GraphDoor backdoor, plug-ins and attribution",
+  "article_date": "2026-11-17",
+  "text_from": "research/phase1/holdout2/articles/text/e8de38078d.txt",
+  "actor_or_campaign": "Operation ShadowCloud / GraphDoor",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1102.002",
+      "name": "Bidirectional Communication",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "issues a Microsoft Graph PUT request that creates a file called main.%victim‑unique‑code%.js.map, masquerading as a JavaScript source map file, in a SharePoint document library"
+      ]
+    },
+    {
+      "technique": "T1567.002",
+      "name": "Exfiltration to Cloud Storage",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The encrypted victim data placed in the PUT request body is stored in this file on the SharePoint drive."
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "It resolves the needed Windows APIs at runtime by hashing DLL and function names with the DJB2 algorithm."
+      ]
+    },
+    {
+      "technique": "T1016",
+      "name": "System Network Configuration Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Network adapter details"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malware starts gathering system information to send back to the attacker"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "- Username"
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The plug-in gathers information about the processes running on the system."
+      ]
+    },
+    {
+      "technique": "T1132.001",
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The resulting information is then encrypted with AES, Base64‑encoded, and transmitted to the command‑and‑control server."
+      ]
+    },
+    {
+      "technique": "T1573.001",
+      "name": "Symmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The resulting information is then encrypted with AES, Base64‑encoded, and transmitted to the command‑and‑control server."
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware then pulls three plug-in modules from the server."
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "shell: execute the supplied command with cmd.exe /C <command_string>"
+      ]
+    },
+    {
+      "technique": "T1056.001",
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The keylogger then sets up low‑level keyboard and mouse hooks."
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it takes a snapshot of that window"
+      ]
+    },
+    {
+      "technique": "T1134",
+      "name": "Access Token Manipulation",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It first acquires the SeDebugPrivilege privilege and then enumerates every active process."
+      ]
+    },
+    {
+      "technique": "T1559",
+      "name": "Inter-Process Communication",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "those plug-ins write their status reports to the same pipe"
+      ]
+    },
+    {
+      "technique": "T1574.001",
+      "name": "DLL",
+      "tactics": [
+        "stealth",
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The plug-in moves the legitimate executable, the malicious loader DLL, and the encrypted backdoor file (config.ini) to a specified target path."
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it deletes the parent process’s executable, the encrypted backdoor file (config.ini), and the loader DLL from the parent process’s path"
+      ]
+    },
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The bootstrap code injects the Go binary into the current process’s address space via reflective loading"
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "acts as a proxy client and is derived from the open‑source reverse‑proxy project Erfrp"
+      ]
+    },
+    {
+      "technique": "T1572",
+      "name": "Protocol Tunneling",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The plug-in is a covert SOCKS5 proxy that tunnels arbitrary TCP traffic through Ably’s Pusher‑compatible WebSocket service."
+      ]
+    },
+    {
+      "technique": "T1102",
+      "name": "Web Service",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the binary acts as a client for Ably’s real‑time messaging service"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the encrypted backdoor file (config.ini)"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1036.008",
+      "reason": "C2 file masquerades as a JavaScript source map",
+      "name": "Masquerade File Type"
+    },
+    {
+      "technique": "T1036",
+      "reason": "named object made to look like OneDrive",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1074.001",
+      "reason": "keystrokes stored in logs.dat",
+      "name": "Local Data Staging"
+    },
+    {
+      "technique": "T1140",
+      "reason": "plug-ins decrypted after download",
+      "name": "Deobfuscate/Decode Files or Information"
+    },
+    {
+      "technique": "T1055",
+      "reason": "adsmload injects payloads into memory",
+      "name": "Process Injection"
+    },
+    {
+      "technique": "T1027",
+      "reason": "payload encoded as MAC address strings",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1106",
+      "reason": "indirect API calls through an exception handler",
+      "name": "Native API"
+    },
+    {
+      "technique": "T1090.002",
+      "reason": "external proxy servers",
+      "name": "External Proxy"
+    },
+    {
+      "technique": "T1071.001",
+      "reason": "HTTPS to Microsoft Graph",
+      "name": "Web Protocols"
+    },
+    {
+      "technique": "T1480",
+      "reason": "keylogger plug-in only fetched when log.lock exists",
+      "name": "Execution Guardrails"
+    },
+    {
+      "technique": "T1219",
+      "reason": "MeshCentral agent dropped",
+      "name": "Remote Access Tools"
+    },
+    {
+      "technique": "T1041",
+      "reason": "victim data sent to the C2",
+      "name": "Exfiltration Over C2 Channel"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

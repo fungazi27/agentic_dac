@@ -1,0 +1,268 @@
+{
+  "id": "39c517c1fc",
+  "set": "holdout",
+  "source": "Check Point Research",
+  "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+  "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+  "article_date": "2026-12-09",
+  "text_from": "research/phase1/holdout/articles/text/39c517c1fc.txt",
+  "actor_or_campaign": "Caspian Raven",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1110.003",
+      "name": "Password Spraying",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "relies primarily on password spraying",
+        "The actor targets internet-facing edge devices and Outlook Web Access (OWA) servers with password spraying"
+      ]
+    },
+    {
+      "technique": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+        "persistence",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The actor targets internet-facing Fortinet FortiGate firewalls and SSL VPN gateways to gain initial access to victim networks."
+      ]
+    },
+    {
+      "technique": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "a spear-phishing email carried a Word document with an embedded VBA macro"
+      ]
+    },
+    {
+      "technique": "T1059.005",
+      "name": "Visual Basic",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It expects VBA code and the names of the objects to use when running it."
+      ]
+    },
+    {
+      "technique": "T1137.001",
+      "name": "Office Template Macros",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the macro saves a copy of the document as a template in Word’s startup folder. Word loads the template each time it starts"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "along with the computer name, username, screen resolution, system language, operating system version, and processor count"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Each HTTP request includes the lure identifier in its headers"
+      ]
+    },
+    {
+      "technique": "T1572",
+      "name": "Protocol Tunneling",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Caspian Raven uses reverse SSH tunnels to gain interactive remote access to targeted machines"
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Microsoft Word started and launched a hidden command shell, which executed C:\\ProgramData\\plink.exe"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "writes the legitimate Plink utility to disk",
+        "the second retrieved tools from a separate file-hosting VPS"
+      ]
+    },
+    {
+      "technique": "T1046",
+      "name": "Network Service Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The actor also scans internal networks for SMB services."
+      ]
+    },
+    {
+      "technique": "T1543.003",
+      "name": "Windows Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the actor later installed cloudflared as a Windows service on the same workstation"
+      ]
+    },
+    {
+      "technique": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "uses Microsoft Exchange Web Services (EWS) to connect to a mail server with stolen credentials and download users’ mailboxes in bulk"
+      ]
+    },
+    {
+      "technique": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "authenticates to on-premises Exchange via NTLM pass-the-hash"
+      ]
+    },
+    {
+      "technique": "T1090.003",
+      "name": "Multi-hop Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "routing connections through up to three distinct virtual private server (VPS) IP addresses before reaching a target network"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1190",
+      "reason": "initial access via edge devices could be read as exploitation",
+      "name": "Exploit Public-Facing Application"
+    },
+    {
+      "technique": "T1078",
+      "reason": "stolen and sprayed accounts used to log in",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1204.002",
+      "reason": "the recipient enabled the macro",
+      "name": "Malicious File"
+    },
+    {
+      "technique": "T1564.003",
+      "reason": "hidden command shell",
+      "name": "Hidden Window"
+    },
+    {
+      "technique": "T1070.004",
+      "reason": "the plink output file is deleted",
+      "name": "File Deletion"
+    },
+    {
+      "technique": "T1003",
+      "reason": "operator uses dumped hashes; dumping itself not described",
+      "name": "OS Credential Dumping"
+    },
+    {
+      "technique": "T1534",
+      "reason": "follow-on phishing from compromised accounts is only 'likely'",
+      "name": "Internal Spearphishing"
+    },
+    {
+      "technique": "T1586.002",
+      "reason": "compromised email accounts used for phishing ('likely')",
+      "name": "Email Accounts"
+    },
+    {
+      "technique": "T1595.002",
+      "reason": "IP-camera vulnerability probe, attribution hedged",
+      "name": "Vulnerability Scanning"
+    },
+    {
+      "technique": "T1589",
+      "reason": "attempted to identify valid Microsoft 365 accounts",
+      "name": "Gather Victim Identity Information"
+    },
+    {
+      "technique": "T1087",
+      "reason": "username enumeration with Omnispray",
+      "name": "Account Discovery"
+    },
+    {
+      "technique": "T1021",
+      "reason": "tunnels used to move laterally",
+      "name": "Remote Services"
+    },
+    {
+      "technique": "T1219",
+      "reason": "cloudflared used for remote access",
+      "name": "Remote Access Tools"
+    },
+    {
+      "technique": "T1033",
+      "reason": "username collected by the macro",
+      "name": "System Owner/User Discovery"
+    },
+    {
+      "technique": "T1583.003",
+      "reason": "actor-run VPS hops",
+      "name": "Virtual Private Server"
+    },
+    {
+      "technique": "T1071",
+      "reason": "parent of the labeled sub-technique",
+      "name": "Application Layer Protocol"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

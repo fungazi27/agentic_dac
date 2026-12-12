@@ -1,0 +1,615 @@
+{
+  "id": "a3cef9df02",
+  "set": "main",
+  "source": "Talos Intelligence",
+  "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+  "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+  "article_date": "2026-11-18",
+  "text_from": "research/phase1/testset/articles/text/a3cef9df02.txt",
+  "actor_or_campaign": "UAT-12643 (Overlord RAT, Good Game stealer, clipboard hijacker)",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1608.001",
+      "name": "Upload Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the actor hosted the malicious files on a server with IP address “41[.]216[.]188[.]11”"
+      ]
+    },
+    {
+      "technique": "T1204.002",
+      "name": "Malicious File",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "One of the initial access vectors is the usage of the weaponized LNK files"
+      ]
+    },
+    {
+      "technique": "T1036.008",
+      "name": "Masquerade File Type",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The shortcut file impersonates a PDF using the standard Windows document icon"
+      ]
+    },
+    {
+      "technique": "T1036.007",
+      "name": "Double File Extension",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Another shortcut file applies the same PDF disguise through a double-extension file name"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "abuses MpCmdRun.exe, Windows Defender's command line utility and the argument -DownloadFile to get the payload"
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The downloaded payload will be saved as RuntimeBroker.exe to blend into process inventories"
+      ]
+    },
+    {
+      "technique": "T1218.005",
+      "name": "Mshta",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The weaponized HTA is executed by mshta.exe"
+      ]
+    },
+    {
+      "technique": "T1059.007",
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the JavaScript in the HTA uses “MSXML2.ServerXMLHTTP” to fetch the payload as raw binary"
+      ]
+    },
+    {
+      "technique": "T1564.003",
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "then executes it stealthily by hiding the execution window"
+      ]
+    },
+    {
+      "technique": "T1127.001",
+      "name": "MSBuild",
+      "tactics": [
+        "stealth",
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "When the XML file is executed via msbuild.exe, it compiles and executes the C# code in memory"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The download uses a spoofed Microsoft BITS/7.8 User-Agent string"
+      ]
+    },
+    {
+      "technique": "T1134",
+      "name": "Access Token Manipulation",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It then acquires SeDebugPrivilege for the current process."
+      ]
+    },
+    {
+      "technique": "T1106",
+      "name": "Native API",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it calls a native NT kernel API (NtSetInformationProcess) directly, bypassing the documented Win32 API layer entirely"
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The primary approach is through a registry autorun entry under the current user's hive"
+      ]
+    },
+    {
+      "technique": "T1542",
+      "name": "Pre-OS Boot",
+      "tactics": [
+        "stealth",
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The secondary approach is a pre-boot persistence via the Windows Recovery Environment OEM script path."
+      ]
+    },
+    {
+      "technique": "T1056.001",
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Captures keystroke using GetAsyncKeyState"
+      ]
+    },
+    {
+      "technique": "T1125",
+      "name": "Video Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Webcam streaming"
+      ]
+    },
+    {
+      "technique": "T1123",
+      "name": "Audio Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "microphone and desktop audio capture"
+      ]
+    },
+    {
+      "technique": "T1113",
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "desktop screen capture"
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Directory listing and creation, file read, write, delete, copy, move, perform recursive search"
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Process enumeration and termination."
+      ]
+    },
+    {
+      "technique": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Execute arbitrary command and script with real-time console output streaming back to C2."
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Establishes Reverse SOCKS proxy tunnel that routes operator TCP traffic through the victim network"
+      ]
+    },
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "HTTP-based plugin downloads with reflective DLL injection at runtime"
+      ]
+    },
+    {
+      "technique": "T1102.001",
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The actor embeds encrypted C2 URLs into the Solana blockchain using the Solana Memo Program"
+      ]
+    },
+    {
+      "technique": "T1588.001",
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a publicly available Python-based infostealer developed under the label \"Good Game (version 1.1.2)” by CirqueiraDev"
+      ]
+    },
+    {
+      "technique": "T1027.002",
+      "name": "Software Packing",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "packaging a Python 3.12.0 code with PyInstaller"
+      ]
+    },
+    {
+      "technique": "T1497.001",
+      "name": "System Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "it runs sandbox detection checks in five steps"
+      ]
+    },
+    {
+      "technique": "T1016.001",
+      "name": "Internet Connection Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it verifies network connectivity by performing an HTTP GET request to Google"
+      ]
+    },
+    {
+      "technique": "T1685",
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the stealer also temporarily disables the Windows Task Manager during its active operation"
+      ]
+    },
+    {
+      "technique": "T1112",
+      "name": "Modify Registry",
+      "tactics": [
+        "defense-impairment",
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "sets a DWORD value DisableTaskMgr=1 via RegSetValueExW"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The stealer's most extensive capability targets 23 Chromium-family and Firefox-based browser variants"
+      ]
+    },
+    {
+      "technique": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "scans LevelDB stores across Discord clients and over 19 Chromium-based browsers for authentication tokens"
+      ]
+    },
+    {
+      "technique": "T1539",
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The stealer additionally extracts ROBLOSECURITY cookies from browser databases"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "A full system profile is assembled covering hostname, username, hardware specifications, OS details, network interfaces"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the stealer conducts a targeted sweep of the victim's personal file system"
+      ]
+    },
+    {
+      "technique": "T1560",
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "All harvested data is written progressively into a single ZIP file."
+      ]
+    },
+    {
+      "technique": "T1567.002",
+      "name": "Exfiltration to Cloud Storage",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "the closed archive is uploaded to hxxps[:]//upload[.]gofile[.]io/uploadFile using an HTTP POST request"
+      ]
+    },
+    {
+      "technique": "T1567.004",
+      "name": "Exfiltration Over Webhook",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The actor used the discord webhook"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the stealer calls its cleanup routine to delete the local ZIP archive and all temporary intermediate files"
+      ]
+    },
+    {
+      "technique": "T1115",
+      "name": "Clipboard Data",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "The hijacker polls the Windows clipboard every 500 milliseconds in an infinite loop"
+      ]
+    },
+    {
+      "technique": "T1565.002",
+      "name": "Transmitted Data Manipulation",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the corresponding attacker wallet address is XOR-decrypted from the data section and overwrites the original wallet address in the victim machine clipboard"
+      ]
+    },
+    {
+      "technique": "T1564.001",
+      "name": "Hidden Files and Directories",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "FILE_ATTRIBUTE_HIDDEN and FILE_ATTRIBUTE_SYSTEM attributes applied"
+      ]
+    },
+    {
+      "technique": "T1027.007",
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the binary dynamically resolves the API function addresses"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1218",
+      "reason": "MpCmdRun and certutil as signed proxies",
+      "name": "System Binary Proxy Execution"
+    },
+    {
+      "technique": "T1140",
+      "reason": "certutil download; XOR-decrypted wallets",
+      "name": "Deobfuscate/Decode Files or Information"
+    },
+    {
+      "technique": "T1027.013",
+      "reason": "XOR-encrypted wallet addresses",
+      "name": "Encrypted/Encoded File"
+    },
+    {
+      "technique": "T1036",
+      "reason": "decoy PDF and Notepad-style GUI",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1497",
+      "reason": "parent of system checks",
+      "name": "Virtualization/Sandbox Evasion"
+    },
+    {
+      "technique": "T1497.003",
+      "reason": "uptime check",
+      "name": "Time Based Checks"
+    },
+    {
+      "technique": "T1614",
+      "reason": "public IP geolocation",
+      "name": "System Location Discovery"
+    },
+    {
+      "technique": "T1518.001",
+      "reason": "antivirus enumeration results in the archive",
+      "name": "Security Software Discovery"
+    },
+    {
+      "technique": "T1059.006",
+      "reason": "Python stealer",
+      "name": "Python"
+    },
+    {
+      "technique": "T1059.003",
+      "reason": "cmd.exe in the WinRE batch script",
+      "name": "Windows Command Shell"
+    },
+    {
+      "technique": "T1480",
+      "reason": "mutex; Windows-only check",
+      "name": "Execution Guardrails"
+    },
+    {
+      "technique": "T1055.001",
+      "reason": "reflective DLL injection",
+      "name": "Dynamic-link Library Injection"
+    },
+    {
+      "technique": "T1573",
+      "reason": "encrypted C2 URLs",
+      "name": "Encrypted Channel"
+    },
+    {
+      "technique": "T1095",
+      "reason": "Python stealer TCP C2",
+      "name": "Non-Application Layer Protocol"
+    },
+    {
+      "technique": "T1571",
+      "reason": "C2 on ports 5173, 5656, 5959",
+      "name": "Non-Standard Port"
+    },
+    {
+      "technique": "T1047",
+      "reason": "COM-based LNK",
+      "name": "Windows Management Instrumentation"
+    },
+    {
+      "technique": "T1555",
+      "reason": "wallet session data",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "technique": "T1213",
+      "reason": "Telegram session files",
+      "name": "Data from Information Repositories"
+    },
+    {
+      "technique": "T1041",
+      "reason": "victim fingerprint sent in the webhook",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1036.004",
+      "reason": "MsgEdgeUpdate run value spoofs the Edge updater",
+      "name": "Masquerade Task or Service"
+    },
+    {
+      "technique": "T1490",
+      "reason": "abuses the Reset this PC flow",
+      "name": "Inhibit System Recovery"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

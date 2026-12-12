@@ -1,0 +1,245 @@
+{
+  "id": "5ff0b7e6e1",
+  "set": "holdout",
+  "source": "Unit 42",
+  "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+  "article_date": "2026-12-02",
+  "text_from": "research/phase1/holdout/articles/text/5ff0b7e6e1.txt",
+  "actor_or_campaign": "Neural Override RAT",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a Python-based remote access Trojan (RAT) for Windows controlled through Telegram"
+      ]
+    },
+    {
+      "technique": "T1102.002",
+      "name": "Bidirectional Communication",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a command-and-control (C2) channel on Telegram"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it collects the host's system state (hostname, OS, IP address, running processes, disk usage)"
+      ]
+    },
+    {
+      "technique": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "It then walks the user's home directory and encrypts files with extensions"
+      ]
+    },
+    {
+      "technique": "T1547.001",
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Creating the HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SystemHelper entry in the Windows Registry",
+        "A copy of the Neural Override binary in the Windows startup menu's Startup folder"
+      ]
+    },
+    {
+      "technique": "T1053.005",
+      "name": "Scheduled Task",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Two scheduled tasks: SystemHelper (triggered at logon) and SystemHelperPeriodic (triggered every 30 minutes via schtasks)"
+      ]
+    },
+    {
+      "technique": "T1543.003",
+      "name": "Windows Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "A Windows service SystemHelper with automatic start"
+      ]
+    },
+    {
+      "technique": "T1555.003",
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "get_chrome_passwords() targets the victim's Chrome Login Data SQLite database"
+      ]
+    },
+    {
+      "technique": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "sends the results over Telegram"
+      ]
+    },
+    {
+      "technique": "T1685",
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "bypass_av() runs nine Set-MpPreference commands to disable real-time monitoring, behavior monitoring, script scanning, IOAV protection and other Windows Defender features."
+      ]
+    },
+    {
+      "technique": "T1498",
+      "name": "Network Denial of Service",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "start_ddos() floods a target with requests for the infected host to participate in DDoS attacks"
+      ]
+    },
+    {
+      "technique": "T1496.001",
+      "name": "Compute Hijacking",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "start_miner() runs XMRig (Monero) for cryptocurrency mining"
+      ]
+    },
+    {
+      "technique": "T1046",
+      "name": "Network Service Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "spread() scans for SMB hosts with nmap for lateral movement"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The v9.2/v9.3 scripts fill in additional gaps by downloading their own tooling"
+      ]
+    },
+    {
+      "technique": "T1091",
+      "name": "Replication Through Removable Media",
+      "tactics": [
+        "lateral-movement",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "USB spreading: autorun.inf -> SystemHelper.py"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1057",
+      "reason": "running processes collected",
+      "name": "Process Discovery"
+    },
+    {
+      "technique": "T1041",
+      "reason": "results sent over the Telegram C2",
+      "name": "Exfiltration Over C2 Channel"
+    },
+    {
+      "technique": "T1102",
+      "reason": "parent of bidirectional communication",
+      "name": "Web Service"
+    },
+    {
+      "technique": "T1059.001",
+      "reason": "Set-MpPreference implies PowerShell",
+      "name": "PowerShell"
+    },
+    {
+      "technique": "T1112",
+      "reason": "registry entries suppress Defender notifications",
+      "name": "Modify Registry"
+    },
+    {
+      "technique": "T1497",
+      "reason": "anti-analysis gating in build 5",
+      "name": "Virtualization/Sandbox Evasion"
+    },
+    {
+      "technique": "T1036.005",
+      "reason": "persistence named SystemHelper",
+      "name": "Match Legitimate Resource Name or Location"
+    },
+    {
+      "technique": "T1499",
+      "reason": "DDoS could be read as endpoint denial of service",
+      "name": "Endpoint Denial of Service"
+    },
+    {
+      "technique": "T1496",
+      "reason": "parent of compute hijacking",
+      "name": "Resource Hijacking"
+    },
+    {
+      "technique": "T1547",
+      "reason": "parent of Run keys / startup folder",
+      "name": "Boot or Logon Autostart Execution"
+    },
+    {
+      "technique": "T1074.001",
+      "reason": "copies staged in several directories",
+      "name": "Local Data Staging"
+    }
+  ],
+  "notes": "",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1b0648b0de",
+  "set": "main",
+  "source": "Step Security",
+  "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+  "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+  "article_date": "2026-12-03",
+  "text_from": "research/phase1/testset/articles/text/1b0648b0de.txt",
+  "actor_or_campaign": null,
+  "has_behaviors": false,
+  "behaviors": [],
+  "acceptable": [],
+  "notes": "Vulnerability disclosure. 'An attacker can' describes a hypothetical, which is out of scope.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

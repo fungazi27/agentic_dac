@@ -1,0 +1,384 @@
+{
+  "id": "29de21c8d6",
+  "set": "main",
+  "source": "Microsoft Security",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "title": "Threat actors use AI-assisted framework to target Linux systems",
+  "article_date": "2026-12-01",
+  "text_from": "research/phase1/testset/articles/text/29de21c8d6.txt",
+  "actor_or_campaign": "CyberStrikeAI-linked ISP intrusion and seven similar AI-assisted intrusions",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1190 Exploit Public-Facing Application | PHP, WebLogic, Talend, and Next.js application execution paths"
+      ]
+    },
+    {
+      "technique": "T1059.004",
+      "name": "Unix Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1059.004 Unix Shell | Labelled shell batches spawned by application runtimes"
+      ]
+    },
+    {
+      "technique": "T1505.003",
+      "name": "Web Shell",
+      "tactics": [
+        "persistence"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1505.003 Web Shell | PHP shells on peers, JSP command endpoints, and zz-prefixed PHP implants"
+      ]
+    },
+    {
+      "technique": "T1098.004",
+      "name": "SSH Authorized Keys",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1098.004 SSH Authorized Keys | authorized_keys changes on integration and application servers"
+      ]
+    },
+    {
+      "technique": "T1053.003",
+      "name": "Cron",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1053.003 Cron | Crontab changes on integration and application servers"
+      ]
+    },
+    {
+      "technique": "T1548.003",
+      "name": "Sudo and Sudo Caching",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1548.003 Sudo and Sudo Caching | sudo -n -l and sudoedit probes"
+      ]
+    },
+    {
+      "technique": "T1068",
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1068 Exploitation for Privilege Escalation | pkexec and SUID checks"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1070.004 File Deletion | Selective artifact cleanup"
+      ]
+    },
+    {
+      "technique": "T1518.001",
+      "name": "Security Software Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1518.001 Security Software Discovery | Searches for EDR and antivirus processes"
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1552.001 Credentials in Files | Configuration and backup archive targeting"
+      ]
+    },
+    {
+      "technique": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1552.004 Private Keys | Key-file targeting"
+      ]
+    },
+    {
+      "technique": "T1003.008",
+      "name": "/etc/passwd and /etc/shadow",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1003.008 /etc/passwd and /etc/shadow | Password and shadow-file targeting"
+      ]
+    },
+    {
+      "technique": "T1187",
+      "name": "Forced Authentication",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1187 Forced Authentication | printerbug coercion"
+      ]
+    },
+    {
+      "technique": "T1557.001",
+      "name": "Name Resolution Poisoning and SMB Relay",
+      "tactics": [
+        "credential-access",
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1557.001 LLMNR/NBT-NS Poisoning and SMB Relay | ntlmrelayx relay activity targeting AD CS"
+      ]
+    },
+    {
+      "technique": "T1649",
+      "name": "Steal or Forge Authentication Certificates",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1649 Steal or Forge Authentication Certificates | AD CS targeting with the DomainController template"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1082 System Information Discovery | Host enumeration"
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1083 File and Directory Discovery | File enumeration"
+      ]
+    },
+    {
+      "technique": "T1046",
+      "name": "Network Service Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1046 Network Service Discovery | Internal service enumeration"
+      ]
+    },
+    {
+      "technique": "T1021.004",
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1021.004 SSH | SSH between Linux workloads"
+      ]
+    },
+    {
+      "technique": "T1570",
+      "name": "Lateral Tool Transfer",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1570 Lateral Tool Transfer | PHP uploads to peer servers"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1005 Data from Local System | Local-system data collection"
+      ]
+    },
+    {
+      "technique": "T1213",
+      "name": "Data from Information Repositories",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1213 Data from Information Repositories | Subscriber, website platform, and gift-card API queries"
+      ]
+    },
+    {
+      "technique": "T1090.001",
+      "name": "Internal Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1090.001 Internal Proxy | Internal relay activity"
+      ]
+    },
+    {
+      "technique": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1105 Ingress Tool Transfer | Native payload staging and file-queue or named-pipe command runners"
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1041 Exfiltration Over C2 Channel | Output returned through HTTP responses"
+      ]
+    },
+    {
+      "technique": "T1567.004",
+      "name": "Exfiltration Over Webhook",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1567.004 Exfiltration Over Webhook | Posts to webhook and notification services"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1059.006",
+      "reason": "Python HTTP clients mentioned as tooling",
+      "name": "Python"
+    },
+    {
+      "technique": "T1059",
+      "reason": "parent of Unix shell",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1078",
+      "reason": "recovered credentials reused for databases and logons",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1069",
+      "reason": "database roles and privileges queried",
+      "name": "Permission Groups Discovery"
+    },
+    {
+      "technique": "T1018",
+      "reason": "probing the internal host list",
+      "name": "Remote System Discovery"
+    },
+    {
+      "technique": "T1110",
+      "reason": "login testing",
+      "name": "Brute Force"
+    },
+    {
+      "technique": "T1021",
+      "reason": "remote administration toward identity infrastructure",
+      "name": "Remote Services"
+    },
+    {
+      "technique": "T1587.001",
+      "reason": "task-specific tooling built in place",
+      "name": "Malware"
+    },
+    {
+      "technique": "T1588.007",
+      "reason": "AI-assisted orchestration",
+      "name": "Artificial Intelligence"
+    },
+    {
+      "technique": "T1003",
+      "reason": "parent of /etc/shadow",
+      "name": "OS Credential Dumping"
+    },
+    {
+      "technique": "T1090",
+      "reason": "parent of internal proxy",
+      "name": "Proxy"
+    },
+    {
+      "technique": "T1027",
+      "reason": "encoded command lines",
+      "name": "Obfuscated Files or Information"
+    },
+    {
+      "technique": "T1053",
+      "reason": "scheduled-task changes",
+      "name": "Scheduled Task/Job"
+    },
+    {
+      "technique": "T1059.007",
+      "reason": "Next.js and Node.js execution paths",
+      "name": "JavaScript"
+    },
+    {
+      "technique": "T1552",
+      "reason": "parent of credentials in files",
+      "name": "Unsecured Credentials"
+    }
+  ],
+  "notes": "The article covers eight intrusions linked by shared patterns. Labels follow the article's own technique list, which spans all eight.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}

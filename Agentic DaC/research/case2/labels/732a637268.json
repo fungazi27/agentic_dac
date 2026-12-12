@@ -1,0 +1,252 @@
+{
+  "id": "732a637268",
+  "set": "main",
+  "source": "NVISO Labs",
+  "url": "https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/",
+  "title": "ARTEX leads to persistent ZQAgent backdoor",
+  "article_date": "2026-11-23",
+  "text_from": "research/phase1/testset/articles/text/732a637268.txt",
+  "actor_or_campaign": "FOG0003 / ZQAgent deployed by ARTEX",
+  "has_behaviors": true,
+  "behaviors": [
+    {
+      "technique": "T1620",
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "ZQAgent migrates itself in memory to a temporary anonymous file"
+      ]
+    },
+    {
+      "technique": "T1036.011",
+      "name": "Overwrite Process Arguments",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "ZQAgent’s command-line spoofing results in the following spoofed process, without being linked to the original executable."
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the backdoor restarts as a detached process impersonating the dbus-daemon utility"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the dynamic encryption of configuration settings, only temporarily decrypted when evaluated"
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the usage of multiple network encryption layers (e.g., ChaCha20 variants)"
+      ]
+    },
+    {
+      "technique": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "List a directory’s content, similar to the usage of ls"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Get the current user context, similar to the usage of id"
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Get an arbitrary process’ statistics through /proc"
+      ]
+    },
+    {
+      "technique": "T1059.004",
+      "name": "Unix Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Start a command as a managed process using /bin/sh -c"
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "network tunneling"
+      ]
+    },
+    {
+      "technique": "T1543.002",
+      "name": "Systemd Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "ZQAgent subsequently creates the associates service, which references the above staged binary through the ExecStart statement."
+      ]
+    },
+    {
+      "technique": "T1053.003",
+      "name": "Cron",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "ZQAgent also deploys a cron job to achieve persistence."
+      ]
+    },
+    {
+      "technique": "T1070.006",
+      "name": "Timestomp",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "leveraging both services and cron jobs while time-stomping all staged artifacts"
+      ]
+    },
+    {
+      "technique": "T1036.004",
+      "name": "Masquerade Task or Service",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Description=Device event journal daemon"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "rule FOG0003_ZQAgent_backdoor : FOG0003 ZQAgent TA0011 T1071 T1071_001 {"
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "technique": "T1027.011",
+      "reason": "runs from a memfd anonymous file",
+      "name": "Fileless Storage"
+    },
+    {
+      "technique": "T1070.004",
+      "reason": "running binary shows as deleted",
+      "name": "File Deletion"
+    },
+    {
+      "technique": "T1082",
+      "reason": "lists mounted filesystem types",
+      "name": "System Information Discovery"
+    },
+    {
+      "technique": "T1095",
+      "reason": "raw TCP/UDP connection management",
+      "name": "Non-Application Layer Protocol"
+    },
+    {
+      "technique": "T1572",
+      "reason": "network tunneling",
+      "name": "Protocol Tunneling"
+    },
+    {
+      "technique": "T1543",
+      "reason": "parent of systemd service",
+      "name": "Create or Modify System Process"
+    },
+    {
+      "technique": "T1053",
+      "reason": "parent of cron",
+      "name": "Scheduled Task/Job"
+    },
+    {
+      "technique": "T1036",
+      "reason": "parent of masquerading",
+      "name": "Masquerading"
+    },
+    {
+      "technique": "T1588.007",
+      "reason": "deployed by the ARTEX LLM tool",
+      "name": "Artificial Intelligence"
+    },
+    {
+      "technique": "T1190",
+      "reason": "ARTEX intrusions usually begin with exploitation",
+      "name": "Exploit Public-Facing Application"
+    },
+    {
+      "technique": "T1078",
+      "reason": "or with compromised credentials",
+      "name": "Valid Accounts"
+    },
+    {
+      "technique": "T1059",
+      "reason": "parent of Unix shell",
+      "name": "Command and Scripting Interpreter"
+    },
+    {
+      "technique": "T1071",
+      "reason": "named in the YARA rule tags",
+      "name": "Application Layer Protocol"
+    }
+  ],
+  "notes": "ZQAgent's YARA rule tags T1071.001, T1543.002 and T1053.003 by name (T1071_001, T1543_002, T1053_003); an extractor reading only T-dotted IDs will miss these.",
+  "attack_version": "enterprise 20.1",
+  "labeled_by": "Claude (Opus 5.5), before any extractor existed",
+  "labeled_on": "2026-12-12"
+}
