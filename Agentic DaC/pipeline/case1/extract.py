@@ -199,6 +199,13 @@ def _domain_ok(value, defanged, text, start, end, bad_parents=frozenset()) -> bo
     return True
 
 
+def _global_ip(value: str) -> bool:
+    try:
+        return ipaddress.ip_address(value).is_global
+    except ValueError:
+        return False
+
+
 def _ip_ok(value, defanged, article_defangs_ips, text, start, end) -> bool:
     ip = ipaddress.ip_address(value)
     if not ip.is_global or any(ip in n for n in ALLOW_NETS):
@@ -265,19 +272,33 @@ def _hash_ok(text: str, start: int, end: int) -> bool:
     return True
 
 
-def extract(text: str) -> list[dict]:
-    """Return focus-type IoCs found in article text, one per (type, value)."""
+HASH_WORD = re.compile(r"\b(?:md5|sha-?1|sha-?256|fingerprint|hash(?:es)?)\b", re.I)
+
+
+def extract(text: str, near_misses: bool = False) -> list[dict]:
+    """Return focus-type IoCs found in article text, one per (type, value).
+
+    With near_misses=True, also return values the rules rejected but that look
+    deliberate (the article defanged them, or a hash sits on a line naming a hash
+    type), marked "rule": "rejected", for the model review step (review.py)."""
     out: dict[tuple[str, str], dict] = {}
     article_defangs_ips = bool(re.search(r"\d\[\.\]\d", text))
 
-    def add(typ, value, start, defanged):
-        out.setdefault((typ, value), {"value": value, "type": typ, "defanged": defanged,
-                                      "context": _line(text, start)})
+    def add(typ, value, start, defanged, rule="kept"):
+        key = (typ, value)
+        if key in out and out[key]["rule"] == "kept":
+            return
+        if key in out and rule == "rejected":
+            return
+        out[key] = {"value": value, "type": typ, "defanged": defanged,
+                    "context": _line(text, start), "rule": rule}
 
     for typ in ("sha256", "sha1", "md5"):
         for m in HASH_RX[typ].finditer(text):
             if _hash_ok(text, m.start(), m.end()):
                 add(typ, m.group().lower(), m.start(), False)
+            elif near_misses and HASH_WORD.search(_line(text, m.start())) and len(set(m.group().lower())) > 4:
+                add(typ, m.group().lower(), m.start(), False, "rejected")
 
     ip_spans = []
     for m in IPV4_RX.finditer(text):
@@ -287,6 +308,8 @@ def extract(text: str) -> list[dict]:
         value = _norm(raw)
         if _ip_ok(value, defanged, article_defangs_ips, text, m.start(), m.end()):
             add("ipv4", value, m.start(), defanged)
+        elif near_misses and defanged and _global_ip(value):
+            add("ipv4", value, m.start(), defanged, "rejected")
 
     found = []
     for m in DOMAIN_RX.finditer(text):
@@ -299,5 +322,8 @@ def extract(text: str) -> list[dict]:
     for m, value, defanged in found:
         if _domain_ok(value, defanged, text, m.start(), m.end(), bad_parents):
             add("domain", value, m.start(), defanged)
+        elif near_misses and defanged and value.rsplit(".", 1)[-1] in TLDS:
+            add("domain", value, m.start(), defanged, "rejected")
 
-    return list(out.values())
+    found_all = list(out.values())
+    return found_all if near_misses else [r for r in found_all if r["rule"] == "kept"]

@@ -1,0 +1,13 @@
+{
+ "id": "918174e484",
+ "source": "Unit 42",
+ "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
+ "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
+ "article_date": "2026-11-17",
+ "has_iocs": false,
+ "actor_or_campaign": "OPTIMJACK",
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

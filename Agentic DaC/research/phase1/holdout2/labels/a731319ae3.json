@@ -1,0 +1,13 @@
+{
+ "id": "a731319ae3",
+ "source": "ESET WeLiveSecurity",
+ "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+ "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+ "article_date": "2026-11-10",
+ "has_iocs": false,
+ "actor_or_campaign": "Turla Cereal",
+ "iocs": [],
+ "excluded_lookalikes": [],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

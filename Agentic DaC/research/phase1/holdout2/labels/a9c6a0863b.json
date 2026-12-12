@@ -1,0 +1,130 @@
+{
+ "id": "a9c6a0863b",
+ "source": "ESET WeLiveSecurity",
+ "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+ "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+ "article_date": "2026-11-04",
+ "has_iocs": true,
+ "actor_or_campaign": "SlippyNunchucks",
+ "iocs": [
+  {
+   "value": "8a60a8e90e1f5f08f28fe5a6dd57bd686c20dc23",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "DarkVigil implant",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "3e16ba611782af6e45576d390488d28fd676bade",
+   "type": "sha1",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "DarkVigil implant",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "47.236.254.159",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "staging / bootstrap server",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "47.237.122.175",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "staging / bootstrap server",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "47.239.250.102",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "staging / bootstrap server",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "47.86.15.162",
+   "type": "ipv4",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "staging / bootstrap server",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "sogou-cdn.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "attacker domain",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "blog.wangmengfun.top",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "attacker domain",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "update.mssproxy.net",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "attacker domain",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "img.fusfun.top",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "attacker domain",
+   "actor_or_campaign": "SlippyNunchucks"
+  },
+  {
+   "value": "dev.soft-png-cdn.com",
+   "type": "domain",
+   "in_focus": true,
+   "source_url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+   "article_date": "2026-11-04",
+   "role": "attacker domain",
+   "actor_or_campaign": "SlippyNunchucks"
+  }
+ ],
+ "excluded_lookalikes": [
+  {
+   "value": "f4e0b9a3b3fa449dfc77a596b44b4560b4d05a57",
+   "reason": "legitimate Tencent certificate"
+  },
+  {
+   "value": "79188c8de2378b437d39e867475c5b4714a0d7c9",
+   "reason": "legitimate signed Adobe binary"
+  },
+  {
+   "value": "config.pinyin.sogou.com",
+   "reason": "legitimate service the attacker hijacked"
+  },
+  {
+   "value": "tawk.to",
+   "reason": "legitimate service"
+  }
+ ],
+ "labeled_by": "Claude (Opus 5.5), alone, before running the extractor",
+ "labeled_on": "2026-12-10"
+}

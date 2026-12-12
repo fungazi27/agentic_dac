@@ -34,6 +34,7 @@ CREATE TABLE IF NOT EXISTS articles (
     text_path     TEXT,               -- cleaned text, relative to data/
     words         INTEGER,
     hidden_emails INTEGER,            -- values decoded from Cloudflare email protection
+    text_source   TEXT,               -- feed (full text carried in the feed) | page (fetched)
     processed_at  TEXT,               -- when IoCs were extracted
     story_id      TEXT                -- filled by story grouping (Case 3)
 );
@@ -74,6 +75,9 @@ class Ledger:
         self.db = sqlite3.connect(path)
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
+        cols = {r[1] for r in self.db.execute("PRAGMA table_info(articles)")}
+        if "text_source" not in cols:  # ledgers created before this column existed
+            self.db.execute("ALTER TABLE articles ADD COLUMN text_source TEXT")
 
     def close(self) -> None:
         self.db.close()
