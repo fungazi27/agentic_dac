@@ -5,6 +5,8 @@ Run from the pipeline folder:
     python -m case2.score --errors           # also list every miss and wrong technique
     python -m case2.score --set holdout      # held-out set: score once per method, don't tune on it
     python -m case2.score --report case2/results/main_score.md
+    python -m case2.score --model            # add the model step (model.py); needs API credentials
+    python -m case2.score --model --dry-run  # size and cost estimate, no API calls
 
 How it counts:
 - Technique level (the target): IDs are compared by parent technique, so
@@ -24,6 +26,7 @@ import argparse
 import glob
 import json
 import os
+import sys
 from collections import defaultdict
 from datetime import date
 
@@ -70,12 +73,16 @@ def main() -> None:
     ap.add_argument("--set", default="main", choices=("main", "holdout", "all"))
     ap.add_argument("--errors", action="store_true", help="list misses and wrong techniques")
     ap.add_argument("--report", metavar="PATH", help="also write the results as a Markdown file")
+    ap.add_argument("--model", action="store_true", help="add the model step for prose (model.py)")
+    ap.add_argument("--dry-run", action="store_true", help="with --model: estimate size and cost, no API calls")
     args = ap.parse_args()
 
     tech, exact = Tally(), Tally()
     split = {"stated": Tally(), "prose": Tally()}
     by_source: dict[str, Tally] = defaultdict(Tally)
     errors, n_articles, n_empty, bad_quotes = [], 0, 0, 0
+    n_rejected, est_cost = 0, 0.0
+    method = "stated IDs + model step" if args.model else "stated IDs only"
 
     for label, text in load(args.set):
         n_articles += 1
@@ -84,8 +91,18 @@ def main() -> None:
         acc = {resolve(a["technique"]) or a["technique"] for a in label["acceptable"]}
         in_text = {resolve(s) for s, *_ in stated_ids(text)} - {None}
 
+        if args.model:
+            from .model import estimate, extract_with_model
+            if args.dry_run:
+                print(f"{label['id']} {label['title'][:60]}", file=sys.stderr)
+                est_cost += estimate(text, n_articles == 1)[1]
+            records, rejected = extract_with_model(text, dry_run=args.dry_run, first=n_articles == 1)
+            n_rejected += len(rejected)
+            errors += [(label["id"], "DROPPED", r["technique"], r["why"]) for r in rejected]
+        else:
+            records = extract(text)
         got = {}
-        for rec in extract(text):
+        for rec in records:
             if quotes_ok(text, rec):
                 got[rec["technique"]] = rec
             else:
@@ -120,13 +137,18 @@ def main() -> None:
     def line(name, t):
         return f"{name:28} {t.tp:4} {t.fn:5} {t.fp:5}   {pct(t.tp, t.tp + t.fp)}  {pct(t.tp, t.tp + t.fn)}"
 
-    print(f"Case 2 extractor (stated IDs only), {args.set} set: {n_articles} articles "
+    if args.model and args.dry_run:
+        print(f"dry run: about ${est_cost:.2f} for {n_articles} articles if none are cached "
+              f"(rough: ~4 characters per token, ~6,000 output tokens each)\n")
+    print(f"Case 2 extractor ({method}), {args.set} set: {n_articles} articles "
           f"({n_empty} with no attacker behavior), ATT&CK {VERSION}")
     print(f"{'':28} {'found':>4} {'miss':>5} {'wrong':>5}  precision  recall")
     print(line("technique level (target)", tech) + f"   target met ({TARGET_P:.0%}/{TARGET_R:.0%}): {tech.met()}")
     print(line("exact ID (sub-technique)", exact))
     print(line("  recall, stated in text", split["stated"]))
     print(line("  recall, prose only", split["prose"]))
+    if n_rejected:
+        print(f"{n_rejected} model techniques dropped by the checks (unknown ID or quote not in article)")
     if bad_quotes:
         print(f"{bad_quotes} returned techniques had a quote not in the article (counted wrong)")
     print()
@@ -145,7 +167,7 @@ def main() -> None:
             return f"| {name} | {t.tp} | {t.fn} | {t.fp} | {pct(t.tp, t.tp + t.fp).strip()} | {pct(t.tp, t.tp + t.fn).strip()} |"
         lines = [
             f"# Case 2 {args.set} score ({date.today().isoformat()})", "",
-            f"Extractor `case2/extract.py` (stated IDs only) on {n_articles} articles "
+            f"Extractor ({method}) on {n_articles} articles "
             f"({n_empty} with no attacker behavior), ATT&CK {VERSION}. Target at technique level: "
             f"{TARGET_P:.0%} precision, {TARGET_R:.0%} recall (target met: {tech.met()}). "
             f"Made by `python -m case2.score --report`.", "",

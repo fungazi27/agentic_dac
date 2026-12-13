@@ -73,14 +73,17 @@ Case 2 reads an article and returns the ATT&CK Enterprise v20.1 techniques that 
 | --- | --- |
 | `case2/attack.py` | Loads the v20.1 technique table and the revoked-ID map from `research/case2/attack/` |
 | `case2/extract.py` | The code-only part of the method. It reads technique IDs that the article writes itself (tables, lists, the shorthand `T1059.006 / .001`, and YARA tags like `T1071_001`). It maps revoked IDs to their replacements, drops IDs that don't exist, and keeps the line each ID is on as the quote |
+| `case2/model.py` | The model step, for behaviors described only in prose. It sends the article and the full v20.1 technique list to Claude (`claude-opus-5-5`, effort medium; the technique list is cached between calls), which returns each attacker behavior with a technique ID, a confidence and verbatim quotes. Code then checks the answer: revoked IDs are mapped, unknown IDs are dropped, quotes not in the article are dropped, and a technique with no quote left is dropped. The stated IDs from `extract.py` are merged in. Answers are cached in `case2/data/model_cache/` (local only), so re-scoring doesn't call the API again |
 | `case2/score.py` | Scores against the labels. Technique level is the target (90% precision, 80% recall). Exact-ID accuracy is reported separately, and recall is split into "stated in text" and "prose only". A returned technique whose quote isn't in the article counts as wrong |
 
-Behaviors described only in prose need the model step, which isn't built yet. It needs API billing.
+The model step needs Anthropic API credentials: `ant auth login`, or set `ANTHROPIC_API_KEY`. `--dry-run` estimates the size and cost of each call without calling the API (about $2 for the main set).
 
 ```bash
 .venv/bin/python -m case2.score --errors
 .venv/bin/python -m case2.score --set holdout
 .venv/bin/python -m case2.score --report case2/results/$(date +%F)_main_score.md
+.venv/bin/python -m case2.score --model --dry-run
+.venv/bin/python -m case2.score --model --errors
 ```
 
 Score the held-out set once per method, and don't tune against it. Reports go to `case2/results/` (local only, not in git). The scorer needs the phase 1 articles saved locally under `research/phase1/*/articles/text/`.
