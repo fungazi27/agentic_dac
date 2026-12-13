@@ -4,7 +4,7 @@ This is the free half of the Case 2 method. It reads technique IDs the article
 writes itself (tables, lists, YARA tags), maps revoked IDs to their v20.1
 replacements, drops IDs that don't exist, and keeps the line each ID appears
 on as the evidence quote. Behaviors described only in prose need the model
-step, which isn't built yet.
+step (model.py).
 
     from case2.extract import extract
     for b in extract(text):
