@@ -1517,9 +1517,34 @@
     "440e28fa76"
    ],
    "note": "Dark Reading's video leads with 1Password but also covers the agency breaches"
+  },
+  {
+   "key": "accurasofthire",
+   "title": "StepSecurity: the AccuraSoftHire and HuntRole fake-interview campaign",
+   "articles": [
+    "2d9b527583"
+   ],
+   "maybe": [],
+   "note": ""
+  },
+  {
+   "key": "polinrider-prs",
+   "title": "StepSecurity: PolinRider loader force-pushed into open source pull requests",
+   "articles": [
+    "5d3b81260c"
+   ],
+   "maybe": [],
+   "note": ""
   }
  ],
  "related": [
+  {
+   "stories": [
+    "accurasofthire",
+    "polinrider-prs"
+   ],
+   "note": "added 2026-12-14 after the first grouping run: the PolinRider post says the same operator runs the fake interviews, and both list the same server IPs. Missed when labeling"
+  },
   {
    "stories": [
     "microsoft-artex",

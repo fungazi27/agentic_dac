@@ -42,6 +42,9 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 PER_HOST_DELAY = 3.0
 TIMEOUT = 30
 
+# One CSS rule (selector{...}) or @media block, at the start of a string.
+CSS_RULE = re.compile(r"\s*(?:@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}|[.#a-zA-Z][^{}\n]{0,300}?\{[^{}]*:[^{}]*\})")
+
 CFEMAIL_TAG = re.compile(
     r"<(a|span)\b[^>]*\bdata-cfemail=\"([0-9a-fA-F]+)\"[^>]*>.*?</\1>", re.S)
 CFEMAIL_HREF = re.compile(r"/cdn-cgi/l/email-protection#([0-9a-fA-F]+)")
@@ -71,9 +74,20 @@ def unhide_emails(html: str) -> tuple[str, int]:
     return html, count
 
 
+def strip_css_prefix(text: str) -> str:
+    """Drop CSS rules left at the start of the text (Malwarebytes feed items begin with them)."""
+    for _ in range(500):
+        m = CSS_RULE.match(text)
+        if not m:
+            break
+        text = text[m.end():]
+    return text.lstrip()
+
+
 def page_text(html: str) -> str:
     # Same settings as the test set (research/phase1/testset/tools/fetch.py).
-    return trafilatura.extract(html, include_tables=True, favor_recall=True, include_links=False) or ""
+    text = trafilatura.extract(html, include_tables=True, favor_recall=True, include_links=False) or ""
+    return strip_css_prefix(text)
 
 
 def feed_text(content_html: str) -> str:
