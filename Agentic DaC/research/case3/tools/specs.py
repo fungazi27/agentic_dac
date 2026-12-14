@@ -62,6 +62,10 @@ STORY("main", "us-agency-breaches", "Breaches at US federal agencies",
       maybe=["440e28fa76"],
       note="Dark Reading's video leads with 1Password but also covers the agency breaches")
 
+STORY("main", "accurasofthire", "StepSecurity: the AccuraSoftHire and HuntRole fake-interview campaign", ["2d9b527583"])
+STORY("main", "polinrider-prs", "StepSecurity: PolinRider loader force-pushed into open source pull requests", ["5d3b81260c"])
+RELATED("main", "accurasofthire", "polinrider-prs", "added 2026-12-14 after the first grouping run: the PolinRider post says "
+        "the same operator runs the fake interviews, and both list the same server IPs. Missed when labeling")
 RELATED("main", "microsoft-artex", "aikido-artex-attacks", "Aikido's post discusses the same ARTEX attack reports")
 RELATED("main", "aikido-artex-attacks", "aikido-artex-benchmark", "the benchmark post is Aikido's follow-up")
 RELATED("main", "ai-crypto-rumors", "nsa-pqc", "the NSA cited AI-disclosed discoveries; the rumors are about the same")

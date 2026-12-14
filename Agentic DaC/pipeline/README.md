@@ -87,3 +87,32 @@ The model step needs Anthropic API credentials: `ant auth login`, or set `ANTHRO
 ```
 
 Score the held-out set once per method, and don't tune against it. Reports go to `case2/results/` (local only, not in git). The scorer needs the phase 1 articles saved locally under `research/phase1/*/articles/text/`.
+
+## Case 3: story grouping (`case3/`)
+
+Case 3 groups articles that retell the same story, so a claim repeated by many sites counts once per story, not once per article. It then keeps every claim (IoCs from Case 1, ATT&CK techniques from Case 2) in an evidence store with its sources, dates, story and confidence. The design, labeled sets and source tiers are in [`research/case3/`](../research/case3/README.md).
+
+| File | What it does |
+| --- | --- |
+| `case3/group.py` | Links two articles at most 14 days apart when they share a CVE named in both titles or openings, or a Case 1 IoC, or when the TF-IDF similarity of their titles and first 300 words is at least 0.20. Articles from the same source need 0.45, because one site's posts share its own vocabulary. An article naming more than 8 CVEs (a Patch Tuesday list, a yearly review) gets no CVE links. Stories are the connected groups of linked articles. Reads the Case 1 ledger and doesn't change it |
+| `case3/store.py` | Builds the evidence store (`case3/data/evidence.db`, local only) from the Case 1 ledger: stories, the articles in each, sources with their tiers (`research/case3/source_tiers.tsv`; unlisted sources get tier 3), claims, and one evidence row per claim per article with its quote. Claims are the ledger's IoCs and the ATT&CK IDs articles state (Case 2 `extract.py`). Inside a story, the earliest article reporting a claim is its origin and the rest are echoes. Support (distinct stories) and confidence are computed when read. High: a tier 1 origin with high extraction confidence, or 2+ stories. Medium: one story from a tier 1 or 2 source. Low: everything else, and any claim seen only in tier 3 sources. `build` rebuilds the whole store and fills the ledger's `story_id` |
+| `case3/score.py` | Scores grouping pairwise against the labels: every pair is same story, different story or neutral (borderline members, related stories, roundups). Target 90% recall, 85% precision. Recall is also shown per story |
+
+```bash
+.venv/bin/python -m case3.store build
+.venv/bin/python -m case3.store stories
+.venv/bin/python -m case3.store top
+.venv/bin/python -m case3.store show sha256:<hash>
+.venv/bin/python -m case3.store show T1190
+```
+
+```bash
+.venv/bin/python -m case3.score --errors
+.venv/bin/python -m case3.score --sweep
+.venv/bin/python -m case3.score --set holdout
+.venv/bin/python -m case3.score --report case3/results/$(date +%F)_main_score.md
+```
+
+The thresholds were set on the main set only. Score the held-out set once per method, and don't tune against it. Reports go to `case3/results/` (local only, not in git). The scorer reads article text from the Case 1 ledger, so the labeled articles must have been collected first.
+
+Also changed for Case 3: `case1/collect.py` now drops CSS rules left at the start of article text (Malwarebytes feed items began with them). Texts already in the ledger aren't rewritten; `case3/group.py` applies the same cleanup when it reads them.

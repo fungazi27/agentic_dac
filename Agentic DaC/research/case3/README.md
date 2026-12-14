@@ -1,7 +1,9 @@
 # Case 3: story grouping, source trust and the evidence store
 
 **Status:** design decided 2026-12-14 (Decision Log, 2026-12-14 rows). Grouping
-test sets labeled; source tiers drafted for review. No grouping code yet.
+test sets labeled; source tiers drafted for review. Free-signal grouping and the
+evidence store built (`pipeline/case3/`). Case 2 claims are stated IDs only until
+the model step is scored.
 
 ## Goal
 
@@ -96,7 +98,10 @@ the ledger on 2026-12-14. Dec 1–7 alone had only 3 same-story pairs.
   - **The held-out set is dominated by NemesIIS.** That one story gives 120 of its 149
     same-story pairs, so the score is also reported per story.
   - **Feed text from Malwarebytes starts with page CSS**, which would distort text
-    similarity. This is a Case 1 collector issue, handled before grouping.
+    similarity. Fixed in the Case 1 collector, and stripped when grouping reads older texts.
+  - **One label fixed after the first grouping run (main set only):** StepSecurity's
+    PolinRider and AccuraSoftHire posts were labeled unrelated, but the PolinRider post says
+    the same operator runs both and lists the same server IPs. They are now RELATED.
 
 ### 5. Target
 
