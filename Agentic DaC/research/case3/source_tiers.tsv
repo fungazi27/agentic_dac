@@ -1,0 +1,44 @@
+source	tier	reason
+Talos Intelligence	1	Own threat research, telemetry and IoCs
+Elastic Security Labs	1	Own threat research and telemetry
+Microsoft Security	1	Microsoft Threat Intelligence research; product posts mixed in
+CrowdStrike	1	Own intelligence and incident response; product posts mixed in
+Rapid7	1	Own vulnerability research and analysis; marketing posts mixed in
+Step Security	1	Own supply-chain incident analysis from public data
+ISC SANS	1	Handlers' own honeypot data and analysis
+Greynoise	1	Own sensor telemetry
+TrustedSec	1	Own detection and response analysis
+Malwr Analysis	1	Independent researcher's own malware analysis
+Bishop Fox Security	1	Own vulnerability research
+Trail of Bits	1	Own vulnerability research
+Doyensec	1	Own vulnerability research
+Compass Security Blog	1	Own vulnerability research
+PortSwigger	1	Own web security research
+Zero Day Initiative	1	Runs the disclosure program it reports on
+Black Hills Info Sec	1	Own vulnerability research
+clearbluejar's Blog	1	Independent researcher's own findings
+Joshua Rogers	1	Independent researcher's own findings
+Hunt and Hackett	1	Own incident response and detection research
+Aikido	2	Some own supply-chain research, mostly summaries of others' disclosures and product lists
+Okta Security	2	Summaries of others' vulnerability disclosures
+Escape DAST	2	Product detection notes on others' disclosures
+Snyk	2	Write-ups of others' vulnerability disclosures
+DarkRelay	2	Write-ups of others' vulnerability disclosures
+Fastly	2	Mostly analysis of others' disclosures, some own WAF data
+Kevin Beaumont	2	Expert commentary, sometimes own honeypot data
+Krebs on Security	2	Investigative journalism, often with own sourcing
+Dark Reading	2	News reporting on others' research
+Ars Technica Security	2	News reporting on others' research
+Malwarebytes	2	Consumer-focused news on others' research; occasional own research
+Moonlock	3	Consumer-focused roundups
+Schneier on Security	3	Commentary and links
+Troy Hunt	3	Weekly video commentary
+Rosecurify	3	Link roundup
+Amazon Security	3	Vendor product and compliance posts
+Cloudflare	3	Vendor product and policy posts
+Meta Security	3	Vendor engineering posts
+Google Safety & Security	3	Consumer safety advice and vendor posts
+Palo Alto Networks	3	Vendor policy commentary
+Offensive Security	3	Training marketing
+Leviathan Security	3	Consultancy guidance and marketing
+RME-DisCo Research Group	3	Tool announcements

@@ -1,0 +1,657 @@
+{
+ "set": "holdout",
+ "published": [
+  "2026-12-08",
+  "2026-12-11"
+ ],
+ "articles": [
+  {
+   "id": "9174f04309",
+   "url_norm": "https://reversea.me/index.php/performing-a-binary-autopsy-introducing-bintopsy-for-streamlined-malware-triage",
+   "source": "RME-DisCo Research Group",
+   "published": "2026-12-08T00:21:53-05:00",
+   "title": "Performing a Binary Autopsy: Introducing BinTopsy for Streamlined Malware Triage"
+  },
+  {
+   "id": "12d2b5d182",
+   "url_norm": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026",
+   "source": "CrowdStrike",
+   "published": "2026-12-08T01:00:00-05:00",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities"
+  },
+  {
+   "id": "43a15277b8",
+   "url_norm": "https://www.troyhunt.com/weekly-update-533",
+   "source": "Troy Hunt",
+   "published": "2026-12-08T02:33:31-05:00",
+   "title": "Weekly Update 533: The LifeStance Breach"
+  },
+  {
+   "id": "0579280110",
+   "url_norm": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall",
+   "source": "Bishop Fox Security",
+   "published": "2026-12-08T03:00:00-05:00",
+   "title": "Another Look at Arista Next Generation Firewall"
+  },
+  {
+   "id": "76501be6e8",
+   "url_norm": "https://blog.compass-security.com/2026/12/pwn2own-tokyo-2026-grizzl-e-smart-40a",
+   "source": "Compass Security Blog",
+   "published": "2026-12-08T03:00:00-05:00",
+   "title": "Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A"
+  },
+  {
+   "id": "965263ef58",
+   "url_norm": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+   "source": "Malwarebytes",
+   "published": "2026-12-08T06:30:11-05:00",
+   "title": "DoorDash customer and driver details stolen in AI-assisted attack"
+  },
+  {
+   "id": "7abf36f24d",
+   "url_norm": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes",
+   "source": "Trail of Bits",
+   "published": "2026-12-08T07:00:00-05:00",
+   "title": "A patching playbook built from 500+ merged fixes"
+  },
+  {
+   "id": "1a14ee282a",
+   "url_norm": "https://portswigger.net/research/racing-past-https-first",
+   "source": "PortSwigger",
+   "published": "2026-12-08T09:28:00-05:00",
+   "title": "Racing past HTTPS-First"
+  },
+  {
+   "id": "209339f61b",
+   "url_norm": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+   "source": "Step Security",
+   "published": "2026-12-08T11:51:50-05:00",
+   "title": "Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines"
+  },
+  {
+   "id": "a9281ca6db",
+   "url_norm": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services",
+   "source": "Amazon Security",
+   "published": "2026-12-08T12:14:13-05:00",
+   "title": "2026 ISO and CSA STAR certificates now available with two additional services"
+  },
+  {
+   "id": "f90405b8c3",
+   "url_norm": "https://blog.cloudflare.com/ai-discovery",
+   "source": "Cloudflare",
+   "published": "2026-12-08T14:06:08-05:00",
+   "title": "Making sites using Cloudflare easier to find"
+  },
+  {
+   "id": "177e685bdb",
+   "url_norm": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+   "source": "Microsoft Security",
+   "published": "2026-12-08T14:31:32-05:00",
+   "title": "ClickFix campaign targets crypto users with AI coding agent"
+  },
+  {
+   "id": "91c5e620f1",
+   "url_norm": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
+   "source": "Zero Day Initiative",
+   "published": "2026-12-08T14:38:38-05:00",
+   "title": "The December 2026 Security Update Review"
+  },
+  {
+   "id": "c5d2b7d692",
+   "url_norm": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+   "source": "Ars Technica Security",
+   "published": "2026-12-08T14:44:47-05:00",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
+  },
+  {
+   "id": "0e2be06912",
+   "url_norm": "https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence",
+   "source": "Palo Alto Networks",
+   "published": "2026-12-08T15:58:22-05:00",
+   "title": "Built-in Protection: How Australia’s Public Safety Legacy and Proposed New AI Laws Offer a Global Blueprint for Cyber Defence"
+  },
+  {
+   "id": "06a29dde76",
+   "url_norm": "https://malwr-analysis.com/2026/12/09/a-multi-platform-rat-and-c2-framework-with-botnet-capabilities",
+   "source": "Malwr Analysis",
+   "published": "2026-12-08T16:03:29-05:00",
+   "title": "A Multi-Platform RAT and C2 Framework with Botnet Capabilities"
+  },
+  {
+   "id": "d0c18a1b78",
+   "url_norm": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "source": "Dark Reading",
+   "published": "2026-12-08T16:19:05-05:00",
+   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months"
+  },
+  {
+   "id": "adb9b72632",
+   "url_norm": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations",
+   "source": "Amazon Security",
+   "published": "2026-12-08T16:36:32-05:00",
+   "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations"
+  },
+  {
+   "id": "dd726f606f",
+   "url_norm": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026",
+   "source": "Talos Intelligence",
+   "published": "2026-12-08T16:47:53-05:00",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities"
+  },
+  {
+   "id": "3e52e58bd0",
+   "url_norm": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+   "source": "Rapid7",
+   "published": "2026-12-08T16:50:16-05:00",
+   "title": "Patch Tuesday - December 2026"
+  },
+  {
+   "id": "31680325c1",
+   "url_norm": "https://www.aikido.dev/blog/top-software-security-tools-for-saas",
+   "source": "Aikido",
+   "published": "2026-12-08T16:54:00-05:00",
+   "title": "Top software security tools for SaaS companies"
+  },
+  {
+   "id": "c5dae380a5",
+   "url_norm": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
+   "source": "Kevin Beaumont",
+   "published": "2026-12-08T16:57:59-05:00",
+   "title": "NemesIIS — the first real and impactful AI assisted security vulnerability"
+  },
+  {
+   "id": "13201af30e",
+   "url_norm": "https://isc.sans.edu/diary/rss/33588",
+   "source": "ISC SANS",
+   "published": "2026-12-08T17:19:54-05:00",
+   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)"
+  },
+  {
+   "id": "c2f5cb3010",
+   "url_norm": "https://www.aikido.dev/blog/top-software-security-tools-for-telecom",
+   "source": "Aikido",
+   "published": "2026-12-08T17:32:00-05:00",
+   "title": "Top software security tools for telecom companies"
+  },
+  {
+   "id": "466f8486f4",
+   "url_norm": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "source": "Dark Reading",
+   "published": "2026-12-08T17:35:06-05:00",
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes"
+  },
+  {
+   "id": "68f3839161",
+   "url_norm": "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
+   "source": "Greynoise",
+   "published": "2026-12-08T19:00:00-05:00",
+   "title": "ThreatWatch: NemesIIS (CVE-2026-142748) Tracker"
+  },
+  {
+   "id": "84f11d4a2f",
+   "url_norm": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+   "source": "Krebs on Security",
+   "published": "2026-12-08T19:42:14-05:00",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
+  },
+  {
+   "id": "6f0082e300",
+   "url_norm": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "published": "2026-12-08T21:00:00-05:00",
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches"
+  },
+  {
+   "id": "083f91c0fa",
+   "url_norm": "https://clearbluejar.github.io/posts/to-the-frontier-and-back-again",
+   "source": "clearbluejar's Blog",
+   "published": "2026-12-08T21:00:00-05:00",
+   "title": "To the Frontier and Back Again"
+  },
+  {
+   "id": "63254804f9",
+   "url_norm": "https://www.aikido.dev/blog/nemesiis",
+   "source": "Aikido",
+   "published": "2026-12-08T21:09:00-05:00",
+   "title": "NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it (CVE-2026-142748)"
+  },
+  {
+   "id": "168422577c",
+   "url_norm": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis",
+   "source": "CrowdStrike",
+   "published": "2026-12-09T01:00:00-05:00",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally"
+  },
+  {
+   "id": "4e4d466cf7",
+   "url_norm": "https://escape.tech/blog/nemesiis-cve-2026-142748",
+   "source": "Escape DAST",
+   "published": "2026-12-09T04:00:00-05:00",
+   "title": "NemesIIS (CVE-2026-142748): pre-auth RCE in ASP.NET on .NET Framework, now detected by Escape"
+  },
+  {
+   "id": "5ce71165df",
+   "url_norm": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+   "source": "Rapid7",
+   "published": "2026-12-09T05:44:57-05:00",
+   "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework"
+  },
+  {
+   "id": "2f3689627a",
+   "url_norm": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
+   "source": "Malwarebytes",
+   "published": "2026-12-09T06:24:56-05:00",
+   "title": "Windows flaw could let attackers bypass sign-in. Update now"
+  },
+  {
+   "id": "a91b269e55",
+   "url_norm": "https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure",
+   "source": "Okta Security",
+   "published": "2026-12-09T08:00:00-05:00",
+   "title": "Okta launches in-line blocking of known malicious infrastructure"
+  },
+  {
+   "id": "1ebf4f7345",
+   "url_norm": "https://blog.cloudflare.com/consent-aware-rum-zaraz",
+   "source": "Cloudflare",
+   "published": "2026-12-09T09:00:00-05:00",
+   "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz"
+  },
+  {
+   "id": "1b3739c84f",
+   "url_norm": "https://blog.cloudflare.com/freedom-on-the-net",
+   "source": "Cloudflare",
+   "published": "2026-12-09T09:00:00-05:00",
+   "title": "Why Cloudflare supports Freedom House's Freedom on the Net"
+  },
+  {
+   "id": "fe2405863c",
+   "url_norm": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "source": "Dark Reading",
+   "published": "2026-12-09T10:41:45-05:00",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork"
+  },
+  {
+   "id": "331078fc23",
+   "url_norm": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+   "source": "Malwarebytes",
+   "published": "2026-12-09T11:33:04-05:00",
+   "title": "Update Chrome to fix six critical vulnerabilities"
+  },
+  {
+   "id": "f012440ab6",
+   "url_norm": "https://isc.sans.edu/diary/rss/33594",
+   "source": "ISC SANS",
+   "published": "2026-12-09T13:12:08-05:00",
+   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)"
+  },
+  {
+   "id": "73fb1886a0",
+   "url_norm": "https://isc.sans.edu/diary/rss/33592",
+   "source": "ISC SANS",
+   "published": "2026-12-09T13:20:17-05:00",
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)"
+  },
+  {
+   "id": "f505ca9afe",
+   "url_norm": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+   "source": "Elastic Security Labs",
+   "published": "2026-12-09T15:08:01-05:00",
+   "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed"
+  },
+  {
+   "id": "3edd27ffdc",
+   "url_norm": "https://www.aikido.dev/blog/check-point-alternatives",
+   "source": "Aikido",
+   "published": "2026-12-09T17:39:00-05:00",
+   "title": "Top Check Point alternatives for cloud and network security"
+  },
+  {
+   "id": "a7de4049d7",
+   "url_norm": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "source": "Dark Reading",
+   "published": "2026-12-09T17:52:05-05:00",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+  },
+  {
+   "id": "c154dd50b0",
+   "url_norm": "https://blog.doyensec.com/2026/12/10/glucose_intro.html",
+   "source": "Doyensec",
+   "published": "2026-12-09T18:00:00-05:00",
+   "title": "Glucose in the Air: Introduction to CGM Security"
+  },
+  {
+   "id": "276b585398",
+   "url_norm": "https://www.fastly.com/blog/2026-retrospective-wild-year-for-security",
+   "source": "Fastly",
+   "published": "2026-12-09T19:00:00-05:00",
+   "title": "2026 Retrospective: A Wild Year For Security, Part 1"
+  },
+  {
+   "id": "2e28d4a22d",
+   "url_norm": "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705",
+   "source": "Okta Security",
+   "published": "2026-12-09T19:00:00-05:00",
+   "title": "NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)"
+  },
+  {
+   "id": "7b9e032ce2",
+   "url_norm": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+   "source": "Talos Intelligence",
+   "published": "2026-12-09T19:22:19-05:00",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)"
+  },
+  {
+   "id": "74f57cc377",
+   "url_norm": "https://trustedsec.com/blog/nemesiis-detection-and-response",
+   "source": "TrustedSec",
+   "published": "2026-12-10T00:00:00-05:00",
+   "title": "NemesIIS: CVE-2026-142748, Detection, and Response"
+  },
+  {
+   "id": "1e69097189",
+   "url_norm": "https://www.darkrelay.com/post/cve-2026-125160-cisa-kev-analysis",
+   "source": "DarkRelay",
+   "published": "2026-12-10T00:29:36-05:00",
+   "title": "CVE-2026-125160: TYPO3 Form Upload Path Leak on CISA KEV"
+  },
+  {
+   "id": "b2b515ad29",
+   "url_norm": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign",
+   "source": "CrowdStrike",
+   "published": "2026-12-10T01:00:00-05:00",
+   "title": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign"
+  },
+  {
+   "id": "2495d2987f",
+   "url_norm": "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
+   "source": "Step Security",
+   "published": "2026-12-10T01:15:26-05:00",
+   "title": "HCP Terraform Unauthorized Access: Find and Block HashiCorp Cloud Usage in CI/CD and on Developer Machines"
+  },
+  {
+   "id": "f3a099c65e",
+   "url_norm": "https://escape.tech/blog/apache-http2-vuln-alert",
+   "source": "Escape DAST",
+   "published": "2026-12-10T04:00:00-05:00",
+   "title": "H2Oodwink (CVE-2026-137827) and CVE-2026-130807: two pre-auth Apache HTTP/2 memory bugs, now detected by Escape"
+  },
+  {
+   "id": "7421282d21",
+   "url_norm": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+   "source": "Cloudflare",
+   "published": "2026-12-10T05:00:00-05:00",
+   "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium"
+  },
+  {
+   "id": "a2b0ca01c0",
+   "url_norm": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+   "source": "Trail of Bits",
+   "published": "2026-12-10T07:00:00-05:00",
+   "title": "Unpatched critical vulnerabilities in orjson"
+  },
+  {
+   "id": "90613f27f1",
+   "url_norm": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
+   "source": "Malwarebytes",
+   "published": "2026-12-10T08:00:54-05:00",
+   "title": "New Mac malware hides your browser from you while hackers use it"
+  },
+  {
+   "id": "567c1d5e6b",
+   "url_norm": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+   "source": "Rapid7",
+   "published": "2026-12-10T08:13:46-05:00",
+   "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)"
+  },
+  {
+   "id": "87d64e08ad",
+   "url_norm": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+   "source": "Cloudflare",
+   "published": "2026-12-10T09:00:00-05:00",
+   "title": "Introducing Cloud Workload Security: A policy check before cloud changes"
+  },
+  {
+   "id": "d0c906cd0a",
+   "url_norm": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
+   "source": "Malwarebytes",
+   "published": "2026-12-10T09:00:00-05:00",
+   "title": "Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score"
+  },
+  {
+   "id": "58d7fa41be",
+   "url_norm": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
+   "source": "Cloudflare",
+   "published": "2026-12-10T09:02:57-05:00",
+   "title": "What we learned from scaling Git to 40 million repos in 3 months"
+  },
+  {
+   "id": "7c0e98d7bb",
+   "url_norm": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
+   "source": "Malwarebytes",
+   "published": "2026-12-10T10:27:55-05:00",
+   "title": "Lattice loader uses Deno to deliver RATs to Windows PCs"
+  },
+  {
+   "id": "d1e6244b4f",
+   "url_norm": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026",
+   "source": "Google Safety & Security",
+   "published": "2026-12-10T11:00:00-05:00",
+   "title": "Our latest fraud and scams advisory"
+  },
+  {
+   "id": "8a8043d404",
+   "url_norm": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "source": "Dark Reading",
+   "published": "2026-12-10T11:33:02-05:00",
+   "title": "Emperador Ransomware Attack Spills From One Company to Another"
+  },
+  {
+   "id": "0161bfa98f",
+   "url_norm": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+   "source": "Malwarebytes",
+   "published": "2026-12-10T12:04:55-05:00",
+   "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday"
+  },
+  {
+   "id": "61b8cdb047",
+   "url_norm": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
+   "source": "Rapid7",
+   "published": "2026-12-10T13:00:00-05:00",
+   "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot"
+  },
+  {
+   "id": "d61bf592ed",
+   "url_norm": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment",
+   "source": "Amazon Security",
+   "published": "2026-12-10T13:30:33-05:00",
+   "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment"
+  },
+  {
+   "id": "c9cbe8a2c9",
+   "url_norm": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+   "source": "Elastic Security Labs",
+   "published": "2026-12-10T15:00:00-05:00",
+   "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild"
+  },
+  {
+   "id": "bb433345ca",
+   "url_norm": "https://isc.sans.edu/diary/rss/33600",
+   "source": "ISC SANS",
+   "published": "2026-12-10T15:25:34-05:00",
+   "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)"
+  },
+  {
+   "id": "d643e29738",
+   "url_norm": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "source": "Microsoft Security",
+   "published": "2026-12-10T15:37:18-05:00",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception"
+  },
+  {
+   "id": "392fb64f00",
+   "url_norm": "https://www.aikido.dev/blog/intruder-alternatives",
+   "source": "Aikido",
+   "published": "2026-12-10T15:56:00-05:00",
+   "title": "Top Intruder alternatives for continuous vulnerability monitoring"
+  },
+  {
+   "id": "2eff0a4518",
+   "url_norm": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+   "source": "Ars Technica Security",
+   "published": "2026-12-10T16:02:53-05:00",
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all"
+  },
+  {
+   "id": "8f33db7870",
+   "url_norm": "https://www.blackhillsinfosec.com/ai-assisted-bug-hunting",
+   "source": "Black Hills Info Sec",
+   "published": "2026-12-10T16:10:06-05:00",
+   "title": "AI-Assisted Bug Hunting: How LLMs Help Make Zero-Days Rain"
+  },
+  {
+   "id": "058f590ad8",
+   "url_norm": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "source": "Dark Reading",
+   "published": "2026-12-10T16:43:49-05:00",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+  },
+  {
+   "id": "624d77177f",
+   "url_norm": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "source": "Step Security",
+   "published": "2026-12-10T16:49:13-05:00",
+   "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users"
+  },
+  {
+   "id": "c0d91ec868",
+   "url_norm": "https://isc.sans.edu/diary/rss/33602",
+   "source": "ISC SANS",
+   "published": "2026-12-10T19:04:25-05:00",
+   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)"
+  },
+  {
+   "id": "31f4553f14",
+   "url_norm": "https://isc.sans.edu/diary/rss/33604",
+   "source": "ISC SANS",
+   "published": "2026-12-10T19:05:04-05:00",
+   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)"
+  },
+  {
+   "id": "4601a15917",
+   "url_norm": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
+   "source": "Talos Intelligence",
+   "published": "2026-12-10T20:30:30-05:00",
+   "title": "Microsoft Releases Update to Address CVE-2026-105519"
+  }
+ ],
+ "stories": [
+  {
+   "key": "nemesiis",
+   "title": "NemesIIS (CVE-2026-142748) ASP.NET/IIS RCE: disclosure and mass exploitation",
+   "articles": [
+    "c5dae380a5",
+    "68f3839161",
+    "63254804f9",
+    "168422577c",
+    "4e4d466cf7",
+    "5ce71165df",
+    "73fb1886a0",
+    "f505ca9afe",
+    "a7de4049d7",
+    "2e28d4a22d",
+    "7b9e032ce2",
+    "74f57cc377",
+    "c9cbe8a2c9",
+    "bb433345ca",
+    "2eff0a4518",
+    "c0d91ec868"
+   ],
+   "maybe": [
+    "f012440ab6"
+   ],
+   "note": "SANS's Cloudflare GraphQL hunting diary uses NemesIIS as its example"
+  },
+  {
+   "key": "patch-tuesday-2026-12",
+   "title": "Microsoft December 2026 Patch Tuesday",
+   "articles": [
+    "12d2b5d182",
+    "91c5e620f1",
+    "dd726f606f",
+    "3e52e58bd0",
+    "13201af30e",
+    "466f8486f4",
+    "84f11d4a2f",
+    "2f3689627a"
+   ],
+   "maybe": [],
+   "note": ""
+  },
+  {
+   "key": "iis-oob-105519",
+   "title": "Out-of-band IIS patch for exploited CVE-2026-105519 (Dec 10)",
+   "articles": [
+    "4601a15917"
+   ],
+   "maybe": [],
+   "note": ""
+  },
+  {
+   "key": "mops-stealer-github",
+   "title": "Mops Stealer campaign through 3,500+ GitHub repositories (Socket research)",
+   "articles": [
+    "209339f61b",
+    "d0c18a1b78"
+   ],
+   "maybe": [],
+   "note": ""
+  },
+  {
+   "key": "microsoft-ai-safety",
+   "title": "Microsoft's call for government rules on frontier AI (Brad Smith)",
+   "articles": [
+    "c5d2b7d692"
+   ],
+   "maybe": [
+    "0161bfa98f"
+   ],
+   "note": "Malwarebytes pairs it with Anthropic's new encryption rule"
+  },
+  {
+   "key": "vapor-panda-artex",
+   "title": "VAPOR PANDA's ARTEX campaign (CrowdStrike)",
+   "articles": [
+    "b2b515ad29"
+   ],
+   "maybe": [
+    "d643e29738"
+   ],
+   "note": "Microsoft's Perception post refers to its own ARTEX analysis, not CrowdStrike's"
+  }
+ ],
+ "related": [
+  {
+   "stories": [
+    "nemesiis",
+    "patch-tuesday-2026-12"
+   ],
+   "note": "NemesIIS was fixed in that Patch Tuesday; several Patch Tuesday posts lead with it"
+  },
+  {
+   "stories": [
+    "nemesiis",
+    "iis-oob-105519"
+   ],
+   "note": "follow-up IIS patch covered in NemesIIS updates"
+  },
+  {
+   "stories": [
+    "patch-tuesday-2026-12",
+    "iis-oob-105519"
+   ],
+   "note": "ZDI's Patch Tuesday review was updated with the OOB patch"
+  }
+ ],
+ "roundups": []
+}
