@@ -253,70 +253,142 @@
       "quotes": [
         "the encrypted backdoor file (config.ini)"
       ]
-    }
-  ],
-  "acceptable": [
+    },
     {
       "technique": "T1036.008",
-      "reason": "C2 file masquerades as a JavaScript source map",
-      "name": "Masquerade File Type"
+      "name": "Masquerade File Type",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "masquerading as a JavaScript source map file"
+      ]
     },
     {
       "technique": "T1036",
-      "reason": "named object made to look like OneDrive",
-      "name": "Masquerading"
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malware creates a named object called keylogger###Global\\OneDriveStandaloneUpdater"
+      ]
     },
     {
       "technique": "T1074.001",
-      "reason": "keystrokes stored in logs.dat",
-      "name": "Local Data Staging"
+      "name": "Local Data Staging",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The keylogger writes its data to a file located at"
+      ]
     },
     {
       "technique": "T1140",
-      "reason": "plug-ins decrypted after download",
-      "name": "Deobfuscate/Decode Files or Information"
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the backdoor also decrypts a set of embedded configuration parameters"
+      ]
     },
     {
       "technique": "T1055",
-      "reason": "adsmload injects payloads into memory",
-      "name": "Process Injection"
+      "name": "Process Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "which are injected into memory"
+      ]
     },
     {
       "technique": "T1027",
-      "reason": "payload encoded as MAC address strings",
-      "name": "Obfuscated Files or Information"
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the payload and optional input arguments are formatted as ASCII MAC addresses and then Base64-encoded"
+      ]
     },
     {
       "technique": "T1106",
-      "reason": "indirect API calls through an exception handler",
-      "name": "Native API"
+      "name": "Native API",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "installs a vectored exception handler that contains a miniature routine for the desired call, then deliberately raises an exception"
+      ]
     },
     {
       "technique": "T1090.002",
-      "reason": "external proxy servers",
-      "name": "External Proxy"
+      "name": "External Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "acts as a proxy client and is derived from the open-source reverse-proxy project Erfrp"
+      ]
     },
     {
       "technique": "T1071.001",
-      "reason": "HTTPS to Microsoft Graph",
-      "name": "Web Protocols"
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "returns an access token that the backdoor later uses to communicate with the Microsoft Graph API"
+      ]
     },
     {
       "technique": "T1480",
-      "reason": "keylogger plug-in only fetched when log.lock exists",
-      "name": "Execution Guardrails"
+      "name": "Execution Guardrails",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the backdoor first checks for the existence of the file"
+      ]
     },
     {
       "technique": "T1219",
-      "reason": "MeshCentral agent dropped",
-      "name": "Remote Access Tools"
+      "name": "Remote Access Tools",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "how the threat actors initially dropped the MeshCentral Agent"
+      ]
     },
     {
       "technique": "T1041",
-      "reason": "victim data sent to the C2",
-      "name": "Exfiltration Over C2 Channel"
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malware starts gathering system information to send back to the attacker"
+      ]
     }
   ],
+  "acceptable": [],
   "notes": "",
   "attack_version": "enterprise 20.1",
   "labeled_by": "Claude (Opus 5.5), before any extractor existed",

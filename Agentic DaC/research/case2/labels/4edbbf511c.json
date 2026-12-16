@@ -154,6 +154,61 @@
       "quotes": [
         "PHANTOMPULSE attempts to delete each output file after reading it"
       ]
+    },
+    {
+      "technique": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The loader supports reading a payload from an appended file trailer or a Portable Executable (PE) resource."
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a loader carrying an encrypted implant"
+      ]
+    },
+    {
+      "technique": "T1129",
+      "name": "Shared Modules",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "with a helper dynamic link library (DLL) and output files written to disk"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| System report / heartbeat | /eb0340fb/dfc0af |"
+      ]
+    },
+    {
+      "technique": "T1204.002",
+      "name": "Malicious File",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Our earlier research posts covered delivery through abused Obsidian plugins"
+      ]
     }
   ],
   "acceptable": [
@@ -173,26 +228,6 @@
       "name": "Obfuscated Files or Information"
     },
     {
-      "technique": "T1027.009",
-      "reason": "payload embedded in a PE resource",
-      "name": "Embedded Payloads"
-    },
-    {
-      "technique": "T1027.013",
-      "reason": "encrypted/encoded payload",
-      "name": "Encrypted/Encoded File"
-    },
-    {
-      "technique": "T1129",
-      "reason": "helper DLL loaded through the CLR",
-      "name": "Shared Modules"
-    },
-    {
-      "technique": "T1082",
-      "reason": "system report / heartbeat",
-      "name": "System Information Discovery"
-    },
-    {
       "technique": "T1497",
       "reason": "parent of system checks",
       "name": "Virtualization/Sandbox Evasion"
@@ -206,11 +241,6 @@
       "technique": "T1105",
       "reason": "native implant writes the helper DLL to disk",
       "name": "Ingress Tool Transfer"
-    },
-    {
-      "technique": "T1204.002",
-      "reason": "delivery through abused Obsidian plugins (earlier research)",
-      "name": "Malicious File"
     }
   ],
   "notes": "",

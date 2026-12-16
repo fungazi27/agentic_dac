@@ -321,6 +321,117 @@
       "quotes": [
         "any file deletion overwrites content with random data before removing the entry, preventing forensic recovery"
       ]
+    },
+    {
+      "technique": "T1055.012",
+      "name": "Process Hollowing",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | runpe | Runs PE file inside another process |"
+      ]
+    },
+    {
+      "technique": "T1090.001",
+      "name": "Internal Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "enabling SOCKS proxy establishment"
+      ]
+    },
+    {
+      "technique": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "This module installs a driver disguised as Beijing Jiangmin Antivirus"
+      ]
+    },
+    {
+      "technique": "T1657",
+      "name": "Financial Theft",
+      "tactics": [
+        "impact"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "AuditTeam leaves a ransom note threatening to release stolen data unless a fee is paid."
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The module removes shadow copies, empties the recycle bin, and wipes temporary folders."
+      ]
+    },
+    {
+      "technique": "T1573.002",
+      "name": "Asymmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The C2 protocol runs over WebSocket with TLS"
+      ]
+    },
+    {
+      "technique": "T1102",
+      "name": "Web Service",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "OpsAgent can optionally obtain its C2 address by reading a public GitHub repository"
+      ]
+    },
+    {
+      "technique": "T1570",
+      "name": "Lateral Tool Transfer",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "chunked file uploads, and inter-agent data forwarding"
+      ]
+    },
+    {
+      "technique": "T1120",
+      "name": "Peripheral Device Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| Command | drives | Retrieves a list of drives |"
+      ]
+    },
+    {
+      "technique": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "adding new capabilities including interactive shells"
+      ]
     }
   ],
   "acceptable": [
@@ -335,19 +446,9 @@
       "name": "Access Token Manipulation"
     },
     {
-      "technique": "T1055.012",
-      "reason": "runpe runs a PE inside another process",
-      "name": "Process Hollowing"
-    },
-    {
       "technique": "T1620",
       "reason": "Rust loader runs the payload in its own process",
       "name": "Reflective Code Loading"
-    },
-    {
-      "technique": "T1090.001",
-      "reason": "SOCKS and SMB-linked child agents",
-      "name": "Internal Proxy"
     },
     {
       "technique": "T1021.002",
@@ -365,49 +466,9 @@
       "name": "Windows Service"
     },
     {
-      "technique": "T1036",
-      "reason": "driver disguised as Jiangmin; framework resembles a pentest tool",
-      "name": "Masquerading"
-    },
-    {
-      "technique": "T1657",
-      "reason": "extortion through the ransom note",
-      "name": "Financial Theft"
-    },
-    {
-      "technique": "T1070.004",
-      "reason": "wipes temporary folders",
-      "name": "File Deletion"
-    },
-    {
-      "technique": "T1573.002",
-      "reason": "TLS and X25519",
-      "name": "Asymmetric Cryptography"
-    },
-    {
-      "technique": "T1102",
-      "reason": "C2 address read from GitHub",
-      "name": "Web Service"
-    },
-    {
-      "technique": "T1570",
-      "reason": "chunked file uploads between agents",
-      "name": "Lateral Tool Transfer"
-    },
-    {
       "technique": "T1071",
       "reason": "parent of web protocols",
       "name": "Application Layer Protocol"
-    },
-    {
-      "technique": "T1120",
-      "reason": "drives command lists drives",
-      "name": "Peripheral Device Discovery"
-    },
-    {
-      "technique": "T1059",
-      "reason": "interactive shells",
-      "name": "Command and Scripting Interpreter"
     }
   ],
   "notes": "",

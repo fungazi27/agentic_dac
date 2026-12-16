@@ -177,6 +177,119 @@
       "quotes": [
         "routing connections through up to three distinct virtual private server (VPS) IP addresses before reaching a target network"
       ]
+    },
+    {
+      "technique": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "connect to a mail server with stolen credentials"
+      ]
+    },
+    {
+      "technique": "T1564.003",
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "Microsoft Word started and launched a hidden command shell"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The command redirects output to C:\\ProgramData\\temp\\vklkycnz.txt and specifies its eventual deletion."
+      ]
+    },
+    {
+      "technique": "T1534",
+      "name": "Internal Spearphishing",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "The actor likely uses compromised email accounts to send follow-on phishing emails carrying malicious documents."
+      ]
+    },
+    {
+      "technique": "T1586.002",
+      "name": "Email Accounts",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "Compromised email accounts likely also support follow-on phishing"
+      ]
+    },
+    {
+      "technique": "T1595.002",
+      "name": "Vulnerability Scanning",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "probing an IP camera in Kyiv, Ukraine, for an authentication bypass vulnerability"
+      ]
+    },
+    {
+      "technique": "T1589",
+      "name": "Gather Victim Identity Information",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the actor attempted to identify valid Microsoft 365 accounts"
+      ]
+    },
+    {
+      "technique": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "uses tunnels to execute commands remotely and move laterally within compromised networks"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "along with the computer name, username, screen resolution"
+      ]
+    },
+    {
+      "technique": "T1583.003",
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "routing connections through up to three distinct virtual private server (VPS) IP addresses"
+      ]
     }
   ],
   "acceptable": [
@@ -186,24 +299,9 @@
       "name": "Exploit Public-Facing Application"
     },
     {
-      "technique": "T1078",
-      "reason": "stolen and sprayed accounts used to log in",
-      "name": "Valid Accounts"
-    },
-    {
       "technique": "T1204.002",
       "reason": "the recipient enabled the macro",
       "name": "Malicious File"
-    },
-    {
-      "technique": "T1564.003",
-      "reason": "hidden command shell",
-      "name": "Hidden Window"
-    },
-    {
-      "technique": "T1070.004",
-      "reason": "the plink output file is deleted",
-      "name": "File Deletion"
     },
     {
       "technique": "T1003",
@@ -211,49 +309,14 @@
       "name": "OS Credential Dumping"
     },
     {
-      "technique": "T1534",
-      "reason": "follow-on phishing from compromised accounts is only 'likely'",
-      "name": "Internal Spearphishing"
-    },
-    {
-      "technique": "T1586.002",
-      "reason": "compromised email accounts used for phishing ('likely')",
-      "name": "Email Accounts"
-    },
-    {
-      "technique": "T1595.002",
-      "reason": "IP-camera vulnerability probe, attribution hedged",
-      "name": "Vulnerability Scanning"
-    },
-    {
-      "technique": "T1589",
-      "reason": "attempted to identify valid Microsoft 365 accounts",
-      "name": "Gather Victim Identity Information"
-    },
-    {
       "technique": "T1087",
       "reason": "username enumeration with Omnispray",
       "name": "Account Discovery"
     },
     {
-      "technique": "T1021",
-      "reason": "tunnels used to move laterally",
-      "name": "Remote Services"
-    },
-    {
       "technique": "T1219",
       "reason": "cloudflared used for remote access",
       "name": "Remote Access Tools"
-    },
-    {
-      "technique": "T1033",
-      "reason": "username collected by the macro",
-      "name": "System Owner/User Discovery"
-    },
-    {
-      "technique": "T1583.003",
-      "reason": "actor-run VPS hops",
-      "name": "Virtual Private Server"
     },
     {
       "technique": "T1071",

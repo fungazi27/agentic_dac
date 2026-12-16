@@ -66,23 +66,57 @@
       "quotes": [
         "| Execution | T1651 Cloud Administration Command | SSM SendCommand |"
       ]
+    },
+    {
+      "technique": "T1550.001",
+      "name": "Application Access Token",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Two GetSessionToken calls on one user show it requesting temporary credentials."
+      ]
+    },
+    {
+      "technique": "T1580",
+      "name": "Cloud Infrastructure Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "One server read 56 EC2 user data scripts in 141 milliseconds."
+      ]
+    },
+    {
+      "technique": "T1588.002",
+      "name": "Tool",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "CyberStrikeAI is an open-source platform"
+      ]
+    },
+    {
+      "technique": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "CyberStrikeAI is an open-source platform that pairs LLM agents with offensive security tools."
+      ]
     }
   ],
   "acceptable": [
     {
-      "technique": "T1550.001",
-      "reason": "GetSessionToken requests temporary credentials",
-      "name": "Application Access Token"
-    },
-    {
       "technique": "T1552.001",
       "reason": "user data scripts often hold hardcoded credentials",
       "name": "Credentials In Files"
-    },
-    {
-      "technique": "T1580",
-      "reason": "instance user data read across many instances",
-      "name": "Cloud Infrastructure Discovery"
     },
     {
       "technique": "T1078",
@@ -103,16 +137,6 @@
       "technique": "T1087",
       "reason": "parent of cloud account discovery",
       "name": "Account Discovery"
-    },
-    {
-      "technique": "T1588.002",
-      "reason": "open-source CyberStrikeAI platform",
-      "name": "Tool"
-    },
-    {
-      "technique": "T1588.007",
-      "reason": "LLM agents paired with offensive tools",
-      "name": "Artificial Intelligence"
     }
   ],
   "notes": "",

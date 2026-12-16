@@ -297,6 +297,83 @@
       "quotes": [
         "Each launcher then runs the embedded payload in a thread within its own process."
       ]
+    },
+    {
+      "technique": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The altered files launch the legitimate application as cover"
+      ]
+    },
+    {
+      "technique": "T1069.001",
+      "name": "Local Groups",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "with commands including ver, whoami /groups, and ipconfig /all"
+      ]
+    },
+    {
+      "technique": "T1567.002",
+      "name": "Exfiltration to Cloud Storage",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "supports file and directory transfers through the MinIO object-storage library"
+      ]
+    },
+    {
+      "technique": "T1070.004",
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "File handlers browse directories, read selected files, write supplied content, and delete files or folders."
+      ]
+    },
+    {
+      "technique": "T1008",
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The download logic used an IP-based location and a domain-based fallback."
+      ]
+    },
+    {
+      "technique": "T1571",
+      "name": "Non-Standard Port",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "connected to the campaign C2 at 47[.]239[.]64[.]37 on TCP ports 7006 and 7007"
+      ]
+    },
+    {
+      "technique": "T1095",
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "A separate native payload, C:\\Users\\Public\\backgroundTask.exe, connected to the campaign C2"
+      ]
     }
   ],
   "acceptable": [
@@ -306,44 +383,9 @@
       "name": "Command and Scripting Interpreter"
     },
     {
-      "technique": "T1036",
-      "reason": "legitimate application launched as cover",
-      "name": "Masquerading"
-    },
-    {
-      "technique": "T1069.001",
-      "reason": "whoami /groups shows group context",
-      "name": "Local Groups"
-    },
-    {
-      "technique": "T1567.002",
-      "reason": "MinIO object-storage transfers",
-      "name": "Exfiltration to Cloud Storage"
-    },
-    {
       "technique": "T1041",
       "reason": "file retrieval over the command channel",
       "name": "Exfiltration Over C2 Channel"
-    },
-    {
-      "technique": "T1070.004",
-      "reason": "file deletion handler",
-      "name": "File Deletion"
-    },
-    {
-      "technique": "T1008",
-      "reason": "domain-based download fallback",
-      "name": "Fallback Channels"
-    },
-    {
-      "technique": "T1571",
-      "reason": "C2 on TCP 9876, 7006, 7007",
-      "name": "Non-Standard Port"
-    },
-    {
-      "technique": "T1095",
-      "reason": "native backdoor raw TCP connections",
-      "name": "Non-Application Layer Protocol"
     },
     {
       "technique": "T1055",

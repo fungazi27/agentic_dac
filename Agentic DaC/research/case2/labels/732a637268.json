@@ -176,33 +176,104 @@
       "quotes": [
         "rule FOG0003_ZQAgent_backdoor : FOG0003 ZQAgent TA0011 T1071 T1071_001 {"
       ]
+    },
+    {
+      "technique": "T1027.011",
+      "name": "Fileless Storage",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Create a memory-only (i.e., memfd) managed process"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "List mounted filesystem types"
+      ]
+    },
+    {
+      "technique": "T1095",
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Non-blocking TCP/UDP connection management"
+      ]
+    },
+    {
+      "technique": "T1572",
+      "name": "Protocol Tunneling",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "capabilities such as arbitrary code execution, filesystem operations, network tunneling"
+      ]
+    },
+    {
+      "technique": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "NVISO observed ARTEX deploying ZQAgent"
+      ]
+    },
+    {
+      "technique": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "Initial access is often gained through exploitation or compromised credentials"
+      ]
+    },
+    {
+      "technique": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "Initial access is often gained through exploitation or compromised credentials"
+      ]
+    },
+    {
+      "technique": "T1071",
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "rule FOG0003_ZQAgent_backdoor : FOG0003 ZQAgent TA0011 T1071 T1071_001"
+      ]
     }
   ],
   "acceptable": [
     {
-      "technique": "T1027.011",
-      "reason": "runs from a memfd anonymous file",
-      "name": "Fileless Storage"
-    },
-    {
       "technique": "T1070.004",
       "reason": "running binary shows as deleted",
       "name": "File Deletion"
-    },
-    {
-      "technique": "T1082",
-      "reason": "lists mounted filesystem types",
-      "name": "System Information Discovery"
-    },
-    {
-      "technique": "T1095",
-      "reason": "raw TCP/UDP connection management",
-      "name": "Non-Application Layer Protocol"
-    },
-    {
-      "technique": "T1572",
-      "reason": "network tunneling",
-      "name": "Protocol Tunneling"
     },
     {
       "technique": "T1543",
@@ -220,29 +291,9 @@
       "name": "Masquerading"
     },
     {
-      "technique": "T1588.007",
-      "reason": "deployed by the ARTEX LLM tool",
-      "name": "Artificial Intelligence"
-    },
-    {
-      "technique": "T1190",
-      "reason": "ARTEX intrusions usually begin with exploitation",
-      "name": "Exploit Public-Facing Application"
-    },
-    {
-      "technique": "T1078",
-      "reason": "or with compromised credentials",
-      "name": "Valid Accounts"
-    },
-    {
       "technique": "T1059",
       "reason": "parent of Unix shell",
       "name": "Command and Scripting Interpreter"
-    },
-    {
-      "technique": "T1071",
-      "reason": "named in the YARA rule tags",
-      "name": "Application Layer Protocol"
     }
   ],
   "notes": "ZQAgent's YARA rule tags T1071.001, T1543.002 and T1053.003 by name (T1071_001, T1543_002, T1053_003); an extractor reading only T-dotted IDs will miss these.",

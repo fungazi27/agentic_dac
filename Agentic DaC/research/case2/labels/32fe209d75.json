@@ -19,50 +19,45 @@
       "quotes": [
         "the threat actor began conducting reconnaissance more than a week before launching the attack campaign against French targets"
       ]
-    }
-  ],
-  "acceptable": [
-    {
-      "technique": "T1565",
-      "reason": "temperature and alarm settings changed; the real fit is ATT&CK for ICS, out of scope",
-      "name": "Data Manipulation"
-    },
-    {
-      "technique": "T1565.001",
-      "reason": "stored controller parameters changed",
-      "name": "Stored Data Manipulation"
     },
     {
       "technique": "T1190",
-      "reason": "exposed, unpatched controllers; exploitation only suspected",
-      "name": "Exploit Public-Facing Application"
-    },
-    {
-      "technique": "T1110.003",
-      "reason": "password spraying seen on honeypots, not tied to the actor",
-      "name": "Password Spraying"
-    },
-    {
-      "technique": "T1098",
-      "reason": "honeypot request renaming an admin account, possibly linked",
-      "name": "Account Manipulation"
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "The main issue exploited by the threat actor was the direct exposure of unpatched Danfoss controllers to the public Internet."
+      ]
     },
     {
       "technique": "T1078.001",
-      "reason": "default-credential precedent from the same group",
-      "name": "Default Accounts"
-    },
-    {
-      "technique": "T1595.002",
-      "reason": "probing exposed Danfoss interfaces",
-      "name": "Vulnerability Scanning"
+      "name": "Default Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "compromised exposed Unitronics controllers by exploiting default credentials"
+      ]
     },
     {
       "technique": "T1590",
-      "reason": "read_units reveals the store's identity and location",
-      "name": "Gather Victim Network Information"
+      "name": "Gather Victim Network Information",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "these requests may allow a threat actor to retrieve valuable information about the controller, such as the identity and the location of the store where it is installed"
+      ]
     }
   ],
+  "acceptable": [],
   "notes": "Most of the impact is ICS (Modify Parameter, Manipulation of Control). ICS is out of scope, so only enterprise behaviors are labeled.",
   "attack_version": "enterprise 20.1",
   "labeled_by": "Claude (Opus 5.5), before any extractor existed",

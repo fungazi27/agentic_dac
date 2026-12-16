@@ -9,7 +9,14 @@ were written blind, by reading each article in full before any extractor existed
 - **What counts:** behavior that this article's attacker, or its malware, performed
   or is able to perform.
 - **What doesn't count:** defender advice, detection rules, hypotheticals ("an attacker
-  could…"), and other actors that are only mentioned for comparison or attribution.
+  could…"), other actors that are only mentioned for comparison or attribution, and
+  activity the article doesn't tie to this attacker (for example honeypot traffic
+  "possibly linked").
+- **Hedged and brief mentions count (rule v2, 2026-12-16):** if the article says this
+  attacker or its tools did something, it is labeled even when the article hedges
+  ("likely", "suspected"; confidence `low`) or mentions it only briefly. This includes
+  the same attacker's earlier campaigns that the article describes. Changed after
+  Gabriel's spot-check; see "Spot-check" below.
 - **Framework:** ATT&CK Enterprise only, pinned at **v20.1**. Behavior that only fits
   ICS or Mobile is not labeled. The Danfoss article is the main example.
 - **Granularity:** the sub-technique when the text supports it, otherwise the parent.
@@ -27,18 +34,21 @@ Each label file `labels/<id>.json` has two lists:
   - `high`: the ID is stated in the article, or the behavior is named in the
     technique's own terms.
   - `medium`: the behavior is clearly described but not named.
-  - `low`: weakly stated. Not used so far.
+  - `low`: hedged by the article ("likely", "suspected", "appears to be").
 - **`acceptable`**: techniques that are not wrong if returned but are not required
-  for recall. Examples are implied steps, reasonable alternative mappings, parents of
-  labeled sub-techniques, and behavior the article hedges ("likely", "possibly linked").
-  These count as neutral when scoring.
+  for recall: parents of labeled sub-techniques, alternative mappings of a labeled
+  behavior, and steps the article implies but doesn't describe. These count as
+  neutral when scoring.
 
 ## Sets
 
 | Set | Articles | With behavior | Labeled techniques | Acceptable |
 |---|---|---|---|---|
-| main | 15 | 12 | 224 | 148 |
-| holdout | 15 | 12 | 206 | 134 |
+| main | 15 | 12 | 315 | 54 |
+| holdout | 15 | 12 | 276 | 59 |
+
+Before rule v2 (2026-12-16) the counts were main 224 / 148 and held-out 206 / 134.
+161 acceptable entries became labels and 8 were dropped.
 
 - **Main set:** articles from the Case 1 test set
   (`research/phase1/testset/articles/text/`).
@@ -123,3 +133,23 @@ For each one, check:
 - whether anything labeled shouldn't be;
 - whether a clear behavior is missing;
 - whether any `acceptable` entry should really be a label, or be dropped.
+
+### Spot-check result (2026-12-16)
+
+Gabriel reviewed all five articles in Notion.
+
+- **Retadup, Gorbag, PolinRider:** no changes.
+- **Danfoss (held-out):** T1190, T1078.001 and T1590 made labels. T1565, T1565.001
+  (ICS impact), T1110.003, T1098 (honeypot activity not tied to the actor) and
+  T1595.002 dropped.
+- **AI-assisted Linux intrusions (main):** 12 acceptable entries made labels. T1018,
+  T1021 and T1587.001 dropped.
+
+His verdicts label more than the original rule did, so the rule was changed (rule v2
+under Scope) and all 30 articles were relabeled under it. Retadup, Gorbag and
+PolinRider keep the labels he approved, although the broad rule would label a few
+more there. Every new label has a verbatim quote checked by `tools/build.py`.
+
+The main set was re-scored on the new labels. The held-out labels changed too, but
+the held-out set is not re-scored: its one score per method stands, on the old labels.
+

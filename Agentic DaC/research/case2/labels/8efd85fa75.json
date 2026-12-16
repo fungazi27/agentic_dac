@@ -185,49 +185,112 @@
       "quotes": [
         "the implant refuses to reveal its server on machines that look like analysis environments"
       ]
-    }
-  ],
-  "acceptable": [
+    },
     {
       "technique": "T1078",
-      "reason": "commits pushed under the maintainer's account; how is unknown",
-      "name": "Valid Accounts"
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "pushed directly to the project under the maintainer's account"
+      ]
     },
     {
       "technique": "T1608.001",
-      "reason": "payload files hosted in the project's GitHub repository",
-      "name": "Upload Malware"
+      "name": "Upload Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "adds three payload files under assets/"
+      ]
     },
     {
       "technique": "T1102",
-      "reason": "payloads fetched from GitHub",
-      "name": "Web Service"
+      "name": "Web Service",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "rich-cf-2.exe from GitHub"
+      ]
     },
     {
       "technique": "T1027.009",
-      "reason": "payload embedded in a resource",
-      "name": "Embedded Payloads"
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "carries a single resource that is a fake TrueType font"
+      ]
     },
     {
       "technique": "T1620",
-      "reason": "Donut shellcode loader",
-      "name": "Reflective Code Loading"
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "yields a 759,667-byte Donut shellcode loader"
+      ]
     },
     {
       "technique": "T1622",
-      "reason": "imports IsDebuggerPresent",
-      "name": "Debugger Evasion"
+      "name": "Debugger Evasion",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It imports IsDebuggerPresent"
+      ]
     },
     {
       "technique": "T1568",
-      "reason": "DNS TXT lookup that can rotate servers",
-      "name": "Dynamic Resolution"
+      "name": "Dynamic Resolution",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a DNS TXT lookup (dig +short TXT %s @1.1.1.1) that can be used to rotate servers"
+      ]
     },
     {
       "technique": "T1036",
-      "reason": "malicious commit titled as a fix",
-      "name": "Masquerading"
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "commit 438955bc \"fix(cli): detach startup work\" adds the dropper"
+      ]
     },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "final implant fingerprints the machine"
+      ]
+    }
+  ],
+  "acceptable": [
     {
       "technique": "T1497",
       "reason": "parent of system checks",
@@ -237,11 +300,6 @@
       "technique": "T1059",
       "reason": "parent of the interpreters labeled",
       "name": "Command and Scripting Interpreter"
-    },
-    {
-      "technique": "T1082",
-      "reason": "final implant fingerprints the machine",
-      "name": "System Information Discovery"
     }
   ],
   "notes": "",

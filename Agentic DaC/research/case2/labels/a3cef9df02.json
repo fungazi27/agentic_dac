@@ -499,43 +499,158 @@
       "quotes": [
         "the binary dynamically resolves the API function addresses"
       ]
+    },
+    {
+      "technique": "T1218",
+      "name": "System Binary Proxy Execution",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Since MpCmdRun.exe is a signed Microsoft binary, the download passes application allowlisting controls transparently."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the corresponding attacker wallet address is XOR-decrypted from the data section"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the actor configuration is compiled directly into the binary as XOR-encrypted wallet addresses"
+      ]
+    },
+    {
+      "technique": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "A lure financial statement decoy PDF"
+      ]
+    },
+    {
+      "technique": "T1497.003",
+      "name": "Time Based Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "treats an uptime of fewer than five minutes as indicative of a freshly provisioned analysis VM"
+      ]
+    },
+    {
+      "technique": "T1614",
+      "name": "System Location Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "public IP geolocation metadata queried from ipwhois.app"
+      ]
+    },
+    {
+      "technique": "T1059.006",
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "a Python-based infostealer internally labelled"
+      ]
+    },
+    {
+      "technique": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "wraps it into Windows batch script with the .bat extension"
+      ]
+    },
+    {
+      "technique": "T1480",
+      "name": "Execution Guardrails",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "creates a global mutex"
+      ]
+    },
+    {
+      "technique": "T1055.001",
+      "name": "Dynamic-link Library Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "reflective DLL injection at runtime"
+      ]
+    },
+    {
+      "technique": "T1095",
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| 5656 | Python stealer TCP C2 |"
+      ]
+    },
+    {
+      "technique": "T1571",
+      "name": "Non-Standard Port",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "| 5173 | Overlord RAT WebSocket C2 |"
+      ]
+    },
+    {
+      "technique": "T1036.004",
+      "name": "Masquerade Task or Service",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "adding it under user hive’s Run registry key with value named “MsgEdgeUpdate”, spoofing the appearance"
+      ]
     }
   ],
   "acceptable": [
     {
-      "technique": "T1218",
-      "reason": "MpCmdRun and certutil as signed proxies",
-      "name": "System Binary Proxy Execution"
-    },
-    {
-      "technique": "T1140",
-      "reason": "certutil download; XOR-decrypted wallets",
-      "name": "Deobfuscate/Decode Files or Information"
-    },
-    {
-      "technique": "T1027.013",
-      "reason": "XOR-encrypted wallet addresses",
-      "name": "Encrypted/Encoded File"
-    },
-    {
-      "technique": "T1036",
-      "reason": "decoy PDF and Notepad-style GUI",
-      "name": "Masquerading"
-    },
-    {
       "technique": "T1497",
       "reason": "parent of system checks",
       "name": "Virtualization/Sandbox Evasion"
-    },
-    {
-      "technique": "T1497.003",
-      "reason": "uptime check",
-      "name": "Time Based Checks"
-    },
-    {
-      "technique": "T1614",
-      "reason": "public IP geolocation",
-      "name": "System Location Discovery"
     },
     {
       "technique": "T1518.001",
@@ -543,39 +658,9 @@
       "name": "Security Software Discovery"
     },
     {
-      "technique": "T1059.006",
-      "reason": "Python stealer",
-      "name": "Python"
-    },
-    {
-      "technique": "T1059.003",
-      "reason": "cmd.exe in the WinRE batch script",
-      "name": "Windows Command Shell"
-    },
-    {
-      "technique": "T1480",
-      "reason": "mutex; Windows-only check",
-      "name": "Execution Guardrails"
-    },
-    {
-      "technique": "T1055.001",
-      "reason": "reflective DLL injection",
-      "name": "Dynamic-link Library Injection"
-    },
-    {
       "technique": "T1573",
       "reason": "encrypted C2 URLs",
       "name": "Encrypted Channel"
-    },
-    {
-      "technique": "T1095",
-      "reason": "Python stealer TCP C2",
-      "name": "Non-Application Layer Protocol"
-    },
-    {
-      "technique": "T1571",
-      "reason": "C2 on ports 5173, 5656, 5959",
-      "name": "Non-Standard Port"
     },
     {
       "technique": "T1047",
@@ -596,11 +681,6 @@
       "technique": "T1041",
       "reason": "victim fingerprint sent in the webhook",
       "name": "Exfiltration Over C2 Channel"
-    },
-    {
-      "technique": "T1036.004",
-      "reason": "MsgEdgeUpdate run value spoofs the Edge updater",
-      "name": "Masquerade Task or Service"
     },
     {
       "technique": "T1490",

@@ -122,14 +122,42 @@
       "quotes": [
         "The malware attempts to exfiltrate extension IndexedDB and LevelDB files."
       ]
+    },
+    {
+      "technique": "T1008",
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "also contains a blockchain dead-drop mechanism to resolve an alternate C2"
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The malware decrypts persistence and proliferation payloads"
+      ]
+    },
+    {
+      "technique": "T1586",
+      "name": "Compromise Accounts",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the threat actor made verified commits under the identity of a maintainer"
+      ]
     }
   ],
   "acceptable": [
-    {
-      "technique": "T1008",
-      "reason": "alternate C2 resolved from the blockchain",
-      "name": "Fallback Channels"
-    },
     {
       "technique": "T1041",
       "reason": "secrets exfiltrated, channel not stated",
@@ -139,16 +167,6 @@
       "technique": "T1552",
       "reason": "parent of credentials in files",
       "name": "Unsecured Credentials"
-    },
-    {
-      "technique": "T1140",
-      "reason": "decrypts persistence and proliferation payloads",
-      "name": "Deobfuscate/Decode Files or Information"
-    },
-    {
-      "technique": "T1586",
-      "reason": "maintainer identity misused",
-      "name": "Compromise Accounts"
     },
     {
       "technique": "T1102",
