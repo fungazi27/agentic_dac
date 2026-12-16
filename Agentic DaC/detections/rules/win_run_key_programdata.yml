@@ -1,0 +1,30 @@
+title: Run Key Set to a Program in ProgramData
+id: d8440f03-100b-42cd-98c1-c4d922ec53bf
+status: experimental
+description: |
+  A value under a CurrentVersion\Run key points to a program in C:\ProgramData. The
+  SoftwareOK backdoor (DeviceSyncUpdate_b2) and NemesIIS follow-on payloads (WinHost)
+  both persisted this way.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor
+  - https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.t1547.001
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  runkey:
+    TargetObject|contains: '\Software\Microsoft\Windows\CurrentVersion\Run\'
+  programdata:
+    Details|contains: '\ProgramData\'
+  condition: runkey and programdata
+falsepositives:
+  - Software that installs its auto-start program under ProgramData
+level: medium
+evidence:
+  - technique:T1547.001
+inspired_by: https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor

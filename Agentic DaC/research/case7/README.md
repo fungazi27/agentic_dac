@@ -1,6 +1,9 @@
 # Case 7: the detection-as-code pipeline
 
-**Status:** design approved 2026-12-16 (Decision Log, 2026-12-16 rows). Nothing built yet.
+**Status:** design approved 2026-12-16 (Decision Log, 2026-12-16 rows). The free stages
+(lint, metadata, convert, unit test, false-positive check, document, approval package)
+are built in `pipeline/case7/`, with 7 rules in `detections/` and a test set of 24
+rules in `testset/`. Not built yet: the lab stage and CI.
 
 ## Goal
 
@@ -140,17 +143,49 @@ versions. The approval package links it.
 Agentic DaC/
 ├── detections/
 │   ├── rules/<rule>.yml          # Sigma rules
-│   └── tests/<rule>/             # positive/ and negative/ events, each with a source note
+│   ├── tests/<rule>.yml          # positive and negative events, each with its source
+│   └── benign/                   # normal-activity events per log source, for the false-positive check
 ├── pipeline/case7/
-│   ├── run.py                    # runs the stages for one rule or all changed rules
-│   ├── stages/                   # one module per stage
+│   ├── stages.py                 # the checks, in order
+│   ├── fields.yml                # field names allowed per log source
+│   ├── run.py                    # runs the stages for chosen rules or all rules
+│   ├── score.py                  # scores the pipeline on the test set
 │   └── results/                  # run logs and packages (gitignored)
 └── research/case7/
     ├── README.md                 # this design
-    └── testset/                  # the ~20 good and broken rules for measuring the pipeline
+    ├── tools/build_testset.py    # writes the broken rules and the manifest
+    └── testset/                  # manifest, broken/ (one defect each) and real/ (a real rule that must be blocked)
 ```
 
 New dependencies: `pySigma`, `sigma-cli`, and backends for SQLite and Splunk. Versions are pinned.
+
+## What the build found (2026-12-16)
+
+- **Seven rules pass every free stage**, written from Case 3 stories: IIS worker
+  starting a shell or a reconnaissance tool (ARTEX, NemesIIS), scheduled tasks and Run
+  keys pointing at user-writable folders (NemesIIS, SoftwareOK), a systemd service
+  written from /tmp (ZQAgent), and authorized_keys writes and `sudo -l` by web service
+  accounts (CyberStrike, Check Point campaign).
+- **One rule written for a story was blocked, as designed.** The ClickFix
+  Unblock-File rule had only the ClickFix article as a source for its positives; no
+  other article in the ledger describes the behavior. It's kept as a real case in
+  `testset/real/`.
+- **ATT&CK v20 renamed tactics.** `defense-evasion` is now `stealth` and
+  `defense-impairment`, and Sigma tactic tags use hyphens. pySigma's own ATT&CK copy
+  is also v20.1 and caught the revoked and invented technique tags at the lint stage,
+  before the project's own check.
+- **The test set score is optimistic.** Claude wrote the broken rules right after
+  writing the checks, so each defect was one the checks already looked for. A fairer measure needs broken
+  rules written by someone else, blind to the checks.
+- **Gaps from the design:**
+  - The benign sets are small and hand-written, not a pinned public dataset. No
+    public benign baseline in Sysmon fields was found yet.
+  - Some positive test events are written by hand from a second report (Talos,
+    TrustedSec, Elastic, GreyNoise, Atomic Red Team), not captured from a system.
+    Every approval package says so.
+  - The pipeline can't run in CI yet: the metadata stage reads the Case 3 evidence
+    store, which is local only.
+  - The Splunk searches name no index or sourcetype.
 
 ## Out of scope for Case 7
 

@@ -78,7 +78,7 @@ Open http://localhost:5173. Requirements: Python 3.12+, Node.js 20.19+.
 | 2. Research agent | 4 | Agent loop: actor name to sourced profile | Not started |
 | | 5 | Guardrails and evaluation | Not started |
 | 3. Detection as code to approval | 6 | Detection candidates from a profile | Not started |
-| | 7 | Detection-as-code pipeline | Design approved (research/case7); Sigma rules, Splunk target |
+| | 7 | Detection-as-code pipeline | Free stages built (pipeline/case7); Sigma rules converted to Splunk; lab stage and CI not built yet |
 | | 8 | Agent through the pipeline to human approval | Not started |
 
 ## Milestones so far

@@ -1,0 +1,10 @@
+positive:
+  - source: {kind: article, ref: 'https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor', note: DeviceSyncUpdate_b2 Run value}
+    event: {TargetObject: 'HKU\S-1-5-21-1111-2222-3333-1001\Software\Microsoft\Windows\CurrentVersion\Run\DeviceSyncUpdate_b2', Details: 'C:\ProgramData\Microsoft\DeviceSync\b2\py39\python.exe C:\ProgramData\Microsoft\DeviceSync\b2\py_client_b2_dll.py', Image: 'C:\ProgramData\Microsoft\DeviceSync\b2\py39\python.exe', EventType: SetValue}
+  - source: {kind: handwritten, ref: 'https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis', note: WinHost Run value}
+    event: {TargetObject: 'HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\WinHost', Details: 'C:\ProgramData\WinHost\winhost.exe', Image: 'C:\Windows\System32\reg.exe', EventType: SetValue}
+negative:
+  - source: {kind: handwritten, ref: 'normal software install', note: RunOnce value from a package cache}
+    event: {TargetObject: 'HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\{d992c12e-cab2-426f-bde3-fb8c53950b0d}', Details: '"C:\ProgramData\Package Cache\{d992c12e}\VC_redist.x64.exe" /burn.runonce', Image: 'C:\ProgramData\Package Cache\{d992c12e}\VC_redist.x64.exe', EventType: SetValue}
+  - source: {kind: handwritten, ref: 'normal software install', note: Run value in Program Files}
+    event: {TargetObject: 'HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\SecurityHealth', Details: '%windir%\system32\SecurityHealthSystray.exe', Image: 'C:\Windows\System32\msiexec.exe', EventType: SetValue}

@@ -1,0 +1,37 @@
+title: Scheduled Task Created to Run a Program from a User-Writable Folder
+id: 3d1c4a31-c923-4adc-9265-2345562cc9a4
+status: experimental
+description: |
+  schtasks.exe creates a task whose action runs a program from ProgramData, Users\Public
+  or a Temp folder. Installed software runs from Program Files; attackers drop payloads
+  in folders any user can write to and schedule them for persistence (NemesIIS
+  follow-on activity, the SoftwareOK backdoor).
+references:
+  - https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis
+  - https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.execution
+  - attack.t1053.005
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  schtasks:
+    Image|endswith: '\schtasks.exe'
+    CommandLine|contains: '/create'
+  writable:
+    CommandLine|contains:
+      - '\ProgramData\'
+      - '\Users\Public\'
+      - '\AppData\Local\Temp\'
+      - '\Windows\Temp\'
+  condition: schtasks and writable
+falsepositives:
+  - Some installers and management agents keep their programs under ProgramData
+level: medium
+evidence:
+  - technique:T1053.005
+inspired_by: https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis

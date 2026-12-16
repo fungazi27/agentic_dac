@@ -1,0 +1,36 @@
+title: Systemd Service File Written by a Program in a Temp Folder
+id: 268ef773-10d9-4137-8ff9-42fa7009899e
+status: experimental
+description: |
+  A program running from /tmp, /var/tmp or /dev/shm writes a systemd .service file,
+  system-wide or in a user's ~/.config/systemd/user. The ZQAgent backdoor ran from
+  /tmp/zqa and installed itself as a service this way.
+references:
+  - https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor
+  - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1543.002/T1543.002.md
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.t1543.002
+logsource:
+  product: linux
+  category: file_event
+detection:
+  unit:
+    TargetFilename|contains:
+      - '/etc/systemd/system/'
+      - '/.config/systemd/user/'
+    TargetFilename|endswith: '.service'
+  temp:
+    Image|startswith:
+      - '/tmp/'
+      - '/var/tmp/'
+      - '/dev/shm/'
+  condition: unit and temp
+falsepositives:
+  - Installers unpacked to /tmp that register a service; check the program before allowing it
+level: high
+evidence:
+  - technique:T1543.002
+inspired_by: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor

@@ -116,3 +116,21 @@ Case 3 groups articles that retell the same story, so a claim repeated by many s
 The thresholds were set on the main set only. Score the held-out set once per method, and don't tune against it. Reports go to `case3/results/` (local only, not in git). The scorer reads article text from the Case 1 ledger, so the labeled articles must have been collected first.
 
 Also changed for Case 3: `case1/collect.py` now drops CSS rules left at the start of article text (Malwarebytes feed items began with them). Texts already in the ledger aren't rewritten; `case3/group.py` applies the same cleanup when it reads them.
+
+## Case 7: detection-as-code pipeline (`case7/`)
+
+Case 7 takes a Sigma rule and its test events through every check, then writes either an approval package for a reviewer or a block report that says which check failed. The design is in [`research/case7/`](../research/case7/README.md). Rules live in [`detections/`](../detections/): `rules/` holds the Sigma files, `tests/` the test events for each rule (same file name), and `benign/` the normal-activity sets for the false-positive check.
+
+| File | What it does |
+| --- | --- |
+| `case7/stages.py` | The checks, in order; the first failure stops the run. **lint:** valid YAML and Sigma, pySigma's validators (including ATT&CK tags against its own copy), required fields. **metadata:** ATT&CK tags active in the pinned ATT&CK copy, every field known for the log source (`case7/fields.yml`), every evidence claim in the Case 3 store at medium confidence or better and matching a tag, at least 2 positive and 1 negative test events with one positive not from the article the rule was written from. **convert:** Splunk SPL with the pySigma Splunk backend. **unit:** the rule as SQL in an in-memory SQLite table; every positive must match and no negative. **fp:** the benign set for the log source; high and critical rules may match nothing, medium 1, low 3. **lab:** not built yet, always reported as not run |
+| `case7/run.py` | Runs the stages on chosen rules, or all of `detections/rules/`. Writes `package.md` (the approval package: checks, Splunk search, rule, evidence with confidence and sources, tests, expected false positives, known gaps), `rule.md` and `log.json` (every stage with timing, the commit, tool versions) per rule. Exit code 1 if any rule is blocked |
+| `case7/score.py` | Runs the pipeline on the test set (`research/case7/testset/manifest.yml`): good rules must pass, and each broken rule must be blocked at the stage meant to catch it |
+
+```bash
+.venv/bin/python -m case7.run
+.venv/bin/python -m case7.run ../detections/rules/win_run_key_programdata.yml
+.venv/bin/python -m case7.score --report
+```
+
+A rule is Sigma plus two project fields: `evidence` (claims in the Case 3 store, such as `technique:T1505.003` or `sha256:<hash>`) and `inspired_by` (the article the rule was written from). Each test event names its source (`dataset`, `lab`, `handwritten` or `article`) and a reference. The metadata stage needs the Case 3 evidence store, which is local only, so the pipeline doesn't run in CI yet. Reports go to `case7/results/` (local only, not in git).

@@ -1,0 +1,10 @@
+{"Image": "/usr/bin/sudo", "CommandLine": "sudo -l", "ParentImage": "/usr/bin/bash", "User": "alice"}
+{"Image": "/usr/bin/sudo", "CommandLine": "sudo systemctl restart nginx", "ParentImage": "/usr/bin/bash", "User": "alice"}
+{"Image": "/usr/bin/sudo", "CommandLine": "sudo /usr/sbin/nginx -t", "ParentImage": "/usr/sbin/php-fpm8.2", "User": "www-data"}
+{"Image": "/usr/sbin/nginx", "CommandLine": "nginx: worker process", "ParentImage": "/usr/sbin/nginx", "User": "www-data"}
+{"Image": "/usr/bin/php8.2", "CommandLine": "php artisan schedule:run", "ParentImage": "/usr/sbin/cron", "User": "www-data"}
+{"Image": "/usr/bin/ls", "CommandLine": "ls -la /var/www", "ParentImage": "/usr/bin/bash", "User": "deploy"}
+{"Image": "/usr/bin/sudo", "CommandLine": "sudo -u postgres psql -l", "ParentImage": "/usr/bin/bash", "User": "dba"}
+{"Image": "/usr/bin/git", "CommandLine": "git log -l 5", "ParentImage": "/usr/bin/bash", "User": "dev1"}
+{"Image": "/usr/bin/apt-get", "CommandLine": "apt-get -y upgrade", "ParentImage": "/usr/bin/sudo", "User": "root"}
+{"Image": "/usr/bin/java", "CommandLine": "java -jar /opt/tomcat/bin/bootstrap.jar start", "ParentImage": "/usr/lib/systemd/systemd", "User": "tomcat"}
