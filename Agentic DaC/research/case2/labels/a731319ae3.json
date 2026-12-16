@@ -274,6 +274,62 @@
       "quotes": [
         "Operators later use ordinary CerealNeuron commands to exfiltrate and delete these files."
       ]
+    },
+    {
+      "technique": "T1560.003",
+      "name": "Archive via Custom Method",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Interesting messages are compressed, encrypted, and staged in files on disk."
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "abuses a rarely used feature of the .NET specification, Vtable Fixups, to build a hidden bridge"
+      ]
+    },
+    {
+      "technique": "T1480",
+      "name": "Execution Guardrails",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the malicious code only activates when the parent process is Exchange’s search service"
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Listing volume snapshots."
+      ]
+    },
+    {
+      "technique": "T1055.001",
+      "name": "Dynamic-link Library Injection",
+      "tactics": [
+        "stealth",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "injected into legitimate Microsoft Exchange processes"
+      ]
     }
   ],
   "acceptable": [
@@ -281,11 +337,6 @@
       "technique": "T1114.001",
       "reason": "email collected on the Exchange server itself",
       "name": "Local Email Collection"
-    },
-    {
-      "technique": "T1560.003",
-      "reason": "custom compression and encryption",
-      "name": "Archive via Custom Method"
     },
     {
       "technique": "T1574",
@@ -298,24 +349,9 @@
       "name": "Masquerading"
     },
     {
-      "technique": "T1027",
-      "reason": "Vtable Fixups hide the native entry point",
-      "name": "Obfuscated Files or Information"
-    },
-    {
-      "technique": "T1480",
-      "reason": "activates only when the parent process is Exchange's search service",
-      "name": "Execution Guardrails"
-    },
-    {
       "technique": "T1205",
       "reason": "commands only accepted when the request passes integrity checks",
       "name": "Traffic Signaling"
-    },
-    {
-      "technique": "T1082",
-      "reason": "listing volume snapshots",
-      "name": "System Information Discovery"
     },
     {
       "technique": "T1003",
@@ -326,11 +362,6 @@
       "technique": "T1059",
       "reason": "commands delivered as compiled .NET programs",
       "name": "Command and Scripting Interpreter"
-    },
-    {
-      "technique": "T1055.001",
-      "reason": "assembly injection into EdgeTransport.exe",
-      "name": "Dynamic-link Library Injection"
     }
   ],
   "notes": "",

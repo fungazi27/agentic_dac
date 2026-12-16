@@ -140,63 +140,117 @@
       "quotes": [
         "ranked target assessments in their Telegram inbox"
       ]
+    },
+    {
+      "technique": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "VOLTA sends a structured evidence bundle to an LLM to rank the victim’s assets by monetization value"
+      ]
+    },
+    {
+      "technique": "T1074.001",
+      "name": "Local Data Staging",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "the data is assembled and structured locally in a file called"
+      ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "document authorship metadata"
+      ]
+    },
+    {
+      "technique": "T1614",
+      "name": "System Location Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "This bundle contains geolocation and home address"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The credentials in those slots are encrypted, but not in a meaningful way."
+      ]
+    },
+    {
+      "technique": "T1110",
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "runs an embedded cracker against the vault inline"
+      ]
+    },
+    {
+      "technique": "T1213",
+      "name": "Data from Information Repositories",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Outlook profiles, Slack workspaces"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The bundle is serialized and POSTed to OpenRouter"
+      ]
+    },
+    {
+      "technique": "T1119",
+      "name": "Automated Collection",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "In a single pass, the stealer can extract browser credentials"
+      ]
     }
   ],
   "acceptable": [
-    {
-      "technique": "T1588.007",
-      "reason": "LLM used to rank victim assets",
-      "name": "Artificial Intelligence"
-    },
     {
       "technique": "T1102",
       "reason": "OpenRouter used for analysis",
       "name": "Web Service"
     },
     {
-      "technique": "T1074.001",
-      "reason": "Identity_Report.txt assembled locally",
-      "name": "Local Data Staging"
-    },
-    {
-      "technique": "T1005",
-      "reason": "document authorship metadata",
-      "name": "Data from Local System"
-    },
-    {
-      "technique": "T1614",
-      "reason": "geolocation of the victim",
-      "name": "System Location Discovery"
-    },
-    {
-      "technique": "T1027.013",
-      "reason": "API keys in the build slots are encrypted",
-      "name": "Encrypted/Encoded File"
-    },
-    {
-      "technique": "T1110",
-      "reason": "embedded cracker against wallet vaults",
-      "name": "Brute Force"
-    },
-    {
-      "technique": "T1213",
-      "reason": "Slack workspaces",
-      "name": "Data from Information Repositories"
-    },
-    {
       "technique": "T1555.004",
       "reason": "Outlook profiles",
       "name": "Windows Credential Manager"
-    },
-    {
-      "technique": "T1071.001",
-      "reason": "HTTPS POST to third-party services",
-      "name": "Web Protocols"
-    },
-    {
-      "technique": "T1119",
-      "reason": "single-pass automated collection",
-      "name": "Automated Collection"
     },
     {
       "technique": "T1185",

@@ -263,14 +263,131 @@
       "quotes": [
         "phishing overlays, password-aware input capture"
       ]
+    },
+    {
+      "technique": "T1555.005",
+      "name": "Password Managers",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "targeting browsers, VPN/chat applications, password managers"
+      ]
+    },
+    {
+      "technique": "T1497.003",
+      "name": "Time Based Checks",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Sleep / Timing Check (Type 6)"
+      ]
+    },
+    {
+      "technique": "T1012",
+      "name": "Query Registry",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Collects all installed applications via Windows uninstall registry key path"
+      ]
+    },
+    {
+      "technique": "T1033",
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "host name, username, token integrity of user"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "API hashing, string encryption, mechanisms to avoid user-mode hooks"
+      ]
+    },
+    {
+      "technique": "T1027.013",
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "initialized with an encrypted fallback C2 endpoint"
+      ]
+    },
+    {
+      "technique": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "along with selected documents and configuration files from user directories"
+      ]
+    },
+    {
+      "technique": "T1608.005",
+      "name": "Link Target",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "linking viewers to the malicious sites"
+      ]
+    },
+    {
+      "technique": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Reverse SOCKS5 proxy and backconnect access over an encrypted WebSocket protocol"
+      ]
+    },
+    {
+      "technique": "T1588.007",
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "post short (1–2 minute) AI-generated videos"
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "used names and file metadata that impersonated unrelated, recognizable software, including Slack, qBittorrent"
+      ]
     }
   ],
   "acceptable": [
-    {
-      "technique": "T1555.005",
-      "reason": "password manager extensions targeted",
-      "name": "Password Managers"
-    },
     {
       "technique": "T1555",
       "reason": "parent of browser credentials",
@@ -287,34 +404,9 @@
       "name": "Virtualization/Sandbox Evasion"
     },
     {
-      "technique": "T1497.003",
-      "reason": "sleep/timing check in the scoring",
-      "name": "Time Based Checks"
-    },
-    {
-      "technique": "T1012",
-      "reason": "uninstall registry key read",
-      "name": "Query Registry"
-    },
-    {
-      "technique": "T1033",
-      "reason": "username collected",
-      "name": "System Owner/User Discovery"
-    },
-    {
       "technique": "T1016",
       "reason": "machine fingerprint",
       "name": "System Network Configuration Discovery"
-    },
-    {
-      "technique": "T1027",
-      "reason": "string encryption",
-      "name": "Obfuscated Files or Information"
-    },
-    {
-      "technique": "T1027.013",
-      "reason": "obfuscated configuration",
-      "name": "Encrypted/Encoded File"
     },
     {
       "technique": "T1055",
@@ -322,19 +414,9 @@
       "name": "Process Injection"
     },
     {
-      "technique": "T1552.001",
-      "reason": "configuration files with credentials",
-      "name": "Credentials In Files"
-    },
-    {
       "technique": "T1585.001",
       "reason": "AI-generated videos posted on hijacked channels",
       "name": "Social Media Accounts"
-    },
-    {
-      "technique": "T1608.005",
-      "reason": "malicious links in video descriptions",
-      "name": "Link Target"
     },
     {
       "technique": "T1071.001",
@@ -342,24 +424,9 @@
       "name": "Web Protocols"
     },
     {
-      "technique": "T1573",
-      "reason": "encrypted WebSocket protocol",
-      "name": "Encrypted Channel"
-    },
-    {
       "technique": "T1041",
       "reason": "stolen data sent to C2",
       "name": "Exfiltration Over C2 Channel"
-    },
-    {
-      "technique": "T1588.007",
-      "reason": "AI-generated lure videos",
-      "name": "Artificial Intelligence"
-    },
-    {
-      "technique": "T1036.005",
-      "reason": "files named slack.exe and qBittorrent.exe",
-      "name": "Match Legitimate Resource Name or Location"
     }
   ],
   "notes": "",

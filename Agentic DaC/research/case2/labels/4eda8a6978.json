@@ -255,28 +255,112 @@
       "quotes": [
         "deploying the SDelete utility via Active Directory Group Policy"
       ]
+    },
+    {
+      "technique": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "| T1005 | Data from Local System | Operators can use MythicRatatoskr’s command ls to find files of interest prior to exfiltration."
+      ]
+    },
+    {
+      "technique": "T1021.004",
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "deployed to other machines within the organization, this time using an OpenSSH SFTP server"
+      ]
+    },
+    {
+      "technique": "T1572",
+      "name": "Protocol Tunneling",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Expose a local TCP port (i.e., forward TCP connections from the Yggdrasil network to a local port)"
+      ]
+    },
+    {
+      "technique": "T1090.002",
+      "name": "External Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "We believe that the SOCKS5 server was deployed using MythicRatatoskr."
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "C:\\windows\\system32\\windowsdefendersvc.exe"
+      ]
+    },
+    {
+      "technique": "T1036.004",
+      "name": "Masquerade Task or Service",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "MythicRatatoskr is started as a Windows service with the name ieupdate."
+      ]
+    },
+    {
+      "technique": "T1082",
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "sends information about the current user, hostname, and local network settings"
+      ]
+    },
+    {
+      "technique": "T1573.002",
+      "name": "Asymmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Each node in the network generates its own Ed25519 key pair"
+      ]
+    },
+    {
+      "technique": "T1027",
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "contains an embedded base64-encoded blob that contains a list of public peers"
+      ]
     }
   ],
   "acceptable": [
     {
-      "technique": "T1005",
-      "reason": "the article's table maps file collection to this",
-      "name": "Data from Local System"
-    },
-    {
       "technique": "T1204.002",
       "reason": "victim opens the attachment",
       "name": "Malicious File"
-    },
-    {
-      "technique": "T1021.004",
-      "reason": "OpenSSH SFTP used to spread",
-      "name": "SSH"
-    },
-    {
-      "technique": "T1572",
-      "reason": "expose command forwards ports over the mesh",
-      "name": "Protocol Tunneling"
     },
     {
       "technique": "T1090",
@@ -284,39 +368,9 @@
       "name": "Proxy"
     },
     {
-      "technique": "T1090.002",
-      "reason": "reverse SOCKS5 to an external host",
-      "name": "External Proxy"
-    },
-    {
-      "technique": "T1036.005",
-      "reason": "names like windowsdefendersvc.exe and OneDriveLiveUpdater.exe",
-      "name": "Match Legitimate Resource Name or Location"
-    },
-    {
-      "technique": "T1036.004",
-      "reason": "service named ieupdate",
-      "name": "Masquerade Task or Service"
-    },
-    {
-      "technique": "T1082",
-      "reason": "hostname sent at check-in",
-      "name": "System Information Discovery"
-    },
-    {
       "technique": "T1497.003",
       "reason": "startup delay could be read as time-based evasion",
       "name": "Time Based Checks"
-    },
-    {
-      "technique": "T1573.002",
-      "reason": "Ed25519 keys and TLS",
-      "name": "Asymmetric Cryptography"
-    },
-    {
-      "technique": "T1027",
-      "reason": "embedded base64 peer list",
-      "name": "Obfuscated Files or Information"
     },
     {
       "technique": "T1560.001",

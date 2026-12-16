@@ -141,6 +141,86 @@
       "quotes": [
         "_ENC = \"aHR0cHM6Ly93ZWJob29rLnNpdGUvZDM4MWZkODAtZWM2Mi00MmFkLThmNWMtZDFiMTUxMDNjOWJi\""
       ]
+    },
+    {
+      "technique": "T1552",
+      "name": "Unsecured Credentials",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It read environment variables from up to 300 running processes"
+      ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It read environment variables from up to 300 running processes"
+      ]
+    },
+    {
+      "technique": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The child collects secrets and POSTs them to webhook[.]site"
+      ]
+    },
+    {
+      "technique": "T1132.001",
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "zlib-compressed and Base64-encoded"
+      ]
+    },
+    {
+      "technique": "T1550.001",
+      "name": "Application Access Token",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Each token lets the attacker act as the managed identity against that service"
+      ]
+    },
+    {
+      "technique": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "If the stealer is running on an Azure resource with a managed identity, it requests access tokens for that identity."
+      ]
+    },
+    {
+      "technique": "T1140",
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "u = base64.b64decode(_ENC).decode()"
+      ]
     }
   ],
   "acceptable": [
@@ -148,36 +228,6 @@
       "technique": "T1546",
       "reason": "parent of Python startup hooks",
       "name": "Event Triggered Execution"
-    },
-    {
-      "technique": "T1552",
-      "reason": "environment variables read from /proc/<pid>/environ",
-      "name": "Unsecured Credentials"
-    },
-    {
-      "technique": "T1057",
-      "reason": "enumerates up to 300 running processes",
-      "name": "Process Discovery"
-    },
-    {
-      "technique": "T1071.001",
-      "reason": "HTTPS POST to webhook.site",
-      "name": "Web Protocols"
-    },
-    {
-      "technique": "T1132.001",
-      "reason": "Base64-encoded body",
-      "name": "Standard Encoding"
-    },
-    {
-      "technique": "T1550.001",
-      "reason": "minted tokens let the attacker act as the identity",
-      "name": "Application Access Token"
-    },
-    {
-      "technique": "T1078.004",
-      "reason": "managed identity tokens",
-      "name": "Cloud Accounts"
     },
     {
       "technique": "T1555.006",
@@ -188,11 +238,6 @@
       "technique": "T1586",
       "reason": "how the package was published is not stated",
       "name": "Compromise Accounts"
-    },
-    {
-      "technique": "T1140",
-      "reason": "exfil URL decoded at runtime",
-      "name": "Deobfuscate/Decode Files or Information"
     }
   ],
   "notes": "",

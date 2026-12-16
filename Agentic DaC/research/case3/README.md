@@ -168,3 +168,24 @@ not stored, so they can't go stale when a new article arrives.
    sets), each with a reason. Gabriel edits.
 3. **Case 2 output:** written to the store now from stated IDs, and refreshed when
    the model step is scored.
+
+## Spot-check result (2026-12-16)
+
+Gabriel reviewed 3 groups (NemesIIS, December Patch Tuesday, Cairn zero-day) and
+3 single articles (Gartner Email Security MQ, Microsoft ARTEX analysis, DoorDash) in
+Notion.
+
+- **No grouping label was disputed.** He confirmed Patch Tuesday (including the
+  Malwarebytes post), that nothing outside the Cairn group belongs in it, and that
+  DoorDash is its own story. The grouping labels stand, and so do the scores.
+- **One held-out change, noted and not re-scored:** the SANS Cloudflare GraphQL diary
+  (`f012440ab6`) is a `maybe` in the NemesIIS group; he judged it doesn't belong ("just
+  says how to use GraphQL"). Changing it would mean re-scoring the held-out set, which
+  is scored only once, so the label is left as it is.
+- **A different signal came out of it.** Most of his notes rated each article's use
+  for detection work rather than its story: "advisory only, nothing to use for
+  detections" versus "has IoCs and techniques" or "links to repos with queries". In
+  the 16-article NemesIIS group, 7 were useful, 2 maybe and 7 advisory-only. Grouping
+  doesn't capture this. An "actionable for detection" mark per article (IoCs, TTPs,
+  queries or rules, versus advisory or news) could help Case 4 and Case 6 pick
+  sources. It is noted here as an idea, not built.

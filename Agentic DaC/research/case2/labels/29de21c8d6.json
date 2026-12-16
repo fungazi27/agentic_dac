@@ -298,85 +298,146 @@
       "quotes": [
         "- T1567.004 Exfiltration Over Webhook | Posts to webhook and notification services"
       ]
-    }
-  ],
-  "acceptable": [
+    },
     {
       "technique": "T1059.006",
-      "reason": "Python HTTP clients mentioned as tooling",
-      "name": "Python"
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "Default user agents from tools such as curl, wget or Python HTTP clients can help surface this activity"
+      ]
     },
     {
       "technique": "T1059",
-      "reason": "parent of Unix shell",
-      "name": "Command and Scripting Interpreter"
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Shells spawned by PHP-FPM, PHP-CGI, WebLogic, Talend, and Next.js"
+      ]
     },
     {
       "technique": "T1078",
-      "reason": "recovered credentials reused for databases and logons",
-      "name": "Valid Accounts"
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it called the application’s own database helper with recovered credentials and a service identifier and ran SQL"
+      ]
     },
     {
       "technique": "T1069",
-      "reason": "database roles and privileges queried",
-      "name": "Permission Groups Discovery"
-    },
-    {
-      "technique": "T1018",
-      "reason": "probing the internal host list",
-      "name": "Remote System Discovery"
+      "name": "Permission Groups Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "queried database roles, privileges, and runtime capabilities"
+      ]
     },
     {
       "technique": "T1110",
-      "reason": "login testing",
-      "name": "Brute Force"
-    },
-    {
-      "technique": "T1021",
-      "reason": "remote administration toward identity infrastructure",
-      "name": "Remote Services"
-    },
-    {
-      "technique": "T1587.001",
-      "reason": "task-specific tooling built in place",
-      "name": "Malware"
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "covered database access, login testing, internal discovery, and tooling"
+      ]
     },
     {
       "technique": "T1588.007",
-      "reason": "AI-assisted orchestration",
-      "name": "Artificial Intelligence"
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration"
+      ]
     },
     {
       "technique": "T1003",
-      "reason": "parent of /etc/shadow",
-      "name": "OS Credential Dumping"
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "high",
+      "quotes": [
+        "- T1003.008 /etc/passwd and /etc/shadow | Password and shadow-file targeting"
+      ]
     },
     {
       "technique": "T1090",
-      "reason": "parent of internal proxy",
-      "name": "Proxy"
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it later configured an internal relay after direct outbound connections failed"
+      ]
     },
     {
       "technique": "T1027",
-      "reason": "encoded command lines",
-      "name": "Obfuscated Files or Information"
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Labelled and piped command batches; encoded command lines"
+      ]
     },
     {
       "technique": "T1053",
-      "reason": "scheduled-task changes",
-      "name": "Scheduled Task/Job"
+      "name": "Scheduled Task/Job",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The activity also included repeated scheduled-task changes"
+      ]
     },
     {
       "technique": "T1059.007",
-      "reason": "Next.js and Node.js execution paths",
-      "name": "JavaScript"
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "nodeJS application-based command execution continued"
+      ]
     },
     {
       "technique": "T1552",
-      "reason": "parent of credentials in files",
-      "name": "Unsecured Credentials"
+      "name": "Unsecured Credentials",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The operation read security configuration, routines used to decode stored credentials, and database connection settings."
+      ]
     }
   ],
+  "acceptable": [],
   "notes": "The article covers eight intrusions linked by shared patterns. Labels follow the article's own technique list, which spans all eight.",
   "attack_version": "enterprise 20.1",
   "labeled_by": "Claude (Opus 5.5), before any extractor existed",

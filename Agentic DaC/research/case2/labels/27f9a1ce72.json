@@ -74,33 +74,57 @@
       "quotes": [
         "The file uploaded to the server, 'sitemap.php', was an older PHP webshell"
       ]
+    },
+    {
+      "technique": "T1584.004",
+      "name": "Server",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "appears to be a compromised construction company website"
+      ]
+    },
+    {
+      "technique": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "eval(gzinflate(base64_decode($stt1)));"
+      ]
+    },
+    {
+      "technique": "T1090",
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The upload request came from 54.38.58.236, a known VPN endpoint."
+      ]
+    },
+    {
+      "technique": "T1588.001",
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Author: Solevisible/Alfa-Team"
+      ]
     }
   ],
   "acceptable": [
     {
-      "technique": "T1584.004",
-      "reason": "C2 site appears to be a compromised company website",
-      "name": "Server"
-    },
-    {
-      "technique": "T1059",
-      "reason": "PHP code run through eval",
-      "name": "Command and Scripting Interpreter"
-    },
-    {
       "technique": "T1041",
       "reason": "page URL sent to the collection script",
       "name": "Exfiltration Over C2 Channel"
-    },
-    {
-      "technique": "T1090",
-      "reason": "upload request came from a VPN endpoint",
-      "name": "Proxy"
-    },
-    {
-      "technique": "T1588.001",
-      "reason": "older public Alfa webshell",
-      "name": "Malware"
     },
     {
       "technique": "T1036",

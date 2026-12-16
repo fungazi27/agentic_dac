@@ -179,14 +179,55 @@
       "quotes": [
         "USB spreading: autorun.inf -> SystemHelper.py"
       ]
+    },
+    {
+      "technique": "T1057",
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "it collects the host's system state (hostname, OS, IP address, running processes, disk usage)"
+      ]
+    },
+    {
+      "technique": "T1112",
+      "name": "Modify Registry",
+      "tactics": [
+        "defense-impairment",
+        "persistence"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "It also adds registry entries to suppress the Defender notifications."
+      ]
+    },
+    {
+      "technique": "T1497",
+      "name": "Virtualization/Sandbox Evasion",
+      "tactics": [
+        "stealth",
+        "discovery"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "anti-analysis gating"
+      ]
+    },
+    {
+      "technique": "T1036.005",
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Two scheduled tasks: SystemHelper (triggered at logon)"
+      ]
     }
   ],
   "acceptable": [
-    {
-      "technique": "T1057",
-      "reason": "running processes collected",
-      "name": "Process Discovery"
-    },
     {
       "technique": "T1041",
       "reason": "results sent over the Telegram C2",
@@ -201,21 +242,6 @@
       "technique": "T1059.001",
       "reason": "Set-MpPreference implies PowerShell",
       "name": "PowerShell"
-    },
-    {
-      "technique": "T1112",
-      "reason": "registry entries suppress Defender notifications",
-      "name": "Modify Registry"
-    },
-    {
-      "technique": "T1497",
-      "reason": "anti-analysis gating in build 5",
-      "name": "Virtualization/Sandbox Evasion"
-    },
-    {
-      "technique": "T1036.005",
-      "reason": "persistence named SystemHelper",
-      "name": "Match Legitimate Resource Name or Location"
     },
     {
       "technique": "T1499",

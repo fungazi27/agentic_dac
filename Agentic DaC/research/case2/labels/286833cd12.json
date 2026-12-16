@@ -163,6 +163,97 @@
       "quotes": [
         "uses stolen npm credentials to automatically backdoor every other package the maintainer had publish rights to"
       ]
+    },
+    {
+      "technique": "T1586",
+      "name": "Compromise Accounts",
+      "tactics": [
+        "resource-development"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Attackers compromised the keyv maintainer"
+      ]
+    },
+    {
+      "technique": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "stealth",
+        "persistence",
+        "privilege-escalation",
+        "initial-access"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "uses stolen npm credentials to automatically backdoor every other package"
+      ]
+    },
+    {
+      "technique": "T1080",
+      "name": "Taint Shared Content",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "committing malicious hooks to up to 50 branches per accessible repository"
+      ]
+    },
+    {
+      "technique": "T1552.005",
+      "name": "Cloud Instance Metadata API",
+      "tactics": [
+        "credential-access"
+      ],
+      "confidence": "low",
+      "quotes": [
+        "Suspicious Instance Metadata Service (IMDS) API Request"
+      ]
+    },
+    {
+      "technique": "T1560.003",
+      "name": "Archive via Custom Method",
+      "tactics": [
+        "collection"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "they are gzip-compressed and then encrypted with a randomly generated AES-256-GCM key"
+      ]
+    },
+    {
+      "technique": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "to retrieve the current exfiltration endpoint at runtime"
+      ]
+    },
+    {
+      "technique": "T1036",
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "Worm-generated commits can also be identified by the author name claude and the commit message chore: update config."
+      ]
+    },
+    {
+      "technique": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ],
+      "confidence": "medium",
+      "quotes": [
+        "The dropper (setup.mjs) checks if the JavaScript runtime (bun) is already installed."
+      ]
     }
   ],
   "acceptable": [
@@ -172,54 +263,14 @@
       "name": "Compromise Software Dependencies and Development Tools"
     },
     {
-      "technique": "T1586",
-      "reason": "maintainer account compromised",
-      "name": "Compromise Accounts"
-    },
-    {
-      "technique": "T1078",
-      "reason": "stolen npm and GitHub tokens used to publish",
-      "name": "Valid Accounts"
-    },
-    {
-      "technique": "T1080",
-      "reason": "malicious hooks committed to up to 50 branches per repository",
-      "name": "Taint Shared Content"
-    },
-    {
-      "technique": "T1552.005",
-      "reason": "IMDS requests flagged by detections",
-      "name": "Cloud Instance Metadata API"
-    },
-    {
       "technique": "T1552",
       "reason": "parent of credentials in files",
       "name": "Unsecured Credentials"
     },
     {
-      "technique": "T1560.003",
-      "reason": "custom gzip plus AES/RSA",
-      "name": "Archive via Custom Method"
-    },
-    {
       "technique": "T1048",
       "reason": "exfiltration endpoint from the contract",
       "name": "Exfiltration Over Alternative Protocol"
-    },
-    {
-      "technique": "T1041",
-      "reason": "exfiltration to the C2 endpoint",
-      "name": "Exfiltration Over C2 Channel"
-    },
-    {
-      "technique": "T1036",
-      "reason": "commits authored as claude with chore: update config",
-      "name": "Masquerading"
-    },
-    {
-      "technique": "T1059",
-      "reason": "node and bun run the payload",
-      "name": "Command and Scripting Interpreter"
     }
   ],
   "notes": "",
