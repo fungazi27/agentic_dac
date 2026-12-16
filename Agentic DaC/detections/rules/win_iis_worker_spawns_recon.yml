@@ -1,0 +1,39 @@
+title: IIS Worker Process Starts a Reconnaissance Tool
+id: 9b815ddb-c7f1-427d-badc-6a8ed802fc51
+status: experimental
+description: |
+  The IIS worker process (w3wp.exe) starts whoami, hostname, ipconfig, systeminfo or
+  nltest directly, without a shell in between. NemesIIS exploitation ran these first
+  to learn about the host.
+references:
+  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation
+  - https://trustedsec.com/blog/nemesiis-detection-and-response
+  - https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.discovery
+  - attack.t1505.003
+  - attack.t1082
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  parent:
+    ParentImage|endswith: '\w3wp.exe'
+  recon:
+    Image|endswith:
+      - '\whoami.exe'
+      - '\hostname.exe'
+      - '\ipconfig.exe'
+      - '\systeminfo.exe'
+      - '\nltest.exe'
+  condition: parent and recon
+falsepositives:
+  - Unlikely; a web application has no normal reason to run these tools
+level: high
+evidence:
+  - technique:T1505.003
+  - technique:T1082
+inspired_by: https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation

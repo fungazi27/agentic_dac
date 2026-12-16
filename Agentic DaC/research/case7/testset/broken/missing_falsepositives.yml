@@ -1,0 +1,31 @@
+title: IIS Worker Process Starts a Command Shell
+id: 085572a6-e2ac-48c1-8871-7ef6b9a8b035
+status: experimental
+description: |
+  The IIS worker process (w3wp.exe) starts cmd.exe or PowerShell. Web applications rarely
+  need a shell, while web shells and exploited ASP.NET code (ARTEX intrusions, NemesIIS)
+  use one to run the attacker's commands.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.persistence
+  - attack.t1505.003
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  parent:
+    ParentImage|endswith: '\w3wp.exe'
+  shell:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  condition: parent and shell
+level: high
+evidence:
+  - technique:T1505.003
+inspired_by: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse

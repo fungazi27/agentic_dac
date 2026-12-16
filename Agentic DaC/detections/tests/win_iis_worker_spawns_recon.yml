@@ -1,0 +1,12 @@
+positive:
+  - source: {kind: article, ref: 'https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation', note: unexpected w3wp.exe child whoami.exe}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\System32\whoami.exe', CommandLine: 'whoami', User: 'IIS APPPOOL\DefaultAppPool'}
+  - source: {kind: handwritten, ref: 'https://trustedsec.com/blog/nemesiis-detection-and-response', note: hostname.exe directly under the worker}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\System32\HOSTNAME.EXE', CommandLine: 'hostname', User: 'IIS APPPOOL\Shop'}
+  - source: {kind: handwritten, ref: 'https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis', note: nltest /domain_trusts on one host}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\System32\nltest.exe', CommandLine: 'nltest /domain_trusts', User: 'IIS APPPOOL\DefaultAppPool'}
+negative:
+  - source: {kind: handwritten, ref: 'normal admin activity', note: whoami from an admin shell}
+    event: {ParentImage: 'C:\Windows\System32\cmd.exe', Image: 'C:\Windows\System32\whoami.exe', CommandLine: 'whoami /groups', User: 'CORP\admin'}
+  - source: {kind: handwritten, ref: 'normal web server activity', note: worker starts the PHP CGI handler}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Program Files\PHP\v8.3\php-cgi.exe', CommandLine: 'php-cgi.exe', User: 'IIS APPPOOL\Blog'}

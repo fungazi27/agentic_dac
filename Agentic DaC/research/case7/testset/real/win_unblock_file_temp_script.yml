@@ -1,0 +1,38 @@
+title: PowerShell Unblocks a Script in a Temp Folder
+id: c1fc6784-4a53-40c5-b847-197a2b103085
+status: experimental
+description: |
+  PowerShell runs Unblock-File on a .ps1 file in a Temp folder, removing its
+  Mark-of-the-Web before running it. The ClickFix campaign's pasted command did this
+  with %TEMP%\i.ps1.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent
+author: Agentic DaC
+date: 2026-12-16
+tags:
+  - attack.defense-impairment
+  - attack.t1553.005
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  powershell:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  unblock:
+    CommandLine|contains|all:
+      - 'Unblock-File'
+      - '.ps1'
+  temp:
+    CommandLine|contains:
+      - '\Temp\'
+      - '$env:TEMP'
+      - '%TEMP%'
+  condition: powershell and unblock and temp
+falsepositives:
+  - Admin scripts that download and unblock their own helpers
+level: medium
+evidence:
+  - technique:T1553.005
+inspired_by: https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent

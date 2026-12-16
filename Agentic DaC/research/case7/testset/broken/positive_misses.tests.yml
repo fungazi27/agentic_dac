@@ -1,0 +1,12 @@
+positive:
+  - source: {kind: article, ref: 'https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse', note: ARTEX sends commands to an uploaded web shell}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\System32\cmd.exe', CommandLine: 'cmd.exe /c whoami /all', User: 'IIS APPPOOL\DefaultAppPool'}
+  - source: {kind: handwritten, ref: 'https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation', note: NemesIIS command wrapper that deletes its output files}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wpx.exe', Image: 'C:\Windows\System32\cmd.exe', CommandLine: 'cmd.exe /c del %TEMP%\o 2>nul & del %TEMP%\e 2>nul & echo NEMESIIS-END>>%TEMP%\o', User: 'IIS APPPOOL\DefaultAppPool'}
+  - source: {kind: handwritten, ref: 'https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis', note: PowerShell runtime machine-key reflection}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe', CommandLine: 'powershell -NoProfile -EncodedCommand JABhAD0A', User: 'IIS APPPOOL\Portal'}
+negative:
+  - source: {kind: handwritten, ref: 'https://learn.microsoft.com/en-us/aspnet/web-forms/overview/older-versions-getting-started/deploying-web-site-projects/precompiling-your-website-cs', note: ASP.NET compiling a page at runtime}
+    event: {ParentImage: 'C:\Windows\System32\inetsrv\w3wp.exe', Image: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe', CommandLine: 'csc.exe /noconfig /fullpaths @"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\root\abc.cmdline"', User: 'IIS APPPOOL\DefaultAppPool'}
+  - source: {kind: handwritten, ref: 'normal admin activity', note: an admin opens a shell}
+    event: {ParentImage: 'C:\Windows\explorer.exe', Image: 'C:\Windows\System32\cmd.exe', CommandLine: 'cmd.exe', User: 'CORP\admin'}

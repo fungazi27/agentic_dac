@@ -1,0 +1,12 @@
+positive:
+  - source: {kind: article, ref: 'https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor', note: ZQAgent running as root from /tmp/zqa}
+    event: {TargetFilename: '/etc/systemd/system/systemd-timesyncd-journal.service', Image: '/tmp/zqa/systemd-timesyncd', User: root}
+  - source: {kind: article, ref: 'https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor', note: non-root user service}
+    event: {TargetFilename: '/home/deploy/.config/systemd/user/journal-event.service', Image: '/tmp/zqa/systemd-timesyncd', User: deploy}
+  - source: {kind: handwritten, ref: 'https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1543.002/T1543.002.md', note: service file created by a script in /dev/shm}
+    event: {TargetFilename: '/etc/systemd/system/art-systemd-service.service', Image: '/dev/shm/install.sh', User: root}
+negative:
+  - source: {kind: handwritten, ref: 'normal admin activity', note: systemctl edit writes an override}
+    event: {TargetFilename: '/etc/systemd/system/nginx.service', Image: '/usr/bin/systemctl', User: root}
+  - source: {kind: handwritten, ref: 'normal temp file', note: program in /tmp writes a non-service file}
+    event: {TargetFilename: '/etc/systemd/system/backup.timer.bak', Image: '/tmp/setup/installer', User: root}

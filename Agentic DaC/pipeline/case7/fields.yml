@@ -1,0 +1,22 @@
+# Field names a rule may use, per log source (product/category).
+# Taken from the Sigma taxonomy (Sysmon-style field names), which the pySigma Splunk
+# backend passes through unchanged. A rule that uses another field is blocked at the
+# metadata stage, because the Splunk search would silently match nothing.
+# A log source missing from this file is also blocked until its fields are added here.
+
+windows/process_creation:
+  [Image, OriginalFileName, CommandLine, ParentImage, ParentCommandLine, User,
+   IntegrityLevel, CurrentDirectory, Hashes, Product, Company, Description,
+   ProcessId, ParentProcessId, LogonId, ParentUser]
+windows/registry_set:
+  [TargetObject, Details, Image, EventType, User]
+windows/file_event:
+  [TargetFilename, Image, User, CreationUtcTime]
+windows/network_connection:
+  [Image, User, Protocol, Initiated, SourceIp, SourcePort, DestinationIp,
+   DestinationHostname, DestinationPort]
+linux/process_creation:
+  [Image, CommandLine, ParentImage, ParentCommandLine, User, CurrentDirectory,
+   LogonId, ProcessId, ParentProcessId]
+linux/file_event:
+  [TargetFilename, Image, User]

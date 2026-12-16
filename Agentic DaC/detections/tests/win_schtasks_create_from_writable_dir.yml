@@ -1,0 +1,10 @@
+positive:
+  - source: {kind: article, ref: 'https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis', note: 'WinHostUpdate task pointing at C:\ProgramData\WinHost\winhost.exe'}
+    event: {Image: 'C:\Windows\System32\schtasks.exe', CommandLine: 'schtasks /create /tn WinHostUpdate /tr C:\ProgramData\WinHost\winhost.exe /sc minute /mo 30 /ru SYSTEM /f', ParentImage: 'C:\Windows\System32\cmd.exe', User: 'NT AUTHORITY\SYSTEM'}
+  - source: {kind: handwritten, ref: 'https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor', note: scheduled task relaunching the Python client from ProgramData}
+    event: {Image: 'C:\Windows\System32\schtasks.exe', CommandLine: 'schtasks.exe /Create /TN MicrosoftEdge_dcntel /TR "C:\ProgramData\Microsoft\DeviceSync\dsv2\py39\pythonw.exe C:\ProgramData\Microsoft\DeviceSync\dsv2\py_client_dsv2.py" /SC ONLOGON /F', ParentImage: 'C:\ProgramData\Microsoft\DeviceSync\dsv2\py39\pythonw.exe', User: 'CORP\jdoe'}
+negative:
+  - source: {kind: handwritten, ref: 'normal software install', note: task for a program in Program Files}
+    event: {Image: 'C:\Windows\System32\schtasks.exe', CommandLine: 'schtasks /create /tn "Veeam Agent Backup" /tr "C:\Program Files\Veeam\Endpoint Backup\Veeam.EndPoint.Manager.exe" /sc daily /st 02:00', ParentImage: 'C:\Windows\System32\msiexec.exe', User: 'NT AUTHORITY\SYSTEM'}
+  - source: {kind: handwritten, ref: 'normal admin activity', note: listing tasks that mention ProgramData}
+    event: {Image: 'C:\Windows\System32\schtasks.exe', CommandLine: 'schtasks /query /fo LIST /v > C:\ProgramData\audit\tasks.txt', ParentImage: 'C:\Windows\System32\cmd.exe', User: 'CORP\admin'}

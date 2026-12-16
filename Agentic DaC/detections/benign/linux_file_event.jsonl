@@ -1,0 +1,10 @@
+{"TargetFilename": "/etc/systemd/system/nginx.service.d/override.conf", "Image": "/usr/bin/systemctl", "User": "root"}
+{"TargetFilename": "/etc/systemd/system/node_exporter.service", "Image": "/usr/bin/cp", "User": "root"}
+{"TargetFilename": "/lib/systemd/system/docker.service", "Image": "/usr/bin/dpkg", "User": "root"}
+{"TargetFilename": "/home/alice/.ssh/authorized_keys", "Image": "/usr/bin/sh", "User": "alice"}
+{"TargetFilename": "/home/deploy/.ssh/authorized_keys", "Image": "/usr/bin/python3", "User": "deploy"}
+{"TargetFilename": "/root/.ssh/authorized_keys", "Image": "/usr/bin/vim.basic", "User": "root"}
+{"TargetFilename": "/var/www/.ssh/known_hosts", "Image": "/usr/bin/ssh", "User": "www-data"}
+{"TargetFilename": "/var/www/html/wp-content/uploads/2026/12/photo.jpg", "Image": "/usr/sbin/php-fpm8.2", "User": "www-data"}
+{"TargetFilename": "/tmp/apt-dpkg-install-abc/control", "Image": "/usr/bin/dpkg-deb", "User": "root"}
+{"TargetFilename": "/home/dev1/.config/systemd/user/syncthing.service", "Image": "/usr/bin/cp", "User": "dev1"}

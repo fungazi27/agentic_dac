@@ -1,0 +1,132 @@
+# Case 7 test set. Built by tools/build_testset.py; edit that, not this file.
+# expect: pass, or the stage that must block the rule.
+cases:
+  - name: lnx_authorized_keys_by_service_account
+    rule: detections/rules/lnx_authorized_keys_by_service_account.yml
+    tests: detections/tests/lnx_authorized_keys_by_service_account.yml
+    expect: pass
+  - name: lnx_sudo_list_by_service_account
+    rule: detections/rules/lnx_sudo_list_by_service_account.yml
+    tests: detections/tests/lnx_sudo_list_by_service_account.yml
+    expect: pass
+  - name: lnx_systemd_unit_from_temp_binary
+    rule: detections/rules/lnx_systemd_unit_from_temp_binary.yml
+    tests: detections/tests/lnx_systemd_unit_from_temp_binary.yml
+    expect: pass
+  - name: win_iis_worker_spawns_recon
+    rule: detections/rules/win_iis_worker_spawns_recon.yml
+    tests: detections/tests/win_iis_worker_spawns_recon.yml
+    expect: pass
+  - name: win_iis_worker_spawns_shell
+    rule: detections/rules/win_iis_worker_spawns_shell.yml
+    tests: detections/tests/win_iis_worker_spawns_shell.yml
+    expect: pass
+  - name: win_run_key_programdata
+    rule: detections/rules/win_run_key_programdata.yml
+    tests: detections/tests/win_run_key_programdata.yml
+    expect: pass
+  - name: win_schtasks_create_from_writable_dir
+    rule: detections/rules/win_schtasks_create_from_writable_dir.yml
+    tests: detections/tests/win_schtasks_create_from_writable_dir.yml
+    expect: pass
+  - name: win_unblock_file_temp_script
+    rule: research/case7/testset/real/win_unblock_file_temp_script.yml
+    tests: research/case7/testset/real/win_unblock_file_temp_script.tests.yml
+    expect: metadata
+    defect: every positive test event comes from the inspiring article
+  - name: invalid_yaml
+    rule: research/case7/testset/broken/invalid_yaml.yml
+    tests: research/case7/testset/broken/invalid_yaml.tests.yml
+    expect: lint
+    defect: YAML indentation broken
+    based_on: win_iis_worker_spawns_shell
+  - name: undefined_selection
+    rule: research/case7/testset/broken/undefined_selection.yml
+    tests: research/case7/testset/broken/undefined_selection.tests.yml
+    expect: lint
+    defect: condition names a selection that doesn't exist
+    based_on: win_iis_worker_spawns_shell
+  - name: missing_falsepositives
+    rule: research/case7/testset/broken/missing_falsepositives.yml
+    tests: research/case7/testset/broken/missing_falsepositives.tests.yml
+    expect: lint
+    defect: required field falsepositives missing
+    based_on: win_iis_worker_spawns_shell
+  - name: no_technique_tag
+    rule: research/case7/testset/broken/no_technique_tag.yml
+    tests: research/case7/testset/broken/no_technique_tag.tests.yml
+    expect: lint
+    defect: only a tactic tag, no ATT&CK technique
+    based_on: win_iis_worker_spawns_shell
+  - name: revoked_technique
+    rule: research/case7/testset/broken/revoked_technique.yml
+    tests: research/case7/testset/broken/revoked_technique.tests.yml
+    expect: lint
+    defect: ATT&CK tag revoked in the pinned version (T1562.001)
+    based_on: win_iis_worker_spawns_shell
+  - name: invented_technique
+    rule: research/case7/testset/broken/invented_technique.yml
+    tests: research/case7/testset/broken/invented_technique.tests.yml
+    expect: lint
+    defect: ATT&CK tag that doesn't exist (T1999)
+    based_on: win_iis_worker_spawns_shell
+  - name: unknown_field
+    rule: research/case7/testset/broken/unknown_field.yml
+    tests: research/case7/testset/broken/unknown_field.tests.yml
+    expect: metadata
+    defect: field name the log source doesn't have (ProcessName)
+    based_on: win_iis_worker_spawns_shell
+  - name: unknown_logsource
+    rule: research/case7/testset/broken/unknown_logsource.yml
+    tests: research/case7/testset/broken/unknown_logsource.tests.yml
+    expect: metadata
+    defect: log source with no field list (windows/driver_load)
+    based_on: win_iis_worker_spawns_shell
+  - name: evidence_missing
+    rule: research/case7/testset/broken/evidence_missing.yml
+    tests: research/case7/testset/broken/evidence_missing.tests.yml
+    expect: metadata
+    defect: evidence claim not in the Case 3 store (T1003.001)
+    based_on: win_iis_worker_spawns_shell
+  - name: evidence_low_confidence
+    rule: research/case7/testset/broken/evidence_low_confidence.yml
+    tests: research/case7/testset/broken/evidence_low_confidence.tests.yml
+    expect: metadata
+    defect: evidence claim only low confidence (a domain from one tier 3 source)
+    based_on: win_iis_worker_spawns_shell
+  - name: evidence_tag_mismatch
+    rule: research/case7/testset/broken/evidence_tag_mismatch.yml
+    tests: research/case7/testset/broken/evidence_tag_mismatch.tests.yml
+    expect: metadata
+    defect: evidence is for a different technique than the tags (T1053.005 vs T1547.001)
+    based_on: win_run_key_programdata
+  - name: too_few_tests
+    rule: research/case7/testset/broken/too_few_tests.yml
+    tests: research/case7/testset/broken/too_few_tests.tests.yml
+    expect: metadata
+    defect: one positive test event, two are required
+    based_on: lnx_sudo_list_by_service_account
+  - name: unhandled_placeholder
+    rule: research/case7/testset/broken/unhandled_placeholder.yml
+    tests: research/case7/testset/broken/unhandled_placeholder.tests.yml
+    expect: convert
+    defect: uses a %placeholder% the Splunk conversion can't fill
+    based_on: win_iis_worker_spawns_shell
+  - name: positive_misses
+    rule: research/case7/testset/broken/positive_misses.yml
+    tests: research/case7/testset/broken/positive_misses.tests.yml
+    expect: unit
+    defect: a positive test event doesn't match the rule (typo in the parent path)
+    based_on: win_iis_worker_spawns_shell
+  - name: negative_matches
+    rule: research/case7/testset/broken/negative_matches.yml
+    tests: research/case7/testset/broken/negative_matches.tests.yml
+    expect: unit
+    defect: a negative test event matches the rule (Run, not RunOnce)
+    based_on: win_run_key_programdata
+  - name: too_broad
+    rule: research/case7/testset/broken/too_broad.yml
+    tests: research/case7/testset/broken/too_broad.tests.yml
+    expect: fp
+    defect: matches any program the IIS worker starts, including ASP.NET compilers
+    based_on: win_iis_worker_spawns_shell
